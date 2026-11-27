@@ -1,2 +1,19 @@
 # therateupdate-site
-Site enhancement scripts for therateupdate.com - The Rate Update with Dan Frio, Mortgage Advisor (NMLS #246527)
+
+Front-end enhancements for **[therateupdate.com](https://www.therateupdate.com/)**: page layouts, calculators, FAQ and video sections, and search (schema) markup for The Rate Update with Dan Frio.
+
+The site runs on LenderHomePage. Its Custom JavaScript box loads `tru-site-vN.js` from this repository through the jsDelivr CDN, so visitors download the code once and their browser reuses it on every page.
+
+## How updates work
+1. Add a new version file (`tru-site-v2.js`, `tru-site-v3.js`, ...). Never edit a version that is already live.
+2. Point the loader in LenderHomePage → Settings → Integrations → Custom Javascript at the new file, save, then clear the site cache.
+3. Keep the previous version so you can switch back instantly.
+
+## About
+Dan Frio, Mortgage Advisor, 38 years in mortgage lending. One application, one credit pull, 30+ lenders compared.
+
+- Website: https://www.therateupdate.com/
+- YouTube: https://www.youtube.com/@TheRateUpdatewithDanFrio
+- Book a call: https://www.therateupdate.com/book-a-call
+
+Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 524 Main St, Hazard, KY 41701
