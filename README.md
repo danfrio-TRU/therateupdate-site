@@ -17,3 +17,6 @@ Dan Frio, Mortgage Advisor, 38 years in mortgage lending. One application, one c
 - Book a call: https://www.therateupdate.com/book-a-call
 
 Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 524 Main St, Hazard, KY 41701
+
+## Version log
+- v17 (Dec 4, 2026): adds TRU VIDEO EMBEDS v1 (click-to-play YouTube sections, key moments, transcripts and VideoObject markup on /rent-vs-buy-a-home, /loan-programs/fha-loans, /reverse-mortgage, /credit-score-to-buy-a-house and /blog/how-much-house-can-i-afford-on-120k). Previously in the LenderHomePage Custom Javascript box.
