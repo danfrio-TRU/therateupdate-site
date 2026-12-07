@@ -19,6 +19,7 @@ Dan Frio, Mortgage Advisor, 38 years in mortgage lending. One application, one c
 Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 524 Main St, Hazard, KY 41701
 
 ## Version log
+- v22 (Dec 6, 2026): speed. `tru-site-v22.js` is now a small page router: each page loads only the code it uses from `/v22/<id>.js` (about 85–190 KB instead of 580 KB). Pages it does not know load `/v22/full.js`, which has everything; new blog posts load the shared blog build. Also: the Rate Watch pop-up now waits until the visitor's 2nd page and no longer shows on /wealth-builder or /book-a-call (TRU PAGE COUNT + TRU_RATE_WATCH_POPUP), and /wealth-builder gets a "Run My Wealth Builder Numbers" button right under the opening video (TRU WB QUICK RUN). To change site code from now on, edit the source blocks, rebuild the /v23 bundles and router together.
 - v21 (Dec 6, 2026): adds TRU WB TOP. /wealth-builder now opens at the top of the page even when the link carries the calculator anchor (#tru-vbcalc or #wb-calc); the on-page "Run My Numbers" buttons still scroll to the calculator.
 - v20 (Dec 5, 2026): on /find-homes-before-they-are-listed the TRU FC PROMO section now sits right below the hero instead of inside it.
 - v19 (Dec 5, 2026): adds TRU FC PROMO, the 55-second Foreclosure.com promo (Vimeo 1252968628, embed-only) with affiliate buttons, disclosures and VideoObject markup at the top of /distressed-property-resources-for-agents-investors, and a matching section with links to that page on /find-homes-before-they-are-listed.
