@@ -19,6 +19,7 @@ Dan Frio, Mortgage Advisor, 38 years in mortgage lending. One application, one c
 Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 524 Main St, Hazard, KY 41701
 
 ## Version log
+- v21 (Dec 6, 2026): adds TRU WB TOP. /wealth-builder now opens at the top of the page even when the link carries the calculator anchor (#tru-vbcalc or #wb-calc); the on-page "Run My Numbers" buttons still scroll to the calculator.
 - v20 (Dec 5, 2026): on /find-homes-before-they-are-listed the TRU FC PROMO section now sits right below the hero instead of inside it.
 - v19 (Dec 5, 2026): adds TRU FC PROMO, the 55-second Foreclosure.com promo (Vimeo 1252968628, embed-only) with affiliate buttons, disclosures and VideoObject markup at the top of /distressed-property-resources-for-agents-investors, and a matching section with links to that page on /find-homes-before-they-are-listed.
 - v18 (Dec 4, 2026): adds TRU HC SHOW, the "Housing Crash DEBUNKED...Now Velocity Banking" show (YouTube KRAJQfPnMQU) as a click-to-play section with key moments and VideoObject markup right after the calculator on /wealth-builder. It stays hidden until the video goes public on Dec 8, 2026 at 1:00 PM CT.
