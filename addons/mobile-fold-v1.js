@@ -1,0 +1,38 @@
+/* TRU MOBILE FOLD v1 (Dec 7, 2026) - phones only (767px and narrower), pages listed in CFG.
+ Long reading sections fold into tap-to-open headings; a long block of plain article text shows its first
+ paragraph plus a "Read more" button. Nothing is removed: every word, heading and schema stays on the page
+ for Google, and tools, calculators, videos and call-to-action sections stay open.
+ Dan Frio NMLS #246527 | PBT Bancorp NMLS #257781 */
+!function(){
+var CFG={
+ "/dscr-loans":{keep:/5 to 8 Units Without|DSCR Loan Calculator|rental property in mind|^\s*Watch:/i,
+  blocks:[{sel:".content-replace-content",label:"Read the full guide: how DSCR loans work"}],ready:"#tru-dscr-faq"}
+};
+var k=location.pathname.replace(/\/+$/,"")||"/",C=CFG[k];if(!C)return;
+var css="@media (max-width:767px){h2.tru-fh{cursor:pointer;position:relative;padding-right:38px!important;-webkit-tap-highlight-color:transparent;border-bottom:1px solid rgba(128,140,160,.25);padding-bottom:10px!important;margin-bottom:6px!important}h2.tru-fh:after{content:'+';position:absolute;right:4px;top:50%;transform:translateY(-50%);width:26px;height:26px;line-height:23px;text-align:center;border-radius:50%;border:2px solid #C9A227;color:#C9A227;font-size:20px;font-weight:800}h2.tru-fh.tru-open:after{content:'−'}.tru-fb{display:none}.tru-fb.tru-open{display:block}.tru-more{display:block;width:100%;margin:10px 0 18px;padding:13px 14px;border:2px solid #C9A227;border-radius:10px;background:#fff;color:#103860;font-weight:800;font-size:16px;text-align:left;position:relative;cursor:pointer}.tru-more:after{content:'+';position:absolute;right:14px;top:50%;transform:translateY(-50%);color:#C9A227;font-size:22px}.tru-more.tru-open:after{content:'−'}}";
+function addCss(){if(document.getElementById("tru-mf-css"))return;var s=document.createElement("style");s.id="tru-mf-css";s.textContent=css;document.head.appendChild(s)}
+function hasH2(e){return e.tagName==="H2"||(e.querySelector&&e.querySelector("h2"))}
+function wire(h,b){function tog(){var o=!b.classList.contains("tru-open");b.classList.toggle("tru-open",o);h.classList.toggle("tru-open",o);h.setAttribute("aria-expanded",o?"true":"false")}
+ h.setAttribute("role","button");h.setAttribute("tabindex","0");h.setAttribute("aria-expanded","false");
+ h.addEventListener("click",function(ev){if(ev.target.closest&&ev.target.closest("a"))return;tog()});
+ h.addEventListener("keydown",function(ev){if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();tog()}});
+ h._truOpen=function(){if(!b.classList.contains("tru-open"))tog()}}
+function foldBlocks(){(C.blocks||[]).forEach(function(cf){var el=document.querySelector(cf.sel);if(!el||el.getAttribute("data-tru-mf"))return;
+ while(el.children.length===1&&el.children[0].children.length)el=el.children[0];
+ var kids=[].slice.call(el.children),first=null;for(var i=0;i<kids.length;i++){if(kids[i].tagName==="P"&&kids[i].textContent.trim().length>40){first=kids[i];break}}
+ if(!first)return;var rest=kids.slice(kids.indexOf(first)+1).filter(function(x){return x.tagName!=="SCRIPT"&&x.tagName!=="STYLE"});if(!rest.length)return;
+ var btn=document.createElement("button");btn.type="button";btn.className="tru-more";btn.textContent=cf.label;
+ var b=document.createElement("div");b.className="tru-fb";el.insertBefore(btn,rest[0]);el.insertBefore(b,rest[0]);rest.forEach(function(x){b.appendChild(x)});
+ wire(btn,b);el.setAttribute("data-tru-mf","1")})}
+function foldH2(){[].slice.call(document.querySelectorAll("h2")).forEach(function(h){
+ if(h.classList.contains("tru-fh")||h.closest("header,footer,.tru-fb"))return;var t=h.textContent.trim();if(!t||(C.keep&&C.keep.test(t))||h.offsetHeight===0)return;
+ var sib=[],e=h.nextElementSibling;while(e&&!hasH2(e)){if(e.tagName!=="SCRIPT"&&e.tagName!=="STYLE")sib.push(e);e=e.nextElementSibling}
+ if(!sib.length)return;var tall=0;sib.forEach(function(x){tall+=x.offsetHeight});if(tall<160)return;
+ var b=document.createElement("div");b.className="tru-fb";h.parentNode.insertBefore(b,sib[0]);sib.forEach(function(x){b.appendChild(x)});
+ h.classList.add("tru-fh");wire(h,b)})}
+function run(){if(window.innerWidth>767)return;addCss();foldBlocks();foldH2()}
+function openFor(id){var el=id&&document.getElementById(id);if(!el)return;var fb=el.closest&&el.closest(".tru-fb");var h=fb?fb.previousElementSibling:(el.classList.contains("tru-fh")?el:el.querySelector&&el.querySelector(".tru-fh"));if(h&&h._truOpen)h._truOpen()}
+document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute("href").slice(1);setTimeout(function(){openFor(id);var el=document.getElementById(id);if(el)el.scrollIntoView({block:"start"})},0)},true);
+var n=0,iv=setInterval(function(){n++;if((C.ready?document.querySelector(C.ready):document.readyState==="complete")||n>40){clearInterval(iv);run();if(location.hash)openFor(location.hash.slice(1))}},250);
+setTimeout(run,6000);
+}();
