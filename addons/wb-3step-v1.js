@@ -11,7 +11,7 @@
   var RATE = 0.0699; // demo rate shown on the homepage banner; not a quote
   var css = [
     '#tru-wblean.wb3-wait{visibility:hidden}',
-    '.tru5-strip,#tru-next,#tru-cl-band,.wbl-final,.wb3-hide{display:none!important}',
+    '.tru5-strip,#tru-next,#tru-cl-band,.wbl-final,#wbl-video #tru-vbnext,#tru-wbq-run,.wb3-hide{display:none!important}',
     '#wb3-steps{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px}',
     '#wb3-steps a{display:flex;align-items:center;gap:10px;background:#0f2a4a;color:#fff!important;text-decoration:none!important;padding:11px 18px;border-radius:999px;font-weight:600;font-size:15px;min-height:44px;box-sizing:border-box}',
     '#wb3-steps a span,.wb3-num{background:#e0b445;color:#0f2a4a;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;flex:none}',
@@ -196,6 +196,27 @@
     });
     // open the full calculator if someone links straight to it
     if (/^#(tru-vbcalc|wb3-full)$/.test(location.hash)) full.open = true;
+
+    // the velocity banking show (TRU HC SHOW, live Dec 8) attaches itself after the full calculator;
+    // keep it visible: place it after Step 3, above Learn More, and send its Run My Numbers button to Step 2
+    var n = 0;
+    (function placeShow() {
+      var w = document.getElementById('tru-hcshow');
+      if (w) {
+        if (w.parentNode !== learn.parentNode || w.nextSibling !== learn) learn.parentNode.insertBefore(w, learn);
+        if (!w.getAttribute('data-wb3')) {
+          w.setAttribute('data-wb3', '1');
+          w.addEventListener('click', function (e) {
+            var a = e.target.closest && e.target.closest('a.g');
+            if (!a) return;
+            e.preventDefault(); e.stopPropagation();
+            s2.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }, true);
+        }
+        return;
+      }
+      if (++n < 40) setTimeout(placeShow, 500);
+    })();
   }
 
   // hide the content briefly so visitors never see the old layout jump around (max 6s, then shown regardless)
