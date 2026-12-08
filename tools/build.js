@@ -7,10 +7,10 @@ const isOn=(i,p)=>{if(i<NP&&pieces[i].kind!=='hscript')return true;return res[i]
 const all=[...pieces,...units];
 function bundle(sel){const html=pieces.map((x,i)=>sel(i)?x.text:'').join('');
  return [B.header,B.top,B.pre,'document.write('+JSON.stringify(html).replace(/<\/script/gi,'<\\/script')+');',...units.map((u,j)=>sel(NP+j)?u.text+';':'')].filter(Boolean).join('\n')+'\n'}
-fs.rmSync('out',{recursive:true,force:true});fs.mkdirSync('out/v22',{recursive:true});
+fs.rmSync('out',{recursive:true,force:true});const VD=process.env.VER||'v22';fs.mkdirSync('out/'+VD,{recursive:true});
 const files={};const map={};
-const write=(js)=>{const h=crypto.createHash('sha1').update(js).digest('hex').slice(0,10);if(!files[h]){files[h]=js;fs.writeFileSync('out/v22/'+h+'.js',js)}return h};
-const full=bundle(()=>true);fs.writeFileSync('out/v22/full.js',full);
+const write=(js)=>{const h=crypto.createHash('sha1').update(js).digest('hex').slice(0,10);if(!files[h]){files[h]=js;fs.writeFileSync('out/'+VD+'/'+h+'.js',js)}return h};
+const full=bundle(()=>true);fs.writeFileSync('out/'+VD+'/full.js',full);
 for(const p of paths){map[p]=write(bundle(i=>isOn(i,p)))}
 const blogG=map['/blog/zzz-tru-generic-post'];delete map['/blog/zzz-tru-generic-post'];
 for(const p of Object.keys(map))if(p.startsWith('/blog/')&&map[p]===blogG)delete map[p];

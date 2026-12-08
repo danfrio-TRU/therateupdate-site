@@ -11,6 +11,7 @@ pushOther(B.html.slice(last));
 // ---- js units from rest
 const units=[];const ast=acorn.parse(B.rest,{ecmaVersion:2022});for(const st of ast.body)units.push({kind:'js',text:B.rest.slice(st.start,st.end),code:B.rest.slice(st.start,st.end)});
 units.push({kind:'js',text:B.btn,code:B.btn});
+if(B.cf)units.push({kind:'js',text:B.cf,code:B.cf});
 const others=pieces.filter(p=>p.kind==='other');
 console.log('pieces',pieces.length,'hscript',pieces.filter(p=>p.kind==='hscript').length,'style',pieces.filter(p=>p.kind==='style').length,'other',others.length,'jsunits',units.length);
 others.forEach(o=>console.log('OTHER:',o.text.slice(0,140).replace(/\n/g,' ')));
