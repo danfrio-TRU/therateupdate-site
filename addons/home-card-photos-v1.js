@@ -60,7 +60,7 @@
       else if (/no-doc|no doc/.test(ht)) url = IMG.nodoc;
       if (url && !h.classList.contains('tru-hcp')) {
         h.classList.add('tru-hcp');
-        h.style.backgroundImage = 'linear-gradient(180deg,rgba(11,39,68,.80) 0%,rgba(11,39,68,.90) 100%),url("' + url + '")';
+        h.style.backgroundImage = 'linear-gradient(180deg,rgba(11,39,68,.45) 0%,rgba(11,39,68,.88) 78%),url("' + url + '")';
       }
     }
     return own.length > 0 && inv.length > 0;
