@@ -35,8 +35,7 @@
     '/reverse-mortgage': ['/reverse-mortgage-calculator', 'Reverse Mortgage Calculator', 0],
     '/reverse-mortgage-illinois': ['/reverse-mortgage-calculator', 'Reverse Mortgage Calculator', 0],
     '/refinance-rates': ['/todays-rates', 'Today’s rates', 0],
-    '/dscr-5-8-units': ['https://tru-dscr-5-8-units.lovable.app/', '5-8 Unit DSCR Program Match', 1],
-    '/rent-vs-buy-a-home': ['/rent-vs-buy-calculator', 'Rent vs. Buy Calculator', 0]
+    '/dscr-5-8-units': ['https://tru-dscr-5-8-units.lovable.app/', '5-8 Unit DSCR Program Match', 1]
   };
   var aud = M[P]; if (!aud || window.__truProgStepsV1) return; window.__truProgStepsV1 = true;
   var run = RUN[P] || (aud === 'buy' ? BUYC : aud === 'inv' ? DSCR : WB);
