@@ -68,3 +68,4 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 - v17 (Dec 4, 2026): adds TRU VIDEO EMBEDS v1 (click-to-play YouTube sections, key moments, transcripts and VideoObject markup on /rent-vs-buy-a-home, /loan-programs/fha-loans, /reverse-mortgage, /credit-score-to-buy-a-house and /blog/how-much-house-can-i-afford-on-120k). Previously in the LenderHomePage Custom Javascript box.
 
 - v66 (Dec 12, 2026): site-fixes v4 removes AOL from the /compare-loan-estimates "As featured in" strip.
+- v67 (Dec 12, 2026): site-fixes v5 restores the Tools & Videos tab on /first-time-home-buyer and /down-payment-assistance; "15-minute call" wording now "free call".
