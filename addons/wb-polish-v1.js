@@ -5,7 +5,7 @@
  4) Result box: one gold "Apply now" + "Book a free call"; the scroll-down "Get my real TRU Rate" button is hidden.
  5) Once someone runs their numbers, the step bar's "Run my numbers" chip becomes "Your next step: Apply or book a call".
  6) "Monthly take-home pay" -> "Monthly household take-home pay".
- Blank boxes and spending >= pay still show "Your numbers need a closer look" + Book a call.
+ A blank box asks the visitor to fill it in; spending >= pay still shows "Your numbers need a closer look" + Book a call.
  Runs after wb-3step-v3 and site-fixes-dec11-v1. Undo: point the loader back at v53.
  Dan Frio NMLS #246527 | PBT Bancorp NMLS #257781 */
 !function(){
@@ -44,6 +44,8 @@ function go(){
  var out=document.getElementById("wb3-res");
  function calc(){
   var B=num(box["wb3-b"]),S=num(box["wb3-p"])-num(box["wb3-s"]),yrs=Math.min(40,Math.max(1,num(Y)||30)),r=RATE/12,N=yrs*12;
+  if(!box["wb3-b"].value||!box["wb3-p"].value||!box["wb3-s"].value){
+   out.innerHTML='<div class="k">ESTIMATED PAYOFF</div><div class="y" style="font-size:26px">Fill in all the boxes</div><div class="s">Your balance, take-home pay and monthly spending give you your estimate in seconds.</div>';return}
   var n=0;if(B>0&&S>r*B)n=-Math.log(1-r*B/S)/Math.log(1+r);
   if(n>0&&n<N){
    var pmt=B*r/(1-Math.pow(1+r,-N)),stdInt=pmt*N-B;
