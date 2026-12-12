@@ -90,7 +90,7 @@
   function cta(place, big, sub) {
     return '<a class="cta" href="' + BOOK + '" target="_blank" rel="noopener" data-tru-cta="fc-book-' + place + '"><b>' + big + ' →</b><span>' + sub + '</span></a>';
   }
-  var FREE = 'Free · One-on-one with Dan · No obligation, no credit pull';
+  var FREE = 'Free · One-on-one with Dan’s team · No obligation, no credit pull';
   var HTML =
   '<div class="sec"><div class="w" style="text-align:center">' +
     '<span class="pill">FREE ONE-ON-ONE CONSULTATION FOR HOMEOWNERS</span>' +
@@ -99,7 +99,7 @@
     cta('hero', 'YES! Schedule My FREE One-on-One Consultation', FREE) +
     '<div class="hero">' +
       '<div class="get" style="text-align:left"><span class="eye" style="text-align:left">WHAT YOU’LL GET</span>' +
-        '<div class="i"><div><h3>Your real payoff date</h3><p>Dan runs your balance, income and spending, plus your car, card and student loan debt, through the Wealth Builder math. You see the year your home could be paid off.</p></div></div>' +
+        '<div class="i"><div><h3>Your real payoff date</h3><p>Your advisor runs your balance, income and spending, plus your car, card and student loan debt, through the Wealth Builder math. You see the year your home could be paid off.</p></div></div>' +
         '<div class="i"><div><h3>A side-by-side comparison</h3><p>Your current mortgage vs. extra payments vs. the Wealth Builder first-lien HELOC, so you can see what actually changes and what doesn’t.</p></div></div>' +
         '<div class="i"><div><h3>A straight answer on fit</h3><p>Some homeowners should do this. Some should skip it. You’ll know which one you are, and why, before anything goes further.</p></div></div>' +
       '</div>' +
@@ -117,7 +117,7 @@
     '<span class="eye">AN ILLUSTRATION OF THE MATH</span><h2>Here’s What the Numbers Can Look Like</h2>' +
     '<p class="lead">A $200,000 mortgage, $6,600 a month take-home pay, $4,100 a month spending. That leaves $2,500 a month working against the balance.</p>' +
     '<div class="math"><div><small>STANDARD 30-YEAR</small><b>30 yrs</b><span>Payoff on schedule</span></div><div><small>WEALTH BUILDER</small><b>9.0 yrs</b><span>With $2,500/mo against the balance</span></div><div><small>YOUR NUMBERS</small><b>?</b><span><a class="lk" href="/wealth-builder#wb3-run" data-tru-cta="fc-run">Run them in 30 seconds</a></span></div></div>' +
-    '<p class="fine">Illustration only, using a 6.99% demo rate. Not a quote or a commitment to lend. Wealth Builder rates are variable and your results depend on your rate, income, spending, credit and equity. Extra payments on a regular mortgage also shorten the payoff; Dan will show you the difference on your call.</p>' +
+    '<p class="fine">Illustration only, using a 6.99% demo rate. Not a quote or a commitment to lend. Wealth Builder rates are variable and your results depend on your rate, income, spending, credit and equity. Extra payments on a regular mortgage also shorten the payoff; your advisor will show you the difference on your call.</p>' +
     cta('math', 'YES! Show Me My Numbers', FREE) +
   '</div></div>' +
 
@@ -144,14 +144,14 @@
     '<span class="eye">MEET YOUR ADVISOR</span><h2>Real Person. 38 Years of Mortgage Experience.</h2>' +
     '<div class="meet" style="margin-top:18px"><img src="' + PHOTO + '" alt="Dan Frio"><div><h3>Dan Frio, Mortgage Advisor</h3>' +
     '<p>Dan has been in mortgage lending since 1989. He hosts The Rate Update on YouTube, where he breaks down rates, the housing market and strategies like the Wealth Builder in plain English, and he has been interviewed by NewsNation, Yahoo Finance, Homes.com and The Hill.</p>' +
-    '<p>On your call, Dan works your actual numbers, compares 30+ lenders, and tells you straight whether the Wealth Builder fits, or whether something simpler would serve you better.</p></div></div>' +
+    '<p>On your call, Dan’s team works your actual numbers, compares 30+ lenders, and tells you straight whether the Wealth Builder fits, or whether something simpler would serve you better.</p></div></div>' +
   '</div></div>' +
 
   '<div class="sec"><div class="w">' +
     '<span class="eye">WHAT’S THE CATCH?</span><h2>Questions Homeowners Ask</h2>' +
     '<details><summary>Does under 10 years sound too good to be true?</summary><p>It depends on your numbers. The payoff comes from putting the money you have left each month against your balance every day. If little is left over, the payoff is slower. That’s exactly what the consultation shows you. Results vary and no payoff date is guaranteed.</p></details>' +
     '<details><summary>Is the Wealth Builder a refinance?</summary><p>Yes. It replaces your current mortgage with a first-lien home equity line of credit (HELOC). The rate is variable, and it’s subject to credit approval, income and equity requirements.</p></details>' +
-    '<details><summary>Why not just make extra payments on my mortgage?</summary><p>Extra payments work too, and Dan will show you that side by side. The difference is how your cash flows: with a first-lien HELOC, your paycheck lowers the balance the day it lands, and the money stays available when you need it.</p></details>' +
+    '<details><summary>Why not just make extra payments on my mortgage?</summary><p>Extra payments work too, and your advisor will show you that side by side. The difference is how your cash flows: with a first-lien HELOC, your paycheck lowers the balance the day it lands, and the money stays available when you need it.</p></details>' +
     '<details><summary>Who will I be talking to?</summary><p>A licensed mortgage advisor on Dan’s team at PBT Bancorp. Mortgage products are originated by PBT Bancorp, NMLS #257781.</p></details>' +
     '<details><summary>Does booking the call affect my credit?</summary><p>No. The consultation is free, there’s no obligation, and no credit is pulled to talk through your numbers.</p></details>' +
   '</div></div>' +
