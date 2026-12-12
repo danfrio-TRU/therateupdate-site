@@ -1,0 +1,15 @@
+TRU favicon set (The Rate Update) - Dec 12, 2026
+Navy #0f2a4a tile, gold #e0b445 "TRU".
+
+Paste these lines inside the <head> of any site or page:
+
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@b4d8aeaed73f27fe6cca56813f92c5e6839cf064/brand/favicon/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@b4d8aeaed73f27fe6cca56813f92c5e6839cf064/brand/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@b4d8aeaed73f27fe6cca56813f92c5e6839cf064/brand/favicon/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@b4d8aeaed73f27fe6cca56813f92c5e6839cf064/brand/favicon/favicon-192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@b4d8aeaed73f27fe6cca56813f92c5e6839cf064/brand/favicon/apple-touch-icon.png">
+<link rel="manifest" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@b4d8aeaed73f27fe6cca56813f92c5e6839cf064/brand/favicon/site.webmanifest">
+<meta name="theme-color" content="#0f2a4a">
+
+Lovable apps: upload favicon.ico (or favicon-32x32.png) as the project favicon.
+LenderHomePage / Shopify / WordPress: upload favicon-512x512.png in the site's favicon/site-icon setting.
