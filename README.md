@@ -70,3 +70,4 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 - v66 (Dec 12, 2026): site-fixes v4 removes AOL from the /compare-loan-estimates "As featured in" strip.
 - v67 (Dec 12, 2026): site-fixes v5 restores the Tools & Videos tab on /first-time-home-buyer and /down-payment-assistance; "15-minute call" wording now "free call".
 - v68 (Dec 12, 2026): calc-overlay-v1 (calculators and TRU Credit Scores guides open inside the site) + buyer-path-v1 (Talk to our team on Alan booking buttons, How Much Can I Afford + Today's Rates in Buy a Home menu and homepage door, one pre-approval page, on-site credit score page, Program Matcher moved up).
+- v69 (Dec 12, 2026): buyer-path placement fix for the Program Matcher.
