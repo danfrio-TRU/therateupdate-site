@@ -70,11 +70,14 @@
 
   function matcher() {
     if (P !== '/first-time-home-buyer') return true;
-    var m = document.getElementById('tru-ftg'), f = document.getElementById('tru-fthb'); if (!m || !f) return false;
-    var row = f.closest('.row'); if (!row || !row.parentNode) return false;
-    if (row.nextSibling !== m) row.parentNode.insertBefore(m, row.nextSibling);
+    // Right after the first block of #tru-fthb (down payment by program + credit), before the call CTA.
+    var m = document.getElementById('tru-ftg'), f = document.getElementById('tru-fthb'); if (!m || !f || !f.firstElementChild) return false;
+    var first = f.firstElementChild === m ? m.nextElementSibling : f.firstElementChild;
+    if (first && first.nextElementSibling !== m) f.insertBefore(m, first.nextElementSibling);
     return true;
   }
+  // The page's own script moves #tru-ftg out of the H1 row on window load; put it back after that.
+  window.addEventListener('load', function () { setTimeout(function () { try { matcher(); } catch (e) {} }, 60); setTimeout(function () { try { matcher(); } catch (e) {} }, 3000); });
 
   var n = 0;
   (function poll() {
