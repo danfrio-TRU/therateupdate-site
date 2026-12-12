@@ -10,7 +10,7 @@
 (function () {
   var P = location.pathname.replace(/\/+$/, '');
   if (P !== '/free-consultation' || window.__truFC) return; window.__truFC = true;
-  var BOOK = 'https://go.oncehub.com/solvitmortgagealan';
+  var BOOK = 'https://go.oncehub.com/pbtb-wealth-builder'; /* Dec 12: Alan's Wealth Builder booking page (program-specific link) */
   var PHOTO = 'https://d2vfmc14ehtaht.cloudfront.net/1a8007e60e0d27a133/10c57cf93a7fe25f5eafc9e04d3cc1cb8203bc8c.jpg';
   document.documentElement.classList.remove('tru-strip');
   var css = [
