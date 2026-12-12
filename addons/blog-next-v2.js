@@ -29,7 +29,7 @@ function topic(){
  return best}
 function box(){var c=TOP[topic()];var d=document.createElement("aside");d.className="tru-bnext";d.id="tru-bnext";d.setAttribute("aria-label","Your next step with Dan Frio");
  d.innerHTML='<span class="k">'+c.k+'</span><span class="t">'+c.t+'</span><p>'+c.p+'</p><div class="a"><a href="'+c.a[0][0]+'" data-tru-cta="blog-next-1">'+c.a[0][1]+'</a><a href="'+c.a[1][0]+'" data-tru-cta="blog-next-2">'+c.a[1][1]+'</a></div>'+
- '<p class="sh">Start here: <a style="color:#f3d28d" href="/home-buyers" data-tru-cta="blog-start-buy">Buying a home</a> · <a style="color:#f3d28d" href="/homeowners" data-tru-cta="blog-start-own">I own a home</a> · <a style="color:#f3d28d" href="/investors" data-tru-cta="blog-start-inv">I invest</a> · <a style="color:#f3d28d" href="/book-a-call" data-tru-cta="blog-start-book">Book a free call</a></p>'+
+ '<p class="sh">Start here: <a style="color:#f3d28d!important" href="/home-buyers" data-tru-cta="blog-start-buy">Buying a home</a> · <a style="color:#f3d28d!important" href="/homeowners" data-tru-cta="blog-start-own">I own a home</a> · <a style="color:#f3d28d!important" href="/investors" data-tru-cta="blog-start-inv">I invest</a> · <a style="color:#f3d28d!important" href="/book-a-call" data-tru-cta="blog-start-book">Book a free call</a></p>'+
  '<p class="f">Not all borrowers qualify. Mortgage products are originated by PBT Bancorp, NMLS #257781. Dan Frio, NMLS #246527. Equal Housing Lender.</p>';
  d.setAttribute("data-topic",topic());
  return d}
