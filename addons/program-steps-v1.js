@@ -83,31 +83,35 @@
       a.setAttribute('href', '#tru-learn'); var sp = a.querySelector('span'); if (sp) sp.textContent = 'Watch Dan explain it';
     });
   }
+  function visH1() { return [].slice.call(document.querySelectorAll('h1')).filter(function (h) { return h.offsetParent !== null; })[0]; }
   function top() {
     if (noTop) return true;
-    var h1 = document.querySelector('h1'); if (!h1) return false;
-    if (document.querySelector('.tru-p4[data-w="top"]')) return true;
+    var h1 = visH1(); if (!h1) return false;
+    var b = document.querySelector('.tru-p4[data-w="top"]');
+    if (b && b.offsetParent !== null && b.isConnected) return true;
     var after = h1, n = h1.nextElementSibling;
     if (n && n.tagName === 'P' && n.textContent.trim().length > 20) after = n;
-    var b = bar('top'); b.setAttribute('data-w', 'top');
+    if (!b) { b = bar('top'); b.setAttribute('data-w', 'top'); }
     after.parentNode.insertBefore(b, after.nextSibling);
-    return true;
+    return b.offsetParent !== null;
   }
   function bottom() {
     var f = document.querySelector('footer'); if (!f) return false;
-    if (document.getElementById('tru-p4-end')) return true;
+    var ex = document.getElementById('tru-p4-end');
+    if (ex && ex.isConnected && ex.offsetParent !== null) return true;
+    if (ex) ex.remove();
     var s = document.createElement('section'); s.id = 'tru-p4-end';
     s.innerHTML = '<div class="in"><h2>Your Next Step</h2><p>Learn it, run your numbers, talk it through with Dan, or apply once to 30+ lenders.</p></div>';
     s.firstChild.appendChild(bar('bottom'));
     f.parentNode.insertBefore(s, f);
     return true;
   }
-  var n = 0, a = false, b = false;
+  var n = 0;
   (function poll() {
-    try { a = a || top(); } catch (e) { a = true; }
-    try { b = b || bottom(); } catch (e) { b = true; }
+    // keep checking for ~8s: some pages rebuild their top or bottom after load
+    try { top(); } catch (e) {}
+    try { bottom(); } catch (e) {}
     if (n >= 10) { try { markLearn(); } catch (e) {} }
-    if (a && b && n > 15) return;
-    if (++n < 60) setTimeout(poll, 200);
+    if (++n < 40) setTimeout(poll, 200);
   })();
 })();
