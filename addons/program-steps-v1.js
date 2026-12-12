@@ -43,7 +43,7 @@
   var noTop = P === '/5-day-heloc';
 
   var css = [
-    '.tru-p4{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:14px 0 20px;max-width:900px}',
+    '.tru-p4,div.tru-p4{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:14px 0 20px;max-width:900px}',
     '.tru-p4 a{display:flex;flex-direction:column;gap:2px;padding:11px 12px;border-radius:10px;text-decoration:none!important;border:1.5px solid #d8e0ea;background:#fff;color:#0f2a4a!important;text-align:left;line-height:1.25}',
     '.tru-p4 a:hover{border-color:#0f2a4a}',
     '.tru-p4 a i{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.08em;color:#b07d14}',
@@ -51,7 +51,7 @@
     '.tru-p4 a span{font-size:12.5px;color:#4a5a70}',
     '.tru-p4 a.bk{background:#0f2a4a;border-color:#0f2a4a;color:#fff!important}.tru-p4 a.bk i{color:#e0b445}.tru-p4 a.bk span{color:#cfdbea}',
     '.tru-p4 a.ap{background:#13804a;border-color:#13804a;color:#fff!important}.tru-p4 a.ap i{color:#f3d28d}.tru-p4 a.ap span{color:#dff1e6}',
-    '#tru-p4-end{background:#f4f7fb;border-top:1px solid #e2e7ee;padding:26px 16px 30px}',
+    '#tru-p4-end{display:block!important;background:#f4f7fb;border-top:1px solid #e2e7ee;padding:26px 16px 30px}',
     '#tru-p4-end .in{max-width:1100px;margin:0 auto}',
     '#tru-p4-end h2{margin:0 0 4px!important;font-size:24px!important;font-weight:800;color:#0f2a4a;text-align:center}',
     '#tru-p4-end p{margin:0 0 6px;text-align:center;color:#4a5a70}',
@@ -67,7 +67,7 @@
     var learnHref = v ? '#tru-learn' : A[aud];
     var learnSub = v ? 'Watch Dan explain it' : 'Start Here guide and videos';
     var ext = run[2] ? ' target="_blank" rel="noopener"' : '';
-    var d = document.createElement('nav'); d.className = 'tru-p4'; d.setAttribute('aria-label', 'Your next step');
+    var d = document.createElement('div'); d.className = 'tru-p4'; d.setAttribute('role', 'navigation'); d.setAttribute('aria-label', 'Your next step');
     d.innerHTML =
       '<a href="' + learnHref + '" data-tru-cta="prog-learn-' + where + '"><i>1 · LEARN</i><b>Watch &amp; learn</b><span>' + learnSub + '</span></a>' +
       '<a href="' + run[0] + '"' + ext + ' data-tru-cta="prog-run-' + where + '"><i>2 · RUN THE NUMBERS</i><b>Run my numbers</b><span>' + run[1] + '</span></a>' +
@@ -100,7 +100,7 @@
     var ex = document.getElementById('tru-p4-end');
     if (ex && ex.isConnected && ex.offsetParent !== null) return true;
     if (ex) ex.remove();
-    var s = document.createElement('section'); s.id = 'tru-p4-end';
+    var s = document.createElement('div'); s.id = 'tru-p4-end'; s.setAttribute('role', 'region'); s.setAttribute('aria-label', 'Your next step');
     s.innerHTML = '<div class="in"><h2>Your Next Step</h2><p>Learn it, run your numbers, talk it through with Dan, or apply once to 30+ lenders.</p></div>';
     s.firstChild.appendChild(bar('bottom'));
     f.parentNode.insertBefore(s, f);
