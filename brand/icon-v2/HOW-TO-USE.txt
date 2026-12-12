@@ -1,0 +1,9 @@
+TRU icon set v2 (Dec 12, 2026) — main logo = gold coin TRU (logo 1); tiny sizes (16/32/48 + .ico) = flat version.
+Paste in the <head> of any TRU site:
+<link rel="icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@main/brand/icon-v2/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@main/brand/icon-v2/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@main/brand/icon-v2/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@main/brand/icon-v2/favicon-192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@main/brand/icon-v2/apple-touch-icon.png">
+<meta name="theme-color" content="#103860">
+Full logo for avatars/headers: tru-logo-full-1024.png
