@@ -23,7 +23,7 @@
     '#navbar-top .tru-ns-tag{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:999px;background:#d4a24a;color:#0b2744;font-size:10px;font-weight:800;letter-spacing:.04em;vertical-align:1px}',
     '#navbar-top a.tru-ns-feat{font-weight:800!important;color:#f3d28d!important}',
     '@media (min-width:992px){#navbar-top .navbar-nav.tru-ns{justify-content:center!important;gap:10px}#navbar-top .navbar-nav.tru-ns>li>a.nav-link{font-size:16px;font-weight:700}}',
-    '@media (max-width:991.98px){#navbar-top .navbar-nav.tru-ns>li>a.nav-link{font-size:17px;font-weight:700;padding-top:12px!important;padding-bottom:12px!important}}'
+    '@media (max-width:991.98px){#navbar-top .navbar-nav.tru-ns>li>a.nav-link{font-size:17px;font-weight:700;padding-top:12px!important;padding-bottom:12px!important}#navbar-top .dropdown-menu a.tru-ns-feat{padding-left:16px!important}}'
   ].join('\n');
   var st = document.createElement('style'); st.id = 'tru-nav-simple-v1'; st.textContent = css;
   (document.head || document.documentElement).appendChild(st);
