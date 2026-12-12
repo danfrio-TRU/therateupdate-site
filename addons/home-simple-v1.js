@@ -5,6 +5,8 @@
    -> As featured in -> Wealth Builder video -> How it works -> FAQ -> Reviews -> "Explore more" (folded).
  Folded, not deleted (Google still reads folded text): the buyer / homeowner / investor rows, the Wall Street
  TRU-or-FAKE forecast, Dan in the News, and Popular Mortgage Questions. Links to those sections open them.
+ The older homepage script re-sorts sections for 25s after load; a watcher puts them back each time.
+ Dan in the News: the AOL logo and "and AOL" mention are hidden (AOL is not to be claimed).
  Clicks tagged data-tru-cta home-door-* for PostHog. Undo: point the loader back at the previous version.
  Dan Frio NMLS #246527 | PBT Bancorp NMLS #257781 */
 (function () {
@@ -85,42 +87,60 @@
       if (a.target) n.target = a.target; if (a.rel) n.rel = a.rel;
       tools.appendChild(n);
     });
-    if (tools.querySelectorAll('a').length) box.appendChild(tools);
+    if (!/vantagescore/i.test(tools.textContent)) tools.appendChild(el('a', { href: 'https://creditscoresandmore.com/vantagescore-mortgage-score-free/', target: '_blank', rel: 'noopener', 'data-tru-cta': 'home-tool-free-vantagescore' }, 'Free VantageScore'));
+    box.appendChild(tools);
     card.parentNode.insertBefore(box, card);
     card.style.display = 'none';
     return true;
   }
 
-  function moveVideo() {
-    var w = document.getElementById('tru-wbf'), asf = document.getElementById('tru-asf');
-    if (!w || !asf) return false;
-    asf.parentNode.insertBefore(w, asf.nextSibling);
-    return true;
-  }
-
-  function fold(title, sub, nodes, id) {
-    var d = el('details', id ? { id: id } : {});
+  function fold(title, sub, id) {
+    var d = el('details', { id: id });
     d.appendChild(el('summary', {}, '<span>' + title + (sub ? '<small>' + sub + '</small>' : '') + '</span>'));
-    var b = el('div', { 'class': 'mb' }); nodes.forEach(function (n) { if (n) b.appendChild(n); }); d.appendChild(b);
+    d.appendChild(el('div', { 'class': 'mb' }));
     return d;
   }
-
+  var wrap = null;
+  var SLOTS = [['tru-rows-buy', 'For home buyers', 'Rent vs. buy, the 12 steps to buying a home', 'tru-more-buy'],
+    ['tru-rows-own', 'For homeowners', 'The TRU Test on your Loan Estimate, rate alerts, home equity', 'tru-more-own'],
+    ['tru-rows-inv', 'For investors', 'DSCR, bank statement and no-doc loans', 'tru-more-inv'],
+    ['tru-orfake', 'Wall Street made a forecast. Is it TRU or FAKE?', 'Dan checks the big predictions', 'tru-more-orf'],
+    ['tru-media', 'Dan Frio in the news', 'NewsNation, Yahoo Finance, The Hill, Homes.com', 'tru-more-news'],
+    ['tru-dir', 'Popular mortgage questions, answered', 'Buying, owning, investing, realtors', 'tru-more-dir']];
+  function reviewsSec() { return [].slice.call(document.querySelectorAll('section')).filter(function (s) { return /Client Reviews/.test((s.querySelector('h2') || {}).textContent || ''); })[0]; }
   function more() {
-    var rows = document.getElementById('tru-rows'), media = document.getElementById('tru-media'), dir = document.getElementById('tru-dir');
-    var reviews = [].slice.call(document.querySelectorAll('section')).filter(function (s) { return /Client Reviews/.test((s.querySelector('h2') || {}).textContent || ''); })[0];
-    if (!rows || !media || !reviews) return false;
-    var buy = document.getElementById('tru-rows-buy'), own = document.getElementById('tru-rows-own'), inv = document.getElementById('tru-rows-inv');
-    var orf = document.getElementById('tru-orfake');
-    var wrap = el('section', { id: 'tru-more' }, '<h2>Explore More</h2>');
-    if (buy) wrap.appendChild(fold('For home buyers', 'Rent vs. buy, the 12 steps to buying a home', [buy], 'tru-more-buy'));
-    if (own) wrap.appendChild(fold('For homeowners', 'The TRU Test on your Loan Estimate, rate alerts, home equity', [own], 'tru-more-own'));
-    if (inv) wrap.appendChild(fold('For investors', 'DSCR, bank statement and no-doc loans', [inv], 'tru-more-inv'));
-    if (orf) wrap.appendChild(fold('Wall Street made a forecast. Is it TRU or FAKE?', 'Dan checks the big predictions', [orf], 'tru-more-orf'));
-    wrap.appendChild(fold('Dan Frio in the news', 'NewsNation, Yahoo Finance, The Hill, Homes.com', [media], 'tru-more-news'));
-    if (dir) wrap.appendChild(fold('Popular mortgage questions, answered', 'Buying, owning, investing, realtors', [dir], 'tru-more-dir'));
-    reviews.parentNode.insertBefore(wrap, reviews.nextSibling);
-    if (!rows.children.length) rows.style.display = 'none';
+    var reviews = reviewsSec();
+    if (!reviews || !document.getElementById('tru-rows') || !document.getElementById('tru-media')) return false;
+    if (!wrap) {
+      wrap = el('section', { id: 'tru-more' }, '<h2>Explore More</h2>');
+      SLOTS.forEach(function (x) { wrap.appendChild(fold(x[1], x[2], x[3])); });
+    }
+    place();
+    try { new MutationObserver(place).observe(document.body, { childList: true }); } catch (e) {}
     return true;
+  }
+  var placing = false;
+  function place() {
+    if (placing || !wrap) return; placing = true;
+    try {
+      var reviews = reviewsSec();
+      if (reviews && reviews.parentNode && reviews.nextElementSibling !== wrap) reviews.parentNode.insertBefore(wrap, reviews.nextSibling);
+      SLOTS.forEach(function (x) {
+        var n = document.getElementById(x[0]), d = document.getElementById(x[3]);
+        if (n && d) { var b = d.querySelector('.mb'); if (n.parentNode !== b) b.appendChild(n); d.style.display = ''; }
+        else if (d && !n) d.style.display = 'none';
+      });
+      var rows = document.getElementById('tru-rows'); if (rows && !rows.children.length) rows.style.display = 'none';
+      var w = document.getElementById('tru-wbf'), asf = document.getElementById('tru-asf');
+      if (w && asf && asf.parentNode && asf.nextElementSibling !== w) asf.parentNode.insertBefore(w, asf.nextSibling);
+      // Dan's media rule: AOL is not claimed as an outlet
+      var m = document.getElementById('tru-media');
+      if (m && !m.getAttribute('data-noaol')) {
+        [].forEach.call(m.querySelectorAll('.m-logos span'), function (sp) { if (/^\s*AOL\s*$/.test(sp.textContent)) sp.style.display = 'none'; });
+        [].forEach.call(m.querySelectorAll('span, p'), function (sp) { if (/Also published by The Hill, Yahoo Finance and AOL\./.test(sp.textContent) && sp.children.length === 0) sp.textContent = sp.textContent.replace('The Hill, Yahoo Finance and AOL.', 'The Hill and Yahoo Finance.'); });
+        if (m.querySelector('.m-logos')) m.setAttribute('data-noaol', '1');
+      }
+    } finally { placing = false; }
   }
 
   // links or #hashes that point into a folded section open it
@@ -140,8 +160,8 @@
 
   var n = 0;
   (function poll() {
-    var a = step('doors', doors), b = step('video', moveVideo), c = step('more', more);
-    if (a && b && c) { if (location.hash) openFor(location.hash.slice(1)); return; }
+    var a = step('doors', doors), c = step('more', more);
+    if (a && c) { if (location.hash) openFor(location.hash.slice(1)); return; }
     if (++n < 60) setTimeout(poll, 200);
   })();
 })();
