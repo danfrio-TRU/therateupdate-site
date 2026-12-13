@@ -130,3 +130,7 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 
 ## v99 (Dec 13, 2026)
 - find-start-v1 (every page): "Search" button in the header + search bar in the homepage hero. Instant results from a built-in index (programs, calculators, guides, top articles + every menu link) with everyday words (refi, home equity, veteran, airbnb, self-employed, 62...). "Not sure where to start?" guide in the same panel and under the homepage choices: goal (buy/own/invest/just looking) -> situation -> right starting page. PostHog: site_search, site_search_opened, start_guide. IDs use tru-srch (the homepage already has #tru-find).
+
+## v100 (Dec 13, 2026)
+- ux-fixes-dec13-v1: /rate-watch 3-step how-it-works + refinance-review/today-rates option under the sign-up button; sitewide "Before you apply" panel on the first /apply-now click per visit (what to have ready, ~15 min, one credit pull, what happens next; Start my application / Talk to us first); /tru-pulse-survey whole consent box ticks the checkbox.
+- calc-next-v3: Wealth Builder payoff calculator (#wb3-run) gets the next-step box.
