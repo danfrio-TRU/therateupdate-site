@@ -82,3 +82,4 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 - v78 (Dec 13, 2026): program-guides v2 keeps the FHA/VA guides open (fold-v5 skips them).
 - v79 (Dec 13, 2026): program-guides v3 adds the conventional loan guide on /loan-programs/conventional-loans.
 - v80 (Dec 13, 2026): blog-next v3 - buyer box leads with /how-much-house-can-i-afford and links the first-time guide; Loan Estimate posts get an LE Review box; Start here row adds First-time buyers.
+- v81 (Dec 13, 2026): blog-next v4 scores rates/market words so rates posts get the rate box.
