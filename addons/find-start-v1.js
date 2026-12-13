@@ -218,9 +218,7 @@
     var b = document.createElement('button'); b.type = 'button'; b.id = 'tru-fhead'; b.className = 'tru-fbtn'; b.innerHTML = ICON + 'Search'; b.setAttribute('data-tru-cta', 'find-open-header');
     b.addEventListener('click', function () { open('search'); });
     bk.parentNode.insertBefore(b, bk);
-    var m = document.createElement('button'); m.type = 'button'; m.id = 'tru-fmob'; m.setAttribute('aria-label', 'Search the site'); m.setAttribute('data-tru-cta', 'find-open-mobile');
-    m.innerHTML = ICON.replace('#103860', '#fff');
-    m.addEventListener('click', function () { open('search'); }); document.body.appendChild(m);
+
     return true;
   }
   function homeBar() {
