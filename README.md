@@ -85,3 +85,4 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 - v81 (Dec 13, 2026): blog-next v4 scores rates/market words so rates posts get the rate box.
 - v82 (Dec 13, 2026): homeowner-path v1 on every page - /homeowners goal panel (Wealth Builder first), rate-and-term guide on /refinance-rates, /home-refinance forwards to /refinance-rates, new /cash-out-refinance and /heloc page content, I Own a Home menu rebuilt, HELOC app program-list links go to /heloc.
 - v83 (Dec 13, 2026): homeowner-path v2 - goal panel sits below the /homeowners hero lead.
+- v84 (Dec 13, 2026): homeowner-path v3 adds the Wealth Builder state availability note on /heloc.
