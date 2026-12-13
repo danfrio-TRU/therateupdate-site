@@ -76,5 +76,9 @@
       last = g.parentElement || last;
     }
     last.parentNode.insertBefore(build(), last.nextSibling);
+    if (P === '/how-much-house-can-i-afford') {
+      var ren = function () { [].forEach.call(document.querySelectorAll('#tru-af p.step'), function (p) { if (/YOUR NEXT STEP/i.test(p.textContent)) p.textContent = 'WATCH FIRST'; }); };
+      ren(); new MutationObserver(ren).observe(document.getElementById('af-out'), { childList: true, subtree: true });
+    }
   })();
 })();
