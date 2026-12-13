@@ -4,7 +4,7 @@
    2) "Before you apply" (every page): the first click on an /apply-now link in a visit opens a short panel - what to have
       ready, ~15 minutes, one credit pull, what happens next - with "Start my application" (continues to /apply-now) and
       "Talk to us first". Shown once per visit; later clicks go straight through. PostHog: apply_prep (shown/continue/book).
-   3) /tru-pulse-survey: the email consent checkbox had no size on screen (rage clicks) - it now shows as a normal box.
+   3) /tru-pulse-survey: a visitor rage-clicked the gray consent box - only the small square and its text ticked it. Now a click anywhere in the box ticks it.
    Dan Frio NMLS #246527 | PBT Bancorp NMLS #257781 */
 (function () {
   if (window.__truUX13) return; window.__truUX13 = true;
@@ -15,7 +15,13 @@
 
   // 3) Pulse survey consent checkbox
   if (P === '/tru-pulse-survey') {
-    css('#q-consent{display:flex!important;gap:10px;align-items:flex-start}#q-consent input[type=checkbox]{-webkit-appearance:checkbox!important;appearance:auto!important;display:inline-block!important;position:static!important;opacity:1!important;visibility:visible!important;width:22px!important;height:22px!important;min-width:22px;margin:2px 0 0!important;flex:none;accent-color:#103860;cursor:pointer;clip:auto!important}#q-consent label{cursor:pointer}');
+    css('#q-consent{cursor:pointer}');
+    document.addEventListener('click', function (e) {
+      var c = e.target && e.target.closest ? e.target.closest('#q-consent') : null; if (!c) return;
+      if (e.target.closest('input,label,a')) return;
+      var cb = c.querySelector('input[type=checkbox]'); if (!cb) return;
+      cb.checked = !cb.checked; cb.dispatchEvent(new Event('change', { bubbles: true }));
+    });
   }
 
   // 1) Rate Watch
