@@ -121,3 +121,6 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 
 ## v96 (Dec 13, 2026)
 - contact-links-v1 (every page): plain-text phone numbers (footer) become tap-to-call links; all tel: links normalized to tel:+18447755626; (630) 360-3490 shown and dialed as (844) 775-5626. mailto: links unchanged.
+
+## v97 (Dec 13, 2026)
+- first-screen-v1 (from PostHog review): /book-a-call calendar moved under the heading, taller (no inner scroll), hours/slogan/note below it; homepage hero tightened so the buy/own/invest choices are on the first screen.
