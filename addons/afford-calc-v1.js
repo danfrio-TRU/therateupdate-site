@@ -195,6 +195,17 @@
 
   function loadRates() {
     fetch('/todays-rates', { credentials: 'same-origin' }).then(function (r) { return r.text(); }).then(function (h) {
+      // The rates table is filled by a script on /todays-rates: var ASOF = "12/3/2026"; var ROWS = "30 Yr. Fixed~7.44 ~..|15 Yr. Fixed~6.99 ~..|..."
+      var ra = h.match(/var\s+ROWS\s*=\s*"([^"]+)"/), aa = h.match(/var\s+ASOF\s*=\s*"([^"]+)"/);
+      if (aa) RATE_DATE = aa[1];
+      if (ra) ra[1].split('|').forEach(function (row) {
+        var c = row.split('~'), name = (c[0] || '').trim(), v = parseFloat(c[1]);
+        if (!(v > 2 && v < 15)) return;
+        if (/^30 Yr\.? Fixed/i.test(name)) RATES.conv = v;
+        else if (/^15 Yr\.? Fixed/i.test(name)) RATES.conv15 = v;
+        else if (/^30 Yr\.? FHA/i.test(name)) { RATES.fha = v; RATES.usda = v; }
+        else if (/^30 Yr\.? VA/i.test(name)) RATES.va = v;
+      });
       var d = new DOMParser().parseFromString(h, 'text/html');
       [].forEach.call(d.querySelectorAll('tr'), function (tr) {
         var td = tr.querySelectorAll('td'); if (td.length < 2) return;
