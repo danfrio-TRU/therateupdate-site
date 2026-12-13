@@ -137,3 +137,8 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 
 ## v101 (Dec 13, 2026)
 - reviews-near-cta-v1: the 3 positive Facebook recommendations (Carol D., Doug C., Robert O., word for word) shown one per box inside the calculator next-step boxes and the Before-you-apply panel, rotated by page, with a See reviews link. No star ratings (Facebook recommendations have none).
+
+## Dec 13, 2026 - Custom Header Snippet: TRU ANTI-JUMP block (not in the loader)
+- Added at the very top of LenderHomePage > Integrations > Custom Header Snippet, between <!-- TRU ANTI-JUMP Start --> and <!-- TRU ANTI-JUMP End -->. Desktop only (768px+): body > section.is-section / section.py-5 / footer stay visibility:hidden until the page stops changing for 250ms after DOMContentLoaded (hard cap 1.4s), then html gets .tru-ready. Header, menu and top strips show immediately.
+- Why: PostHog real-visitor web vitals showed desktop layout shift (CLS) p75 0.273 (poor): /mortgage-calculators 0.85, /rent-vs-buy-a-home 0.40, /refinance-rates 0.38, /todays-rates 0.33, homepage 0.25. After: lab CLS 0.01-0.05, LCP 0.3-1.7s.
+- Undo: delete that block and Save Other Integrations, then clear cache.
