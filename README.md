@@ -109,3 +109,6 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 
 ## v92 (Dec 13, 2026)
 - homeowner-path-v6: /heloc cards show program details on the page (Express, 2nd-lien, fixed, renovation, bridge, investment) instead of linking to the Home Equity app; new Land Loan (#land) and New Construction 1st-Lien Line (#newc) cards + goal-table rows; every tru-equity-compass link sitewide maps to its /heloc section (submit-scenario -> HELOC booking); /heloc#id opens that card details.
+
+## v93 (Dec 13, 2026)
+- funnel-v3: phone bottom bar (Book a free call + Apply now) on every /blog/ post. Booking matches the post: buyer posts -> pbtb-home-buyers, homeowner/HELOC/Loan Estimate posts -> pbtb-refinance-heloc, investor posts -> pbtb-investor-loans, news/politics posts -> /book-a-call. PostHog: funnel-bar-book / funnel-bar-apply.
