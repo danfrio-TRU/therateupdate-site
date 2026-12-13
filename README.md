@@ -103,3 +103,6 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 - data/rates.json is refreshed every weekday by GitHub Actions (.github/workflows/daily-rates.yml → scripts/update_rates.py) from the Mortgage News Daily Rate Index. Runs ~9:10am, ~4:10pm and ~6:10pm ET; commits only when the numbers change. Manual run: Actions → Daily rates → Run workflow.
 - addons/rates-daily-v1.js (every page, loads before the calculators): answers the calculators' /todays-rates request from rates.json; rebuilds the /todays-rates snapshot table + as-of date; adds "For demonstration purposes only…" with Apply / book-a-call links under every calculator rate and under the /todays-rates table.
 - The old LenderHomePage ROWS/ASOF lines on /todays-rates no longer need hand edits.
+
+## v91 (Dec 13, 2026)
+- rates-daily-v2: /todays-rates "Index last updated" date re-applied after the page script; shorter demo line.
