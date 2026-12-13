@@ -11,8 +11,9 @@
   function css(t) { var s = document.createElement('style'); s.textContent = t; (document.head || document.documentElement).appendChild(s); }
   if (P === '/') {
     css('html.tru-home section.stackable-hero-d{padding-top:22px!important;padding-bottom:30px!important;min-height:0!important}' +
-      'html.tru-home section.stackable-hero-d h1{margin-top:8px!important}' +
-      '@media(max-width:767px){html.tru-home section.stackable-hero-d{padding-top:14px!important}html.tru-home section.stackable-hero-d h1{margin-top:4px!important}}');
+      'html.tru-home section.stackable-hero-d h1{margin-top:4px!important;margin-bottom:6px!important;font-size:38px!important;line-height:1.15!important}' +
+      'html.tru-home #tru-hero-sub{margin-bottom:10px!important}html.tru-home #tru-doors{margin-top:0!important}' +
+      '@media(max-width:767px){html.tru-home section.stackable-hero-d{padding-top:14px!important}html.tru-home section.stackable-hero-d h1{margin-top:2px!important;font-size:27px!important}}');
     return;
   }
   if (P !== '/book-a-call') return;
