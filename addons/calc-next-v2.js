@@ -68,6 +68,13 @@
     if (P === '/cash-out-refinance' || P === '/mortgage-basics/refinance') return;
     if (!document.getElementById('tru-cnext-css')) { var st = document.createElement('style'); st.id = 'tru-cnext-css'; st.textContent = css; document.head.appendChild(st); }
     var last = roots[roots.length - 1];
+    if (P === '/how-much-house-can-i-afford') {
+      // Put the box right under the two calculator columns, not under the whole page block.
+      var a = document.getElementById('af-inc'), o = document.getElementById('af-out');
+      if (!a || !o) { if (++n < 40) setTimeout(go, 400); return; }
+      var g = o; while (g.parentElement && !g.parentElement.contains(a)) g = g.parentElement;
+      last = g.parentElement || last;
+    }
     last.parentNode.insertBefore(build(), last.nextSibling);
   })();
 })();
