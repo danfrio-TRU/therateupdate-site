@@ -118,3 +118,6 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 
 ## v95 (Dec 13, 2026)
 - calc-next-v2: affordability calculator gets the same next-step box right under the two calculator columns; its in-results apply/book buttons hide, the 12-step video stays under "WATCH FIRST".
+
+## v96 (Dec 13, 2026)
+- contact-links-v1 (every page): plain-text phone numbers (footer) become tap-to-call links; all tel: links normalized to tel:+18447755626; (630) 360-3490 shown and dialed as (844) 775-5626. mailto: links unchanged.
