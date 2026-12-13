@@ -89,3 +89,4 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 - v85 (Dec 13, 2026): homeowner-path v4 - Illinois line under the Wealth Builder on /heloc and in the /homeowners panel.
 - v86 (Dec 13, 2026): investor-path v1 (/investors deal panel, Investors menu rebuilt with DSCR calculator, Airbnb DSCR, investment property loans and HELOC; no-income page "3 ways to qualify" section) + blog-next v5 (investor box leads with the DSCR calculator).
 - v87 (Dec 13, 2026): funnel v1 - /home-buyers hero/steps order, skyline banner hidden on buyer/homeowner/investor funnel pages, phone bottom bar (Book a free call + Apply now).
+- v88 (Dec 13, 2026): homeowner-path v5 - rate-and-term guide placed before the /refinance-rates FAQ (was above the H1); homepage I own a home card shows Wealth Builder, lower my rate, cash out, HELOC options.
