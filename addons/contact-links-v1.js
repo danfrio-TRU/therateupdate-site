@@ -12,7 +12,7 @@
   function fixLinks() {
     [].forEach.call(document.querySelectorAll('a[href^="tel:"]'), function (a) {
       if (a.getAttribute('data-tru-cl')) return;
-      var d = a.getAttribute('href').replace(/[^0-9]/g, '');
+      var raw = a.getAttribute('href'); try { raw = decodeURIComponent(raw); } catch (e) {} var d = raw.replace(/[^0-9]/g, '');
       if (/6303603490$/.test(d)) { a.setAttribute('href', 'tel:' + PUB); if (/360[ .-]?3490/.test(a.textContent)) a.textContent = a.textContent.replace(/\(?630\)?[ .-]?360[ .-]?3490/, PUBTXT); }
       else if (/8447755626$/.test(d)) a.setAttribute('href', 'tel:' + PUB);
       a.setAttribute('data-tru-cl', '1');
