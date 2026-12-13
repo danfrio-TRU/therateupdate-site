@@ -90,3 +90,10 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 - v86 (Dec 13, 2026): investor-path v1 (/investors deal panel, Investors menu rebuilt with DSCR calculator, Airbnb DSCR, investment property loans and HELOC; no-income page "3 ways to qualify" section) + blog-next v5 (investor box leads with the DSCR calculator).
 - v87 (Dec 13, 2026): funnel v1 - /home-buyers hero/steps order, skyline banner hidden on buyer/homeowner/investor funnel pages, phone bottom bar (Book a free call + Apply now).
 - v88 (Dec 13, 2026): homeowner-path v5 - rate-and-term guide placed before the /refinance-rates FAQ (was above the H1); homepage I own a home card shows Wealth Builder, lower my rate, cash out, HELOC options.
+
+## v89 (Dec 13, 2026) — commit 1ecb70879deb776e99b11fdf7334c839d4bd2e7e
+- funnel-v2.js (replaces funnel-v1) — investor funnel walk:
+  - /investors: deal doors (#tru-ip-doors) and the 4 next steps now sit right under the hero; calculator videos moved below them.
+  - /dscr-5-8-units: the 624px "DSCR vs Bank" banner image moves below the hero (capped at 420px) so the H1 is on the first screen.
+  - Homepage "I invest in real estate" card: "No income documentation" (a primary-home program) replaced by "Check if my rental qualifies (DSCR calculator)" → /dscr-calculator (data-tru-cta home-door-inv-dscr-calc).
+  - Phone bottom bar (Book a free call → pbtb-investor-loans / Apply now) added to the Airbnb DSCR post and the DSCR rent-needed post.
