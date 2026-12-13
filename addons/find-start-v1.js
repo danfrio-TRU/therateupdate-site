@@ -129,37 +129,37 @@
   };
   var GOALS = [['buy', 'Buy a home', 'First home or next home'], ['own', 'I own a home', 'Refinance, equity, pay off faster'], ['inv', 'Invest in real estate', 'Rentals, DSCR, 1-8 units'], ['look', 'Just looking', 'Rates, basics, videos']];
 
-  var css = '#tru-find-ov{position:fixed;inset:0;z-index:100000;background:rgba(8,24,44,.62);display:none;align-items:flex-start;justify-content:center;padding:6vh 12px 12px;font-family:Roboto,-apple-system,"Segoe UI",Arial,sans-serif}' +
-    '#tru-find-ov.on{display:flex}#tru-find-ov *{box-sizing:border-box;font-family:inherit!important}' +
-    '#tru-find{width:100%;max-width:680px;max-height:88vh;overflow:auto;background:#fff;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.3);padding:18px 18px 16px;color:#13233a}' +
-    '#tru-find .top{display:flex;gap:8px;align-items:center}#tru-find .x{border:0;background:#eef2f7;color:#103860;font-size:22px;width:40px;height:40px;border-radius:10px;cursor:pointer;flex:none}' +
+  var css = '#tru-srch-ov{position:fixed;inset:0;z-index:100000;background:rgba(8,24,44,.62);display:none;align-items:flex-start;justify-content:center;padding:6vh 12px 12px;font-family:Roboto,-apple-system,"Segoe UI",Arial,sans-serif}' +
+    '#tru-srch-ov.on{display:flex}#tru-srch-ov *{box-sizing:border-box;font-family:inherit!important}' +
+    '#tru-srch{width:100%;max-width:680px;max-height:88vh;overflow:auto;background:#fff;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.3);padding:18px 18px 16px;color:#13233a}' +
+    '#tru-srch .top{display:flex;gap:8px;align-items:center}#tru-srch .x{border:0;background:#eef2f7;color:#103860;font-size:22px;width:40px;height:40px;border-radius:10px;cursor:pointer;flex:none}' +
     '.tru-fi{flex:1;display:flex;align-items:center;gap:8px;border:2px solid #D4A24A;border-radius:12px;padding:0 12px;background:#fffdf7}' +
     '.tru-fi input{flex:1;border:0!important;outline:0!important;background:transparent!important;font-size:17px!important;padding:12px 0!important;color:#13233a!important;box-shadow:none!important;min-width:0}' +
-    '.tru-fi svg{flex:none}#tru-find .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}#tru-find .chips button{border:1px solid #cfd8e3;background:#f6f8fb;color:#103860;border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:700;cursor:pointer}' +
+    '.tru-fi svg{flex:none}#tru-srch .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}#tru-srch .chips button{border:1px solid #cfd8e3;background:#f6f8fb;color:#103860;border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:700;cursor:pointer}' +
     '.tru-fres{list-style:none;margin:8px 0 0;padding:0}.tru-fres li a{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 12px;border-radius:10px;text-decoration:none!important;color:#103860!important;font-weight:700;font-size:15.5px}' +
     '.tru-fres li a:hover,.tru-fres li a.sel{background:#eef3fa}.tru-fres li a span{font-size:11.5px;font-weight:800;letter-spacing:.06em;color:#13804a;text-transform:uppercase;flex:none}' +
     '.tru-fnone{padding:10px 12px;color:#4a5a70;font-size:14.5px}.tru-fnone a{color:#103860;font-weight:800}' +
-    '#tru-find .gd{margin-top:14px;border-top:1px solid #e3e9f0;padding-top:14px}#tru-find .gd h3{font-size:18px!important;font-weight:900!important;color:#103860!important;margin:0 0 4px!important}' +
-    '#tru-find .gd p.s{font-size:14px;color:#4a5a70;margin:0 0 10px}#tru-find .gg{display:grid;grid-template-columns:1fr 1fr;gap:8px}' +
-    '#tru-find .gg button,#tru-find .gg a{display:block;text-align:left;border:1px solid #dde3ea;background:#fff;border-radius:12px;padding:11px 12px;cursor:pointer;text-decoration:none!important;color:#103860!important;font-weight:800;font-size:15px;line-height:1.25}' +
-    '#tru-find .gg button small,#tru-find .gg a small{display:block;font-weight:600;font-size:12.5px;color:#4a5a70;margin-top:3px}#tru-find .gg button:hover,#tru-find .gg a:hover{border-color:#D4A24A;background:#fffaf0}' +
-    '#tru-find .bk{background:none;border:0;color:#4a5a70;font-size:13.5px;font-weight:700;cursor:pointer;padding:8px 0 0}#tru-find .alt{font-size:13.5px;color:#4a5a70;margin:10px 0 0}#tru-find .alt a{color:#103860;font-weight:800}' +
+    '#tru-srch .gd{margin-top:14px;border-top:1px solid #e3e9f0;padding-top:14px}#tru-srch .gd h3{font-size:18px!important;font-weight:900!important;color:#103860!important;margin:0 0 4px!important}' +
+    '#tru-srch .gd p.s{font-size:14px;color:#4a5a70;margin:0 0 10px}#tru-srch .gg{display:grid;grid-template-columns:1fr 1fr;gap:8px}' +
+    '#tru-srch .gg button,#tru-srch .gg a{display:block;text-align:left;border:1px solid #dde3ea;background:#fff;border-radius:12px;padding:11px 12px;cursor:pointer;text-decoration:none!important;color:#103860!important;font-weight:800;font-size:15px;line-height:1.25}' +
+    '#tru-srch .gg button small,#tru-srch .gg a small{display:block;font-weight:600;font-size:12.5px;color:#4a5a70;margin-top:3px}#tru-srch .gg button:hover,#tru-srch .gg a:hover{border-color:#D4A24A;background:#fffaf0}' +
+    '#tru-srch .bk{background:none;border:0;color:#4a5a70;font-size:13.5px;font-weight:700;cursor:pointer;padding:8px 0 0}#tru-srch .alt{font-size:13.5px;color:#4a5a70;margin:10px 0 0}#tru-srch .alt a{color:#103860;font-weight:800}' +
     '.tru-fbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid #103860;background:#fff;color:#103860;border-radius:999px;padding:5px 12px;font:700 13px/1.2 Roboto,Arial,sans-serif;cursor:pointer;margin-right:8px;white-space:nowrap}' +
     '.tru-fbtn:hover{background:#103860;color:#fff}.tru-fbtn:hover svg{stroke:#fff}' +
     '#tru-hsearch{display:block;width:100%;max-width:600px;margin:8px auto 2px;position:relative;align-self:center}#tru-hsearch .tru-fi{display:flex;width:100%;background:#fff;cursor:text;box-shadow:0 4px 14px rgba(0,0,0,.18)}#tru-hsearch .tru-fi input{font-size:16px!important;padding:9px 0!important;cursor:text}' +
     '#tru-hsearch .hint{font-size:13px;color:#e6edf6;margin:6px 0 0;text-align:center}#tru-hsearch .hint a{color:#D4A24A;font-weight:800;text-decoration:underline}' +
     '#tru-nsure{text-align:center;margin:12px 0 0;font-size:15px;font-weight:700;color:#103860}#tru-nsure a{color:#103860;text-decoration:underline;cursor:pointer}' +
     '#tru-fmob{display:none}@media(max-width:991px){#tru-fmob{display:flex;position:fixed;right:12px;top:auto;bottom:86px;z-index:9997;width:48px;height:48px;border-radius:50%;background:#103860;border:2px solid #D4A24A;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,.25);cursor:pointer}}' +
-    '@media(max-width:560px){#tru-find .gg{grid-template-columns:1fr}#tru-find{padding:14px 12px}#tru-find-ov{padding-top:3vh}}';
+    '@media(max-width:560px){#tru-srch .gg{grid-template-columns:1fr}#tru-srch{padding:14px 12px}#tru-srch-ov{padding-top:3vh}}';
   var ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#103860" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>';
 
   var ov, inp, res, gd, sel = -1, cur = [], lastQ = '', tq;
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function build() {
     if (ov) return;
-    if (!document.getElementById('tru-find-css0')) { var st = document.createElement('style'); st.id = 'tru-find-css0'; st.textContent = css; document.head.appendChild(st); }
-    ov = document.createElement('div'); ov.id = 'tru-find-ov'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Search the site');
-    ov.innerHTML = '<div id="tru-find"><div class="top"><label class="tru-fi">' + ICON + '<input type="search" placeholder="What are you looking for? e.g. FHA, HELOC, DSCR, rates" aria-label="Search the site" autocomplete="off"></label><button class="x" aria-label="Close">&times;</button></div>' +
+    if (!document.getElementById('tru-srch-css0')) { var st = document.createElement('style'); st.id = 'tru-srch-css0'; st.textContent = css; document.head.appendChild(st); }
+    ov = document.createElement('div'); ov.id = 'tru-srch-ov'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Search the site');
+    ov.innerHTML = '<div id="tru-srch"><div class="top"><label class="tru-fi">' + ICON + '<input type="search" placeholder="What are you looking for? e.g. FHA, HELOC, DSCR, rates" aria-label="Search the site" autocomplete="off"></label><button class="x" aria-label="Close">&times;</button></div>' +
       '<div class="chips">' + ['Rates', 'Pre-approval', 'FHA', 'VA', 'HELOC', 'Refinance', 'DSCR', 'Reverse mortgage', 'Calculators'].map(function (c) { return '<button type="button">' + c + '</button>'; }).join('') + '</div>' +
       '<ul class="tru-fres"></ul><div class="gd"></div></div>';
     document.body.appendChild(ov);
@@ -214,7 +214,7 @@
     if (document.getElementById('tru-fhead')) return true;
     var bk = [].slice.call(document.querySelectorAll('a')).filter(function (a) { return /^\s*Book a free call\s*$/i.test(a.textContent) && a.offsetParent && !a.closest('#tru-fbar,#tru-cnext'); })[0];
     if (!bk) return false;
-    if (!document.getElementById('tru-find-css0')) { var s0 = document.createElement('style'); s0.id = 'tru-find-css0'; s0.textContent = css; document.head.appendChild(s0); }
+    if (!document.getElementById('tru-srch-css0')) { var s0 = document.createElement('style'); s0.id = 'tru-srch-css0'; s0.textContent = css; document.head.appendChild(s0); }
     var b = document.createElement('button'); b.type = 'button'; b.id = 'tru-fhead'; b.className = 'tru-fbtn'; b.innerHTML = ICON + 'Search'; b.setAttribute('data-tru-cta', 'find-open-header');
     b.addEventListener('click', function () { open('search'); });
     bk.parentNode.insertBefore(b, bk);
