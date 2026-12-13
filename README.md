@@ -115,3 +115,6 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 
 ## v94 (Dec 13, 2026)
 - calc-next-v1: "Like your numbers? Take the next step." box (Apply now + Schedule a free one-on-one with the audience OnceHub page + phone) under the first-time buyer matcher, payment, DSCR, reverse, FHA streamline and rent-vs-buy calculators. Skips tools that already end with apply + booking (affordability, cash-out, refinance break-even, Wealth Builder). Includes v93 blog phone bar.
+
+## v95 (Dec 13, 2026)
+- calc-next-v2: affordability calculator gets the same next-step box right under the two calculator columns; its in-results apply/book buttons hide, the 12-step video stays under "WATCH FIRST".
