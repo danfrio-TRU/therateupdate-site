@@ -74,3 +74,4 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 - v70 (Dec 12, 2026): afford-calc-v1 on the new /how-much-house-can-i-afford page; buyer-path v2 points all affordability links there.
 - v71 (Dec 12, 2026): calc-pages-v1 (/mortgage-payment-calculator, /dscr-calculator) + buyer-path v3 repoints payment and DSCR calculator links on-site.
 - v72 (Dec 12, 2026): buyer-path v4 (walkthrough video plays on the page; buyer Learn steps open it) + afford-calc v2 (results end with apply / watch walkthrough / schedule a one-on-one).
+- v73 (Dec 12, 2026): buyer-path v5 sends tru-reverse and rentorown app links to the on-site reverse and rent-vs-buy calculators.
