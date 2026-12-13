@@ -97,3 +97,9 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
   - /dscr-5-8-units: the 624px "DSCR vs Bank" banner image moves below the hero (capped at 420px) so the H1 is on the first screen.
   - Homepage "I invest in real estate" card: "No income documentation" (a primary-home program) replaced by "Check if my rental qualifies (DSCR calculator)" → /dscr-calculator (data-tru-cta home-door-inv-dscr-calc).
   - Phone bottom bar (Book a free call → pbtb-investor-loans / Apply now) added to the Airbnb DSCR post and the DSCR rent-needed post.
+
+## v90 (Dec 13, 2026) — daily demo rates
+- Dan: "use for demonstration purposes only and change daily".
+- data/rates.json is refreshed every weekday by GitHub Actions (.github/workflows/daily-rates.yml → scripts/update_rates.py) from the Mortgage News Daily Rate Index. Runs ~9:10am, ~4:10pm and ~6:10pm ET; commits only when the numbers change. Manual run: Actions → Daily rates → Run workflow.
+- addons/rates-daily-v1.js (every page, loads before the calculators): answers the calculators' /todays-rates request from rates.json; rebuilds the /todays-rates snapshot table + as-of date; adds "For demonstration purposes only…" with Apply / book-a-call links under every calculator rate and under the /todays-rates table.
+- The old LenderHomePage ROWS/ASOF lines on /todays-rates no longer need hand edits.
