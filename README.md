@@ -78,3 +78,4 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 - v74 (Dec 13, 2026): native Reverse Mortgage Balance Projector (rm-projector-v1) under the estimator on /reverse-mortgage-calculator (#tru-rm-proj); buyer-path v6 sends tru-reverse-balance app links there.
 - v75 (Dec 13, 2026): buyer-path v7 - /home-purchase forwards to /get-pre-approved, credit-score-needed links go to /mortgage-basics/credit, first-time buyer H1 "Loans and Programs".
 - v76 (Dec 13, 2026): buyer-path v8 adds a "First time buying a home?" link under the /home-buyers H1.
+- v77 (Dec 13, 2026): program-guides v1 adds plain-English FHA (requirements, 2027 limits, MIP) and VA (zero down, funding fee, IL disabled-veteran exemption) guides above the FAQ on /loan-programs/fha-loans and /loan-programs/va-loans; new H1s.
