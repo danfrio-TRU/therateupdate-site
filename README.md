@@ -127,3 +127,6 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 
 ## v98 (Dec 13, 2026)
 - nav-hover-v1 (from PostHog rage clicks on menu headings): desktop menus open on hover; clicking a heading opens its hub (/home-buyers, /homeowners, /investors, /mortgage-calculators, /mortgage-basics). Phones keep tap-to-open.
+
+## v99 (Dec 13, 2026)
+- find-start-v1 (every page): "Search" button in the header + search bar in the homepage hero. Instant results from a built-in index (programs, calculators, guides, top articles + every menu link) with everyday words (refi, home equity, veteran, airbnb, self-employed, 62...). "Not sure where to start?" guide in the same panel and under the homepage choices: goal (buy/own/invest/just looking) -> situation -> right starting page. PostHog: site_search, site_search_opened, start_guide. IDs use tru-srch (the homepage already has #tru-find).
