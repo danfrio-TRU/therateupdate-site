@@ -134,3 +134,6 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 ## v100 (Dec 13, 2026)
 - ux-fixes-dec13-v1: /rate-watch 3-step how-it-works + refinance-review/today-rates option under the sign-up button; sitewide "Before you apply" panel on the first /apply-now click per visit (what to have ready, ~15 min, one credit pull, what happens next; Start my application / Talk to us first); /tru-pulse-survey whole consent box ticks the checkbox.
 - calc-next-v3: Wealth Builder payoff calculator (#wb3-run) gets the next-step box.
+
+## v101 (Dec 13, 2026)
+- reviews-near-cta-v1: the 3 positive Facebook recommendations (Carol D., Doug C., Robert O., word for word) shown one per box inside the calculator next-step boxes and the Before-you-apply panel, rotated by page, with a See reviews link. No star ratings (Facebook recommendations have none).
