@@ -80,3 +80,4 @@ Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 52
 - v76 (Dec 13, 2026): buyer-path v8 adds a "First time buying a home?" link under the /home-buyers H1.
 - v77 (Dec 13, 2026): program-guides v1 adds plain-English FHA (requirements, 2027 limits, MIP) and VA (zero down, funding fee, IL disabled-veteran exemption) guides above the FAQ on /loan-programs/fha-loans and /loan-programs/va-loans; new H1s.
 - v78 (Dec 13, 2026): program-guides v2 keeps the FHA/VA guides open (fold-v5 skips them).
+- v79 (Dec 13, 2026): program-guides v3 adds the conventional loan guide on /loan-programs/conventional-loans.
