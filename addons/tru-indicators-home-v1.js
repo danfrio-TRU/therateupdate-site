@@ -39,6 +39,7 @@
   "#tru-ind .tru .num{font-size:16px;line-height:1.25;padding-top:4px;color:#7fe0a6}"+
   "#tru-ind .src{font-size:12px;color:#b9c7d6;line-height:1.35}"+
   "#tru-ind .q{font-size:14px;color:#fff;line-height:1.4;margin-top:auto}"+
+  "#tru-ind .fin{background:#D4A24A;border-color:#D4A24A;color:#0B1B2B!important;text-decoration:none!important}#tru-ind .fin h3{color:#0B1B2B}#tru-ind .fin .big{font:700 28px/1.1 Oswald,Impact,sans-serif}#tru-ind .fin .q{color:#0B1B2B}#tru-ind .fin .go{font-weight:800;font-size:15px}#tru-ind .fin:hover{filter:brightness(1.06)}"+
   "#tru-ind .cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}"+
   "#tru-ind .btn{display:inline-block;background:#D4A24A;color:#0B1B2B!important;font:800 19px/1 Inter,Roboto,sans-serif;padding:18px 28px;border-radius:12px;text-decoration:none!important;box-shadow:0 6px 20px rgba(212,162,74,.35)}"+
   "#tru-ind .btn:hover{filter:brightness(1.07)}"+
@@ -60,7 +61,7 @@
     s.innerHTML='<div class="w"><span class="kick"><i></i>TRU ECONOMIC INDICATORS &middot; LIVE SURVEY</span>'+
       '<h2 id="tru-ind-h">Government Economic Indicators: <b>TRU</b> or <em>FAKE?</em></h2>'+
       '<p class="lede">Washington says inflation is 3.7% and paychecks are up 3%. Does that match your grocery bill, your rent and your paycheck? Help us find out the <strong>TRU numbers</strong>. Answer 14 quick questions and we compare what real buyers and homeowners say against the official numbers, every month on The Rate Update.</p>'+
-      '<div class="g">'+cards+'</div>'+
+      '<div class="g">'+cards+'<a class="c fin" href="/tru-pulse-survey" data-tru-cta="home-ind-card-8"><h3>Your numbers</h3><span class="big">14 questions.<br>2 minutes.</span><span class="q">Tell us what you really pay, earn and expect. We publish the TRU numbers next to the official ones.</span><span class="go">Take the TRU Pulse Survey &rarr;</span></a></div>'+
       '<div class="cta"><a class="btn" href="/tru-pulse-survey" data-tru-cta="home-ind-main">Help Us Find the TRU Numbers &rarr;</a>'+
       '<div class="why">2 minutes. No credit pull. Thinking about buying or refinancing? Your answers also show where rates and prices are really hitting people like you.</div></div>'+
       '<div class="note">Official numbers as of '+AS_OF+'. Sources: U.S. Bureau of Labor Statistics, University of Michigan Surveys of Consumers, S&amp;P CoreLogic Case-Shiller, Freddie Mac Primary Mortgage Market Survey. The Freddie Mac figure is a national weekly average, not a rate offer.</div></div>';
