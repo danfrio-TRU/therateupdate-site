@@ -38,7 +38,7 @@
     s.innerHTML='<div class="w"><div class="hd"><span class="kick"><i></i>TRU ECONOMIC INDICATORS</span>'+
       '<h2 id="tru-ind-h">Government numbers: <b>TRU</b> or <em>FAKE?</em></h2>'+
       '<p>Does Washington\'s math match your bills? Help us find the TRU numbers.</p></div>'+
-      '<div class="g">'+items.map(function(d){return '<a class="c" href="/tru-pulse-survey" data-tru-cta="home-ind-'+d.id+'"><span class="l">'+esc(d.sh)+'</span><span class="n"><span class="o">'+esc(d.v)+'</span><span class="vs">vs</span><span class="t">'+(d.tru?esc(d.tru):'TRU ?')+'</span></span><span class="s">'+esc(d.ss)+'</span></a>'}).join("")+'</div>'+
+      '<div class="g">'+items.map(function(d){return '<a class="c" href="/tru-pulse-survey" data-tru-cta="home-ind-'+d.id+'"><span class="l">'+esc(d.sh)+'</span><span class="n"><span class="o">'+esc(d.v)+'</span><span class="t">TRU: '+(d.tru?esc(d.tru):'?')+'</span></span><span class="s">'+esc(d.ss)+'</span></a>'}).join("")+'</div>'+
       '<div class="ct"><a class="btn" href="/tru-pulse-survey" data-tru-cta="home-ind-main">Help Us Find the TRU Numbers &rarr;</a><span class="m">2 minutes &middot; no credit pull &middot; <a href="/tru-pulse-survey" data-tru-cta="home-ind-all">see all 7 indicators</a></span></div>'+
       '<div class="note">'+SRC+'</div></div>';
     return s;
@@ -52,7 +52,7 @@
     "#tru-ind .c{display:flex;flex-direction:column;gap:4px;background:rgba(255,255,255,.07);border:1px solid rgba(212,162,74,.4);border-radius:11px;padding:10px 12px;color:#fff!important;text-decoration:none!important}"+
     "#tru-ind .c:hover{background:rgba(255,255,255,.13)}"+
     "#tru-ind .l{font:700 11px/1 Inter,Roboto,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#D4A24A}"+
-    "#tru-ind .n{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px}"+
+    "#tru-ind .n{display:flex;flex-direction:column;gap:4px}"+
     "#tru-ind .o{font:700 26px/1 Oswald,Impact,sans-serif}"+
     "#tru-ind .t{font:700 15px/1 Oswald,Impact,sans-serif;color:#7fe0a6}"+
     "#tru-ind .s{font-size:11px;color:#b9c7d6}"+
