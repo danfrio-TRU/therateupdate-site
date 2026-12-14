@@ -6,7 +6,7 @@
      "TRU number" slot that says "Being counted" with a link to the survey. Big CTA to /tru-pulse-survey.
  Official numbers are static as of Dec 14, 2026 - update the DATA list when new releases come out.
  TRU numbers: set tru:"x.x%" on a card once survey results are published; until then it reads "Being counted".
- Clicks tagged data-tru-cta home-ind-*. To undo, point the loader back at tru-site-v103.js. */
+ Clicks tagged data-tru-cta home-ind-*. Re-places itself just before #tru-asf after load, since other homepage add-ons move sections around. To undo, point the loader back at tru-site-v103.js. */
 !function(){
   var k=location.pathname.replace(/\/+$/,"")||"/";
   if(k!=="/"&&k!=="/index")return;
@@ -86,6 +86,8 @@
     if(anchor&&anchor.parentNode&&!document.getElementById("tru-ind-tick"))anchor.parentNode.insertBefore(tick(),anchor.nextSibling);
     return true;
   }
-  function go(){var n=0;(function t(){if((document.getElementById("tru-asf")||n>=20)&&run())return;if(++n<40)setTimeout(t,150)})()}
+  function place(){var b=document.getElementById("tru-ind"),a=document.getElementById("tru-asf");if(b&&a&&a.parentNode&&b.nextElementSibling!==a)a.parentNode.insertBefore(b,a)}
+  function go(){var n=0;(function t(){if((document.getElementById("tru-asf")||n>=40)&&run())return;if(++n<60)setTimeout(t,150)})();
+    window.addEventListener("load",function(){setTimeout(place,800);setTimeout(place,2500);setTimeout(place,5000)})}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){setTimeout(go,300)});else setTimeout(go,300);
 }();
