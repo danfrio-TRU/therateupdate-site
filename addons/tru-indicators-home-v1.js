@@ -1,12 +1,12 @@
 /* TRU INDICATORS HOME v1 (Dec 14, 2026) - homepage only.
  Highlights the TRU Economic Indicators (TRU Pulse Survey) on the homepage:
  (1) a gold "TRU or FAKE?" ticker line in the hero, under the search box (above the fold);
- (2) a full band "Government Economic Indicators: TRU or FAKE?" right after the hero (before
-     "As featured in"): 7 cards, each with the official number, its source and release date, and a
+ (2) a full band "Government Economic Indicators: TRU or FAKE?" mounted as the last child of the hero
+     section (full width, flex-wrap), so the bundle's homepage section chain, which pins As Featured In right after the hero, cannot push it down: 7 cards, each with the official number, its source and release date, and a
      "TRU number" slot that says "Being counted" with a link to the survey. Big CTA to /tru-pulse-survey.
  Official numbers are static as of Dec 14, 2026 - update the DATA list when new releases come out.
  TRU numbers: set tru:"x.x%" on a card once survey results are published; until then it reads "Being counted".
- Clicks tagged data-tru-cta home-ind-*. Re-places itself just before #tru-asf after load, since other homepage add-ons move sections around. To undo, point the loader back at tru-site-v103.js. */
+ Clicks tagged data-tru-cta home-ind-*. To undo, point the loader back at tru-site-v103.js. */
 !function(){
   var k=location.pathname.replace(/\/+$/,"")||"/";
   if(k!=="/"&&k!=="/index")return;
@@ -73,21 +73,19 @@
     d.querySelector("a").addEventListener("click",function(e){var t=document.getElementById("tru-ind");if(t){e.preventDefault();t.scrollIntoView({behavior:"smooth",block:"start"})}});
     return d;
   }
+  function hero(){return document.querySelector("section.is-section.stackable-hero-d")}
   function run(){
     if(document.getElementById("tru-ind"))return true;
-    var hero=document.querySelector("section.is-section.stackable-hero-d")||document.querySelector("section.is-section");
-    var asf=document.getElementById("tru-asf");
-    if(!hero&&!asf)return false;
-    var st=document.createElement("style");st.textContent=css;document.head.appendChild(st);
-    var b=band();
-    if(asf&&asf.parentNode)asf.parentNode.insertBefore(b,asf);
-    else hero.parentNode.insertBefore(b,hero.nextSibling);
+    var h=hero();
+    if(!h)return false;
+    var st=document.createElement("style");st.textContent=css+"section.stackable-hero-d{flex-wrap:wrap}#tru-ind{flex:0 0 100%;width:100%;margin:28px 0 -30px;z-index:1}";document.head.appendChild(st);
+    h.appendChild(band());
     var anchor=document.getElementById("tru-hsearch")||document.getElementById("tru-hero-sub");
     if(anchor&&anchor.parentNode&&!document.getElementById("tru-ind-tick"))anchor.parentNode.insertBefore(tick(),anchor.nextSibling);
     return true;
   }
-  function place(){var b=document.getElementById("tru-ind"),a=document.getElementById("tru-asf");if(b&&a&&a.parentNode&&b.nextElementSibling!==a)a.parentNode.insertBefore(b,a)}
-  function go(){var n=0;(function t(){if((document.getElementById("tru-asf")||n>=40)&&run())return;if(++n<60)setTimeout(t,150)})();
-    window.addEventListener("load",function(){setTimeout(place,800);setTimeout(place,2500);setTimeout(place,5000)})}
+  function place(){var b=document.getElementById("tru-ind"),h=hero();if(b&&h&&b.parentNode!==h)h.appendChild(b);if(!document.getElementById("tru-ind-tick")){var a=document.getElementById("tru-hsearch")||document.getElementById("tru-hero-sub");if(a&&a.parentNode)a.parentNode.insertBefore(tick(),a.nextSibling)}}
+  function go(){var n=0;(function t(){if((document.getElementById("tru-hsearch")||n>=30)&&run())return;if(++n<60)setTimeout(t,150)})();
+    window.addEventListener("load",function(){setTimeout(place,800);setTimeout(place,3000)})}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){setTimeout(go,300)});else setTimeout(go,300);
 }();
