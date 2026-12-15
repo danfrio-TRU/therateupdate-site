@@ -82,7 +82,7 @@
 
   /* ---------- /tru-pulse-survey: full grid above the survey ---------- */
   var PCSS=BASE+"#tru-ind-full{border-radius:16px;padding:24px 20px 18px;margin:0 0 22px;border:2px solid #D4A24A}"+
-    "#tru-ind-full h2{font:700 clamp(24px,3.6vw,36px)/1.08 Oswald,Impact,sans-serif!important;margin:10px 0 6px!important;color:#fff!important;border:0!important;padding:0!important;background:none!important;text-transform:none!important;letter-spacing:.2px!important}#tru-ind-full h2:before,#tru-ind-full h2:after{display:none!important}html body section#tru-ind-full.tind h2 b{color:#D4A24A!important;-webkit-text-fill-color:#D4A24A!important}html body section#tru-ind-full.tind h2 em{color:#ff6b57!important;-webkit-text-fill-color:#ff6b57!important;font-style:normal!important}#tru-ind-full h3{border:0!important;padding:0!important;background:none!important}#tru-ind-full h3:before{display:none!important}"+
+    "#tru-ind-full .hh{font:700 clamp(24px,3.6vw,36px)/1.08 Oswald,Impact,sans-serif!important;margin:10px 0 6px!important;color:#fff!important;border:0!important;padding:0!important;background:none!important;text-transform:none!important;letter-spacing:.2px!important}#tru-ind-full .hh:before,#tru-ind-full .hh:after{display:none!important}html body section#tru-ind-full.tind .hh b{color:#D4A24A!important;-webkit-text-fill-color:#D4A24A!important}html body section#tru-ind-full.tind .hh em{color:#ff6b57!important;-webkit-text-fill-color:#ff6b57!important;font-style:normal!important}#tru-ind-full h3{border:0!important;padding:0!important;background:none!important}#tru-ind-full h3:before{display:none!important}"+
     "#tru-ind-full .lede{font-size:15px;color:#d9e3ee;margin:0 0 16px;line-height:1.45;max-width:70ch}"+
     "#tru-ind-full .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}"+
     "#tru-ind-full .c{background:rgba(255,255,255,.06);border:1px solid rgba(212,162,74,.35);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:7px}"+
@@ -101,7 +101,7 @@
     if(!p||!p.parentNode||!st)return false;
     css(PCSS);
     var s=document.createElement("section");s.id="tru-ind-full";s.className="tind";
-    s.innerHTML='<span class="kick"><i></i>TRU ECONOMIC INDICATORS</span><h2>Government numbers: <b>TRU</b> or <em>FAKE?</em></h2>'+
+    s.innerHTML='<span class="kick"><i></i>TRU ECONOMIC INDICATORS</span><div class="hh" role="heading" aria-level="2">Government numbers: <b>TRU</b> or <em>FAKE?</em></div>'+
       '<p class="lede">These are the official numbers. Your answers below build the TRU numbers next to them, from real buyers and homeowners. We compare the two every month on The Rate Update.</p>'+
       '<div class="g">'+DATA.map(function(d){return '<div class="c"><h3>'+esc(d.t)+'</h3><div class="row"><div class="gov"><span class="lab">Official</span><span class="num">'+esc(d.v)+'</span></div><div class="tru"><span class="lab">TRU</span><span class="num">'+(d.tru?esc(d.tru):'?')+'</span></div></div><div class="src">'+esc(d.s)+'</div><div class="q">'+esc(d.q)+'</div></div>'}).join("")+'</div>'+
       '<div class="ct"><button type="button" class="btn" data-tru-cta="pulse-ind-start">Start the survey: 2 minutes &darr;</button></div><div class="note">'+SRC+'</div>';
