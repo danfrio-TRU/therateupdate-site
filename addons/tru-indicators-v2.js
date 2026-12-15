@@ -82,7 +82,7 @@
 
   /* ---------- /tru-pulse-survey: full grid above the survey ---------- */
   var PCSS=BASE+"#tru-ind-full{border-radius:16px;padding:24px 20px 18px;margin:0 0 22px;border:2px solid #D4A24A}"+
-    "#tru-ind-full h2{font:700 clamp(24px,3.6vw,36px)/1.08 Oswald,Impact,sans-serif;margin:10px 0 6px;color:#fff}"+
+    "#tru-ind-full h2{font:700 clamp(24px,3.6vw,36px)/1.08 Oswald,Impact,sans-serif!important;margin:10px 0 6px!important;color:#fff!important;border:0!important;padding:0!important;background:none!important;text-transform:none!important;letter-spacing:.2px!important}#tru-ind-full h2:before,#tru-ind-full h2:after{display:none!important}#tru-ind-full h2 b{color:#D4A24A!important}#tru-ind-full h2 em{color:#ff6b57!important;font-style:normal!important}#tru-ind-full h3{border:0!important;padding:0!important;background:none!important}#tru-ind-full h3:before{display:none!important}"+
     "#tru-ind-full .lede{font-size:15px;color:#d9e3ee;margin:0 0 16px;line-height:1.45;max-width:70ch}"+
     "#tru-ind-full .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}"+
     "#tru-ind-full .c{background:rgba(255,255,255,.06);border:1px solid rgba(212,162,74,.35);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:7px}"+
@@ -91,10 +91,10 @@
     "#tru-ind-full .gov,#tru-ind-full .tru{border-radius:9px;padding:8px;text-align:center}"+
     "#tru-ind-full .gov{background:#fff;color:#0B1B2B}#tru-ind-full .tru{background:rgba(31,138,76,.18);border:1px dashed #3fbf74}"+
     "#tru-ind-full .lab{display:block;font:700 9px/1 Inter,Roboto,sans-serif;letter-spacing:.8px;text-transform:uppercase;opacity:.75;margin-bottom:5px}"+
-    "#tru-ind-full .num{display:block;font:700 26px/1 Oswald,Impact,sans-serif}#tru-ind-full .tru .num{color:#7fe0a6}"+
+    "#tru-ind-full .num{display:block;font:700 26px/1 Oswald,Impact,Arial,sans-serif!important}#tru-ind-full .tru .num{color:#7fe0a6}"+
     "#tru-ind-full .src{font-size:11px;color:#b9c7d6;line-height:1.35}#tru-ind-full .q{font-size:13px;line-height:1.4;margin-top:auto}"+
     "#tru-ind-full .ct{margin:16px 0 10px}"+
-    "@media(max-width:600px){#tru-ind-full{padding:18px 12px 14px}#tru-ind-full .g{grid-template-columns:1fr}#tru-ind-full .btn{width:100%}}";
+    "@media(max-width:600px){#tru-ind-full{padding:16px 12px 14px}#tru-ind-full .lede{font-size:14px;margin-bottom:12px}#tru-ind-full .g{grid-template-columns:1fr;gap:7px}#tru-ind-full .c{display:grid;grid-template-columns:1fr 148px;gap:2px 10px;align-items:center;padding:9px 10px}#tru-ind-full .c h3{grid-column:1;grid-row:1;font-size:11px}#tru-ind-full .src{grid-column:1;grid-row:2;font-size:10px}#tru-ind-full .row{grid-column:2;grid-row:1/3;gap:5px}#tru-ind-full .q{display:none}#tru-ind-full .gov,#tru-ind-full .tru{padding:6px 4px}#tru-ind-full .lab{font-size:8px;margin-bottom:3px}#tru-ind-full .num{font-size:20px}#tru-ind-full .btn{width:100%}}";
   function runPulse(){
     if(document.getElementById("tru-ind-full"))return true;
     var p=document.getElementById("tru-pulse"),st=document.getElementById("tpStart");
