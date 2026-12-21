@@ -1,51 +1,51 @@
 {
- "asof": "12/18/2026",
+ "asof": "12/21/2026",
  "source": "Mortgage News Daily Rate Index",
  "note": "For demonstration purposes only. Not a commitment to lend. Rates change daily.",
- "fetched_utc": "2026-12-18T18:49Z",
+ "fetched_utc": "2026-12-21T22:02Z",
  "rows": [
   {
    "program": "30 Yr. Fixed",
-   "rate": 7.37,
-   "day": 0.04,
-   "week": 0.12,
-   "month": -0.09
+   "rate": 7.4,
+   "day": 0.03,
+   "week": 0.15,
+   "month": 0.07
   },
   {
    "program": "15 Yr. Fixed",
-   "rate": 6.9,
+   "rate": 6.92,
    "day": 0.02,
-   "week": 0.03,
-   "month": -0.08
+   "week": 0.05,
+   "month": 0.03
   },
   {
    "program": "30 Yr. FHA",
-   "rate": 6.94,
-   "day": 0.0,
-   "week": 0.08,
-   "month": -0.1
+   "rate": 6.99,
+   "day": 0.05,
+   "week": 0.12,
+   "month": 0.04
   },
   {
    "program": "30 Yr. VA",
-   "rate": 6.96,
-   "day": 0.01,
-   "week": 0.09,
-   "month": -0.1
+   "rate": 7.01,
+   "day": 0.05,
+   "week": 0.12,
+   "month": 0.04
   },
   {
    "program": "30 Yr. Jumbo",
-   "rate": 7.47,
+   "rate": 7.5,
    "day": 0.03,
-   "week": 0.07,
-   "month": -0.03
+   "week": 0.09,
+   "month": 0.06
   },
   {
    "program": "7/6 SOFR ARM",
-   "rate": 6.76,
-   "day": 0.02,
-   "week": 0.14,
-   "month": -0.31
+   "rate": 6.84,
+   "day": 0.08,
+   "week": 0.22,
+   "month": 0.03
   }
  ],
- "ROWS": "30 Yr. Fixed~7.37~+0.04~+0.12~-0.09|15 Yr. Fixed~6.90~+0.02~+0.03~-0.08|30 Yr. FHA~6.94~+0.00~+0.08~-0.10|30 Yr. VA~6.96~+0.01~+0.09~-0.10|30 Yr. Jumbo~7.47~+0.03~+0.07~-0.03|7/6 SOFR ARM~6.76~+0.02~+0.14~-0.31"
+ "ROWS": "30 Yr. Fixed~7.40~+0.03~+0.15~+0.07|15 Yr. Fixed~6.92~+0.02~+0.05~+0.03|30 Yr. FHA~6.99~+0.05~+0.12~+0.04|30 Yr. VA~7.01~+0.05~+0.12~+0.04|30 Yr. Jumbo~7.50~+0.03~+0.09~+0.06|7/6 SOFR ARM~6.84~+0.08~+0.22~+0.03"
 }
