@@ -19,6 +19,7 @@ Dan Frio, Mortgage Advisor, 38 years in mortgage lending. One application, one c
 Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 524 Main St, Hazard, KY 41701
 
 ## Version log
+- v116 (Dec 22, 2026): same as v115 but `addons/app-ctas-v2.js`: Apply buttons on /loan-officer/alan-platt opened Dan's application; they now open Alan's. Undo: point the loader back at tru-site-v115.js.
 - v115 (Dec 22, 2026): same as v114 plus `addons/app-ctas-v1.js` on every page: application CTAs by page topic. The title strip, the Apply button wording and the ARIVE link follow the page (buyers -> Alan, velocity banking and HELOC -> Chris, refinance / investors / reverse / everything else -> Dan). Replaces the 5-Day HELOC / Wealth Builder strip on those topic pages. PostHog event `app_cta_click`. Undo: point the loader back at tru-site-v114.js.
 - v114 (Dec 22, 2026): same as v113 but loads `addons/team-list-v7.js`: "About Me" buttons for Chris Morrow, Dawn Ivkovich and Patrick Frio on /loan-officer, and the "Meet ..." links on /about-us, now go to their own LenderHomePage pages (/chris-morrow, /dawn-ivkovich, /patrick-frio). Undo: point the loader back at v113.
 - v113 (Dec 22, 2026): same as v112 but loads `addons/team-list-v6.js`: a navy and gold "FEDERAL Mortgage Loan Originator / Federally registered in NMLS" badge for all five people on /loan-officer and on the Dan and Alan profile pages. NMLS calls this a registration, so the badge does not say "licensed". To undo, point the loader back at tru-site-v112.js.
