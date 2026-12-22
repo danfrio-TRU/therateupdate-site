@@ -19,6 +19,7 @@ Dan Frio, Mortgage Advisor, 38 years in mortgage lending. One application, one c
 Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 524 Main St, Hazard, KY 41701
 
 ## Version log
+- v113 (Dec 22, 2026): same as v112 but loads `addons/team-list-v6.js`: a navy and gold "FEDERAL Mortgage Loan Originator / Federally registered in NMLS" badge for all five people on /loan-officer and on the Dan and Alan profile pages. NMLS calls this a registration, so the badge does not say "licensed". To undo, point the loader back at tru-site-v112.js.
 - v112 (Dec 22, 2026): same as v111 but loads `addons/team-list-v5.js` (adds "Federally registered mortgage loan originator" for Dawn Ivkovich, confirmed Active on NMLS Consumer Access). To undo, point the loader back at tru-site-v111.js.
 - v111 (Dec 22, 2026): same as v110 but loads `addons/team-list-v4.js` (adds "Federally registered mortgage loan originator" for Chris Morrow, confirmed Active with PBT Bancorp on NMLS Consumer Access). To undo, point the loader back at tru-site-v110.js.
 - v110 (Dec 22, 2026): same as v109 but loads `addons/team-list-v3.js` (adds Chris Morrow's photo). To undo, point the loader back at tru-site-v109.js.
