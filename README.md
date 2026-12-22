@@ -19,6 +19,7 @@ Dan Frio, Mortgage Advisor, 38 years in mortgage lending. One application, one c
 Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 524 Main St, Hazard, KY 41701
 
 ## Version log
+- v110 (Dec 22, 2026): same as v109 but loads `addons/team-list-v3.js` (adds Chris Morrow's photo). To undo, point the loader back at tru-site-v109.js.
 - v109 (Dec 22, 2026): same as v108 plus `addons/dan-title-v1.js` on every page: Dan's title reads "Sr Mortgage Advisor" in the header, footer, page content, image descriptions, page titles and schema. To undo, point the loader back at tru-site-v108.js.
 - v108 (Dec 22, 2026): same as v107 but loads `addons/team-list-v2.js`: Dawn = Operations Manager, Patrick = Operations / Velocity Banking, NMLS numbers for both, "Operations Team" heading, and "Federally registered mortgage loan originator" for Dan and Alan on /loan-officer and on their profile pages (in place of the "Licensed in" state list). Chris, Dawn and Patrick get that line by setting `reg:1` once confirmed on NMLS Consumer Access. To undo, point the loader back at tru-site-v107.js.
 - v107 (Dec 22, 2026): same as v106 plus `addons/team-list-v1.js` on /loan-officer and /about-us: lists Chris Morrow (loan officer, Apply Now to his ARIVE application), Dawn Ivkovich (Lead Processor) and Patrick Frio (Loan Setup & Processing), because LenderHomePage has only 2 website seats. Photos live in `team/`; no photo shows an initials circle. To undo, point the loader back at tru-site-v106.js.
