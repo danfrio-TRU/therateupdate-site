@@ -46,7 +46,7 @@
     var b = document.getElementById('tru-bnext');
     return { buy: 'buy', inv: 'inv', own: 'refi', heloc: 'heloc' }[b ? b.getAttribute('data-topic') : ''] || '';
   }
-  var m = P.match(/^\/loan-officer\/(dan-frio|alan-platt|chris-morrow)$/), who = m ? { 'dan-frio': 'dan', 'alan-platt': 'alan', 'chris-morrow': 'chris' }[m[1]] : '';
+  var m = P.match(/^(?:\/loan-officer)?\/(dan-frio|alan-platt|chris-morrow)$/), who = m ? { 'dan-frio': 'dan', 'alan-platt': 'alan', 'chris-morrow': 'chris' }[m[1]] : '';
   function cfg() { if (BLOG && !topic) topic = blogTopic(); return T[topic]; }
   function lo() { var c = cfg(); return who || (c ? c.lo : 'dan'); }
   function url() { return BASE + LO[lo()] + '/register?lang=en'; }
