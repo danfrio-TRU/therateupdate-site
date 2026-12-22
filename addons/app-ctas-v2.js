@@ -52,7 +52,7 @@
   function lo() { var c = cfg(); return who || (c ? c.lo : 'dan'); }
   var SLUG = { 'dan-frio': 'dan', 'alan-platt': 'alan', 'chris-morrow': 'chris' };
   var OWN = /^(?:https?:\/\/(?:www\.)?therateupdate\.com)?\/loan-officer\/([a-z-]+)\/apply-now\/?(?:\?.*)?$/;
-  function own(a) { var x = (a.getAttribute('href') || '').match(OWN); return x && SLUG[x[1]] || ''; }
+  function own(a) { var x = (a.href || '').match(OWN); /* resolved: one button's href is relative */ return x && SLUG[x[1]] || ''; }
   function url(w) { return BASE + LO[w || lo()] + '/register?lang=en'; }
 
   var APPLY = /^(https?:\/\/(www\.)?therateupdate\.com)?\/apply-now\/?(\?.*)?$/;
