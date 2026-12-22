@@ -95,6 +95,13 @@
     var h = document.querySelector('#tru-p4-end h2');
     if (h && !h.getAttribute('data-tru-app')) { h.textContent = c.tag + (c.rest ? ' ' + c.rest : ''); h.setAttribute('data-tru-app', topic); }
   }
+  // phones: the strip is one short row, so the title wraps on the left and the button keeps its size
+  var st = document.createElement('style'); st.id = 'tru-app-ctas-css';
+  st.textContent = '@media(max-width:767px){body a.tru5-strip[data-tru-app]{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;padding-left:12px!important;padding-right:12px!important;box-sizing:border-box!important;white-space:normal!important}' +
+    'body a.tru5-strip[data-tru-app] b{background:none!important;color:#fff!important;padding:0!important;margin:0!important;font-size:14px!important;line-height:1.15!important;white-space:normal!important;text-align:left!important;flex:1 1 auto!important}' +
+    'body a.tru5-strip[data-tru-app] u{flex:0 0 auto!important;font-size:13px!important;padding:6px 11px!important;margin:0!important;white-space:nowrap!important}}';
+  (document.head || document.documentElement).appendChild(st);
+
   var n = 0;
   (function poll() { try { paint(); } catch (e) {} if (++n < 40) setTimeout(poll, n < 10 ? 250 : 500); })();
 })();
