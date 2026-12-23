@@ -1,4 +1,4 @@
-/* TRU add-on bundle 07f6970d. Pages: /reverse-mortgage. The add-ons below are the exact files at the commits the loader names, in loader order, each wrapped so one error cannot stop the rest:
+/* TRU add-on bundle 45143759. Pages: /reverse-mortgage. The add-ons below are the exact files at the commits the loader names, in loader order, each wrapped so one error cannot stop the rest:
  - ee9d21b088a8e50558d156332923f0cccec49fa9:addons/nav-simple-v1.js
  - 1bf7c120b34c10878f53682095c9dd793f1e4b85:addons/phone-swap-v2.js
  - a97bed2e739cd14d9bcb8ec160059b4247ac7ded:addons/rm-fold-v4.js
@@ -22,7 +22,7 @@
  - 7a3c8ada6ebcfade312459cd75c3aa34f97ef2aa:addons/dan-title-v1.js
  - 8c230ddd2f8507846f5b98b676100d20c159dde2:addons/app-ctas-v2.js
  - 838408b07b6bd18703d0e5d0b86e0e817370a472:addons/behavior-fixes-dec23-v1.js
- - d4fe85d0c6ffabccd70f79fec60df364102d557a:addons/rm-condo-age-v1.js */
+ - f9353a724db4b97146429d41fc1ac411e6b7944c:addons/rm-condo-age-v1.js */
 
 ;try{
 /* TRU NAV SIMPLE v1 (Dec 12, 2026) - every page. Replaces nav-programs-v1 (the 4 gold pills).
@@ -2484,17 +2484,17 @@ var tries=0;(function poll(){if(wb()||++tries>60)return;setTimeout(poll,250)})()
   'use strict';
   var P = (location.pathname || '').replace(/\/+$/, '');
   if (P !== '/reverse-mortgage') return;
-  var CSS = '#tru-rmx{margin:26px 0 8px}#tru-rmx .rx{background:#f6f8fb;border:1px solid #dde3ea;border-left:5px solid #C9A227;border-radius:12px;padding:18px 20px;margin:0 0 16px}' +
-    '#tru-rmx h2{font-size:24px;line-height:1.25;color:#103860;margin:0 0 8px}#tru-rmx p,#tru-rmx li{font-size:16px;line-height:1.6;color:#2b3b52}#tru-rmx ol{margin:8px 0 8px 20px;padding:0}#tru-rmx li{margin:0 0 6px}' +
-    '#tru-rmx .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}#tru-rmx .go a{display:inline-block;border-radius:9px;padding:10px 16px;font-weight:800;text-decoration:none!important;font-size:15px}' +
-    '#tru-rmx .g1{background:#103860;color:#fff!important}#tru-rmx .g2{background:#e0b445;color:#103860!important}@media(max-width:600px){#tru-rmx h2{font-size:21px}#tru-rmx .rx{padding:14px}}';
+  var CSS = '#tru-rmca{margin:26px 0 8px}#tru-rmca .rx{background:#f6f8fb;border:1px solid #dde3ea;border-left:5px solid #C9A227;border-radius:12px;padding:18px 20px;margin:0 0 16px}' +
+    '#tru-rmca h2{font-size:24px;line-height:1.25;color:#103860;margin:0 0 8px}#tru-rmca p,#tru-rmca li{font-size:16px;line-height:1.6;color:#2b3b52}#tru-rmca ol{margin:8px 0 8px 20px;padding:0}#tru-rmca li{margin:0 0 6px}' +
+    '#tru-rmca .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}#tru-rmca .go a{display:inline-block;border-radius:9px;padding:10px 16px;font-weight:800;text-decoration:none!important;font-size:15px}' +
+    '#tru-rmca .g1{background:#103860;color:#fff!important}#tru-rmca .g2{background:#e0b445;color:#103860!important}@media(max-width:600px){#tru-rmca h2{font-size:21px}#tru-rmca .rx{padding:14px}}';
   function el(t, h) { var e = document.createElement(t); if (h != null) e.innerHTML = h; return e; }
   function build() {
-    if (document.getElementById('tru-rmx')) return true;
+    if (document.getElementById('tru-rmca')) return true;
     var q = document.getElementById('rm-qualify'); if (!q) return false;
     var anchor = q.nextElementSibling && q.nextElementSibling.tagName === 'UL' ? q.nextElementSibling : q;
     var s = document.createElement('style'); s.textContent = CSS; document.head.appendChild(s);
-    var w = el('div'); w.id = 'tru-rmx';
+    var w = el('div'); w.id = 'tru-rmca';
     w.innerHTML =
       '<div class="rx" id="rm-condo"><h2>Can You Get a Reverse Mortgage on a Condo?</h2>' +
       '<p>Yes. There are three ways a condo can qualify:</p><ol>' +
