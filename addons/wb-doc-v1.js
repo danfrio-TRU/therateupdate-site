@@ -185,6 +185,11 @@
   // free-consult-v1 also matches nothing here, but other sitewide scripts may re-add the copied sections late
   var k = 0; (function sweep() {
     [].forEach.call(document.querySelectorAll('section.is-section, #tru-fc'), function (x) { if (x.parentNode) x.parentNode.removeChild(x); });
+    // the documentary goes above the sitewide credit-help band and "Your Next Step" row
+    var m = document.getElementById('tru-wd');
+    [document.getElementById('tru-cl-band'), document.getElementById('tru-next')].forEach(function (b) {
+      if (m && b && b.parentNode === m.parentNode && (b.compareDocumentPosition(m) & 4)) m.parentNode.insertBefore(m, b);
+    });
     if (++k < 25) setTimeout(sweep, 400);
   })();
 })();
