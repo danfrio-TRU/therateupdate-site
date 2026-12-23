@@ -1,4 +1,4 @@
-/* TRU add-on bundle 254cd1ce (built Dec 23, 2026 for loader tru-site-v127; pages: /, /index). The add-ons below are the exact files at the commits the loader names, in loader order, each wrapped so one error cannot stop the rest:
+/* TRU add-on bundle 254cd1ce. Pages: /, /index. The add-ons below are the exact files at the commits the loader names, in loader order, each wrapped so one error cannot stop the rest:
  - ee9d21b088a8e50558d156332923f0cccec49fa9:addons/nav-simple-v1.js
  - 1bf7c120b34c10878f53682095c9dd793f1e4b85:addons/phone-swap-v2.js
  - 401e251a7d548621545b74d09fa1f82f5a542a19:addons/rvb-photos-v1.js

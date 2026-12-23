@@ -1,4 +1,4 @@
-/* TRU add-on bundle 7608240c (built Dec 23, 2026 for loader tru-site-v127; pages: /homeowners). The add-ons below are the exact files at the commits the loader names, in loader order, each wrapped so one error cannot stop the rest:
+/* TRU add-on bundle 7608240c. Pages: /homeowners. The add-ons below are the exact files at the commits the loader names, in loader order, each wrapped so one error cannot stop the rest:
  - ee9d21b088a8e50558d156332923f0cccec49fa9:addons/nav-simple-v1.js
  - 1bf7c120b34c10878f53682095c9dd793f1e4b85:addons/phone-swap-v2.js
  - 02547799a8cdc0efc681a5ab14a96864f1501555:addons/video-embeds-plus-v1.js

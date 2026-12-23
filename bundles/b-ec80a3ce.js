@@ -1,4 +1,4 @@
-/* TRU add-on bundle ec80a3ce (built Dec 23, 2026 for loader tru-site-v127; pages: /5-day-heloc, /bank-statement-loans, /buy-before-you-sell, /credit-score-to-buy-a-house, /diy-mortgage, /down-payment-assistance, /dscr-loans, /first-time-home-buyer ...). The add-ons below are the exact files at the commits the loader names, in loader order, each wrapped so one error cannot stop the rest:
+/* TRU add-on bundle ec80a3ce. Pages: /5-day-heloc, /bank-statement-loans, /buy-before-you-sell, /credit-score-to-buy-a-house, /diy-mortgage, /down-payment-assistance, /dscr-loans, /first-time-home-buyer .... The add-ons below are the exact files at the commits the loader names, in loader order, each wrapped so one error cannot stop the rest:
  - ee9d21b088a8e50558d156332923f0cccec49fa9:addons/nav-simple-v1.js
  - 1bf7c120b34c10878f53682095c9dd793f1e4b85:addons/phone-swap-v2.js
  - e4cc3f33227c7c6b5a4716a3d7810d97de91e65d:addons/fold-v5.js

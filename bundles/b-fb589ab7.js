@@ -1,4 +1,4 @@
-/* TRU add-on bundle fb589ab7 (built Dec 23, 2026 for loader tru-site-v127; pages: /reverse-mortgage-calculator). The add-ons below are the exact files at the commits the loader names, in loader order, each wrapped so one error cannot stop the rest:
+/* TRU add-on bundle fb589ab7. Pages: /reverse-mortgage-calculator. The add-ons below are the exact files at the commits the loader names, in loader order, each wrapped so one error cannot stop the rest:
  - ee9d21b088a8e50558d156332923f0cccec49fa9:addons/nav-simple-v1.js
  - 1bf7c120b34c10878f53682095c9dd793f1e4b85:addons/phone-swap-v2.js
  - 0444e8f6bc4b7c671f8c42bcaf89714b1cbc9f47:addons/rmc-clean-v1.js
