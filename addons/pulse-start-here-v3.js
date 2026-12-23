@@ -72,7 +72,7 @@
     '#truStart .ts-more a{color:#c9a227;text-decoration:underline}' +
     '#truStart .ts-tag{color:#c9a227;font-weight:700;text-align:center;font-size:18px;margin:14px 0 8px}' +
     '#truStart .ts-lo{text-align:center;font-size:16px;margin:0 0 6px}' +
-    '#truStart .ts-lo a{color:#fff;text-decoration:none}' +
+    '#truStart .ts-lo a{color:#fff;text-decoration:none;white-space:nowrap}' +
     '#truStart .ts-legal{text-align:center;font-size:12.5px;color:#aab6c8;line-height:1.5}' +
     '@media(max-width:760px){#truStart{flex-direction:column}#truStart .ts-photo{min-height:200px;flex-basis:auto;border-right:0;border-bottom:5px solid #c9a227;background-position:center 18%}' +
     '#truStart .ts-body{padding:22px 16px}#truStart .ts-h{font-size:32px}#truStart .ts-t{font-size:17px}#truStart .ts-d{font-size:14px}#truStart a.ts-card{gap:12px;padding:12px}#truStart .ts-n{flex-basis:38px;height:38px;font-size:19px}#truStart .ts-more{margin-left:0}#truStart .ts-sw button{font-size:13px;padding:6px 10px}}';
