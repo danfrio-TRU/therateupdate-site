@@ -19,6 +19,7 @@ Dan Frio, Mortgage Advisor, 38 years in mortgage lending. One application, one c
 Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 524 Main St, Hazard, KY 41701
 
 ## Version log
+- v133 (Dec 28, 2026): same as v132 but `addons/team-list-v10.js`: photo of Dawn (`team/dawn-ivkovich.jpg`, from her ARIVE profile). To undo, point the loader back at tru-site-v132.js.
 - v132 (Dec 28, 2026): same as v131 but `addons/team-list-v9.js`: links with tracking codes (fbclid, utm_ and so on) still show the whole team on /loan-officer; only a filled-in `search`, `state` or `page` hides them. To undo, point the loader back at tru-site-v131.js.
 - v131 (Dec 28, 2026): same as v130 but `addons/team-list-v8.js`: "Meet the team" on /about-us is now a "Meet the Staff" section (id `meet-the-staff`) with photo cards for Dan, Alan, Chris, Dawn and Patrick; a photo that fails to load falls back to initials. Only the bundle for /loan-officer, /about-us and the two profile pages changed. To undo, point the loader back at tru-site-v130.js.
 - v130 (Dec 23, 2026): merge of the two v129s - v129b's bundled rm-condo-age-v1 (/reverse-mortgage) and blog-links-v1 (/blog/ posts) plus the other v129's ask-question-v1.js on /book-a-call and /fha-streamline-calculator, loaded after the bundle. Two sessions both made tru-site-v129.js the same afternoon: before naming a new version, `git pull` and check the highest number again. To undo, point the loader back at the 9d5e774 v129 (ask-question only) or tru-site-v128.js.
