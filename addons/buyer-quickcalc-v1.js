@@ -46,7 +46,7 @@
   function round5k(v) { return Math.floor(v / 5000) * 5000; }
 
   var css = [
-    '#tru-qc{max-width:980px;margin:14px auto 22px;background:#103860;border-radius:16px;padding:20px 22px;color:#fff;box-shadow:0 8px 24px rgba(16,56,96,.18);font-family:inherit}',
+    '#tru-qc{display:block!important;max-width:980px;margin:14px auto 22px;background:#103860;border-radius:16px;padding:20px 22px;color:#fff;box-shadow:0 8px 24px rgba(16,56,96,.18);font-family:inherit}',
     '#tru-qc .hd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 12px}',
     '#tru-qc .hd b{font-size:22px;font-weight:900;color:#fff;line-height:1.2}',
     '#tru-qc .hd span{font-size:13px;color:#D4A24A;font-weight:700;letter-spacing:.04em;text-transform:uppercase}',
