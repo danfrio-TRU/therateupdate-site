@@ -2,7 +2,8 @@
  Why: PostHog Dec 3-29 (bots and internal traffic removed) - these are Google landing pages #2 and #3, and real
  visitors left after a median 11s / 9s having scrolled 9-11%. The site's calculators hold people 46-109s
  (/how-much-house-can-i-afford, /rent-vs-buy-a-home). So a compact "How much house can I afford?" card now sits
- in the first screen, right under the page's 4-choice bar (or the H1), with its answer and next steps.
+ in the first screen, right under the page's 4-choice bar, or right under the H1 when the bar sits more than 250px
+ below it (the DPA page), with its answer and next steps.
  - Inputs: household income, monthly debts, down payment, loan type (FHA / Conventional / VA).
  - Result: comfortable price (36% debt-to-income) and stretch price (43%), est. monthly payment incl. taxes
    (2.0%/yr), insurance ($1,800/yr), mortgage insurance / FHA MIP / VA funding fee. Same math as afford-calc-v2.
@@ -85,7 +86,10 @@
       '<div class="fine">Down payment assistance can add to what you have saved. Estimates for illustration only, not a loan offer.</div>';
     var anchor = document.querySelector('div.tru-p4');
     var h1 = document.querySelector('h1');
-    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(w, anchor.nextSibling);
+    // Under the 4-choice bar when it sits right under the title (first-time buyer page); when something tall sits
+    // between the title and the bar (the DPA page's video), go right under the title so it is in the first screen.
+    var gap = (anchor && h1) ? anchor.getBoundingClientRect().top - h1.getBoundingClientRect().bottom : 0;
+    if (anchor && anchor.parentNode && gap < 250) anchor.parentNode.insertBefore(w, anchor.nextSibling);
     else if (h1 && h1.parentNode) h1.parentNode.insertBefore(w, h1.nextSibling);
     else return;
 
