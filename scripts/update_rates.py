@@ -1,39 +1,68 @@
 """Daily rate refresh for therateupdate.com calculators and /todays-rates.
-Reads Mortgage News Daily's Rate Index page and writes data/rates.json.
-Rates shown on the site are for demonstration purposes only."""
-import json, re, sys, html, urllib.request, datetime
+Source (since Dec 29, 2026): Optimal Blue Mortgage Market Indices (OBMMI), published daily on FRED
+(Federal Reserve Bank of St. Louis). OBMMI averages actual rate locks in Optimal Blue's pricing engine.
+Replaces the Mortgage News Daily Rate Index (Dan, Dec 29, 2026: don't reproduce data from Matt Graham's sites).
+Writes data/rates.json. Rates shown on the site are for demonstration purposes only."""
+import csv, io, json, sys, datetime, urllib.request
 
-URL = "https://www.mortgagenewsdaily.com/mortgage-rates/mnd"
-PROGRAMS = ["30 Yr. Fixed", "15 Yr. Fixed", "30 Yr. FHA", "30 Yr. VA", "30 Yr. Jumbo", "7/6 SOFR ARM"]
+SERIES = [
+    ("OBMMIC30YF", "30 Yr. Fixed"),
+    ("OBMMIC15YF", "15 Yr. Fixed"),
+    ("OBMMIFHA30YF", "30 Yr. FHA"),
+    ("OBMMIVA30YF", "30 Yr. VA"),
+    ("OBMMIJUMBO30YF", "30 Yr. Jumbo"),
+    ("OBMMIUSDA30YF", "30 Yr. USDA"),
+]
+
+
+def fetch(sid, start):
+    url = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s&cosd=%s" % (sid, start)
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (TRU rates bot; dan@therateupdate.com)"})
+    raw = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
+    out = []
+    for r in csv.reader(io.StringIO(raw)):
+        if len(r) < 2 or r[0].startswith("observation") or r[0] == "DATE":
+            continue
+        try:
+            out.append((datetime.date.fromisoformat(r[0]), float(r[1])))
+        except ValueError:
+            continue  # holidays are blank
+    return sorted(out)
+
+
+def at_or_before(series, day):
+    best = None
+    for d, v in series:
+        if d <= day:
+            best = (d, v)
+    return best
+
 
 def main():
-    req = urllib.request.Request(URL, headers={
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
-        "Accept": "text/html", "Accept-Language": "en-US,en;q=0.9"})
-    raw = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
-    text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
-    text = re.sub(r"\s+", " ", text)
-    num = r"([+-]?\d+\.\d+)%"
-    rows = []
-    for p in PROGRAMS:
-        m = re.search(re.escape(p) + r" " + num + r" " + num + r" " + num + r" " + num, text)
-        if not m:
-            sys.exit("program not found: " + p)
-        rate, d, w, mo = (float(x) for x in m.groups())
+    start = (datetime.date.today() - datetime.timedelta(days=60)).isoformat()
+    rows, dates = [], []
+    for sid, name in SERIES:
+        s = fetch(sid, start)
+        if len(s) < 2:
+            sys.exit("no data for " + sid)
+        d, rate = s[-1]
         if not 2 < rate < 15:
-            sys.exit("rate out of range: %s %s" % (p, rate))
-        rows.append({"program": p, "rate": rate, "day": d, "week": w, "month": mo})
-    lu = re.search(r"Last Updated:?\s*(\d{1,2})/(\d{1,2})/(\d{2,4})", text)
-    if not lu:
-        sys.exit("last updated date not found")
-    mm, dd, yy = lu.groups()
-    yy = int(yy) + (2000 if len(yy) == 2 else 0)
-    asof = "%d/%d/%d" % (int(mm), int(dd), yy)
+            sys.exit("rate out of range: %s %s" % (sid, rate))
+        prev = s[-2][1]
+        wk = at_or_before(s, d - datetime.timedelta(days=7))
+        mo = at_or_before(s, d - datetime.timedelta(days=30))
+        rows.append({"program": name, "rate": round(rate, 2), "day": round(rate - prev, 2),
+                     "week": round(rate - wk[1], 2) if wk else 0.0, "month": round(rate - mo[1], 2) if mo else 0.0,
+                     "series": sid})
+        dates.append(d)
+    asof_d = max(dates)
+    asof = "%d/%d/%d" % (asof_d.month, asof_d.day, asof_d.year)
     out = {
         "asof": asof,
-        "source": "Mortgage News Daily Rate Index",
-        "note": "For demonstration purposes only. Not a commitment to lend. Rates change daily.",
-        "fetched_utc": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ"),
+        "source": "Optimal Blue Mortgage Market Indices (OBMMI) via FRED, Federal Reserve Bank of St. Louis",
+        "source_url": "https://fred.stlouisfed.org/series/OBMMIC30YF",
+        "note": "For demonstration purposes only. Not a quote or a commitment to lend. Rates change daily.",
+        "fetched_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "rows": rows,
         "ROWS": "|".join("%s~%.2f~%+.2f~%+.2f~%+.2f" % (r["program"], r["rate"], r["day"], r["week"], r["month"]) for r in rows),
     }
@@ -42,10 +71,11 @@ def main():
         old = json.load(open("data/rates.json"))
     except Exception:
         pass
-    if old.get("asof") == out["asof"] and old.get("ROWS") == out["ROWS"]:
+    if old.get("asof") == out["asof"] and old.get("ROWS") == out["ROWS"] and old.get("source") == out["source"]:
         print("unchanged", asof); return
     json.dump(out, open("data/rates.json", "w"), indent=1)
     print("updated", asof, out["ROWS"])
+
 
 if __name__ == "__main__":
     main()

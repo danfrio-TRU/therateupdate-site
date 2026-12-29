@@ -2,7 +2,7 @@ name: Daily rates
 on:
   schedule:
     - cron: "10 21 * * 1-5"   # ~4:10pm ET weekdays
-    - cron: "10 23 * * 1-5"   # ~6:10pm ET backup run (MND sometimes posts late)
+    - cron: "10 23 * * 1-5"   # ~6:10pm ET backup run
     - cron: "10 14 * * 1-5"   # ~9:10am ET catch-up
   workflow_dispatch: {}
 permissions:
