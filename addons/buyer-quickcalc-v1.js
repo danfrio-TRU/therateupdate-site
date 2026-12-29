@@ -83,7 +83,7 @@
       '</div>' +
       '<div class="res" id="qc-res" aria-live="polite"></div>' +
       '<div class="fine">Down payment assistance can add to what you have saved. Estimates for illustration only, not a loan offer.</div>';
-    var anchor = document.getElementById('tru-program-steps-v1');
+    var anchor = document.querySelector('div.tru-p4');
     var h1 = document.querySelector('h1');
     if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(w, anchor.nextSibling);
     else if (h1 && h1.parentNode) h1.parentNode.insertBefore(w, h1.nextSibling);
@@ -141,7 +141,7 @@
 
   var tries = 0;
   (function wait() {
-    if (document.getElementById('tru-program-steps-v1') || tries > 25) { build(); return; }
+    if (document.querySelector('div.tru-p4') || tries > 25) { build(); return; }
     tries++; setTimeout(wait, 120);
   })();
 })();
