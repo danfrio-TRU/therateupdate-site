@@ -1,51 +1,58 @@
 {
- "asof": "12/29/2026",
- "source": "Mortgage News Daily Rate Index",
- "note": "For demonstration purposes only. Not a commitment to lend. Rates change daily.",
- "fetched_utc": "2026-12-29T21:10Z",
+ "asof": "12/28/2026",
+ "source": "Optimal Blue Mortgage Market Indices (OBMMI) via FRED, Federal Reserve Bank of St. Louis",
+ "source_url": "https://fred.stlouisfed.org/series/OBMMIC30YF",
+ "note": "For demonstration purposes only. Not a quote or a commitment to lend. Rates change daily.",
+ "fetched_utc": "2026-12-29T21:31Z",
  "rows": [
   {
    "program": "30 Yr. Fixed",
-   "rate": 7.44,
+   "rate": 7.22,
    "day": 0.02,
-   "week": 0.03,
-   "month": 0.15
+   "week": 0.02,
+   "month": 0.1,
+   "series": "OBMMIC30YF"
   },
   {
    "program": "15 Yr. Fixed",
-   "rate": 6.95,
-   "day": 0.02,
-   "week": 0.03,
-   "month": 0.02
+   "rate": 6.53,
+   "day": -0.14,
+   "week": -0.24,
+   "month": 0.1,
+   "series": "OBMMIC15YF"
   },
   {
    "program": "30 Yr. FHA",
-   "rate": 7.01,
-   "day": 0.01,
-   "week": 0.01,
-   "month": 0.04
+   "rate": 7.0,
+   "day": -0.05,
+   "week": 0.05,
+   "month": 0.05,
+   "series": "OBMMIFHA30YF"
   },
   {
    "program": "30 Yr. VA",
-   "rate": 7.02,
-   "day": 0.01,
-   "week": 0.01,
-   "month": 0.03
+   "rate": 6.9,
+   "day": 0.06,
+   "week": 0.05,
+   "month": 0.16,
+   "series": "OBMMIVA30YF"
   },
   {
    "program": "30 Yr. Jumbo",
-   "rate": 7.55,
-   "day": 0.03,
-   "week": 0.05,
-   "month": 0.15
+   "rate": 7.38,
+   "day": 0.21,
+   "week": 0.11,
+   "month": -0.1,
+   "series": "OBMMIJUMBO30YF"
   },
   {
-   "program": "7/6 SOFR ARM",
-   "rate": 6.85,
-   "day": 0.1,
-   "week": 0.02,
-   "month": 0.17
+   "program": "30 Yr. USDA",
+   "rate": 7.07,
+   "day": 0.12,
+   "week": 0.05,
+   "month": 0.08,
+   "series": "OBMMIUSDA30YF"
   }
  ],
- "ROWS": "30 Yr. Fixed~7.44~+0.02~+0.03~+0.15|15 Yr. Fixed~6.95~+0.02~+0.03~+0.02|30 Yr. FHA~7.01~+0.01~+0.01~+0.04|30 Yr. VA~7.02~+0.01~+0.01~+0.03|30 Yr. Jumbo~7.55~+0.03~+0.05~+0.15|7/6 SOFR ARM~6.85~+0.10~+0.02~+0.17"
+ "ROWS": "30 Yr. Fixed~7.22~+0.02~+0.02~+0.10|15 Yr. Fixed~6.53~-0.14~-0.24~+0.10|30 Yr. FHA~7.00~-0.05~+0.05~+0.05|30 Yr. VA~6.90~+0.06~+0.05~+0.16|30 Yr. Jumbo~7.38~+0.21~+0.11~-0.10|30 Yr. USDA~7.07~+0.12~+0.05~+0.08"
 }
