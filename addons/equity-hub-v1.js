@@ -4,6 +4,8 @@
    "Cash-Out Refinance vs HELOC" calculator, table and FAQ, so those searches still land here).
  - Under the H1: subline, 30-second answer and four "Which one fits you?" cards that jump to their section.
    The old two-card refi pair (#tru-refi-pair) and the "For Homeowners" intro are hidden (the cards replace them).
+   The top block sits as the first child of #tru-homeowner, because the dense-mode header script hides the other
+   siblings of #tru-homeowner on this page.
  - The folded "Six options" section is replaced by six open product sections in Dan's homeowner order:
    Wealth Builder, rate-and-term, cash-out, second-lien HELOC (+ 5-Day HELOC / HELOC Express), home equity loan,
    special situations. Then a four-way comparison table, three on-site tools and a call-to-action block.
@@ -67,7 +69,7 @@
     '.eqh-tools .g{display:block;margin-top:8px;color:#D4A24A;font-weight:700;font-size:14px}' +
     '.eqh-cta{background:#103860;color:#fff;border-radius:14px;padding:22px 20px;margin:0 0 24px}' +
     '.eqh-cta p{color:#fff;font-size:17px}.eqh-cta h2{color:#fff;margin-top:0}' +
-    '.eqh-hide{display:none!important}' +
+    '.eqh-hide,#tru-refi-pair.eqh-hide,#tru-homeowner .eqh-hide{display:none!important}' +
     '@media(max-width:640px){.eqh-ch,.eqh-tools{grid-template-columns:1fr}.eqh h2{font-size:22px}.eqh-sec{padding:16px 14px 12px}}';
 
   function hide(el) { if (el) { el.classList.add('eqh-hide'); el.style.setProperty('display', 'none', 'important'); } }
@@ -187,8 +189,10 @@
     var st = document.createElement('style'); st.id = 'tru-eqh-css'; st.textContent = CSS; document.head.appendChild(st);
     h1.textContent = H1;
 
+    // Inside #tru-homeowner: the site's "dense" header script hides every other sibling of that block on this page.
     var top = document.createElement('div'); top.id = 'eqh-top'; top.className = 'eqh'; top.innerHTML = TOP;
-    h1.parentNode.insertBefore(top, h1.nextSibling);
+    var hoTop = document.getElementById('tru-homeowner');
+    if (hoTop) hoTop.insertBefore(top, hoTop.firstChild); else h1.parentNode.insertBefore(top, h1.nextSibling);
 
     var pair = document.getElementById('tru-refi-pair'); hide(pair);
 
