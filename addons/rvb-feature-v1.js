@@ -6,7 +6,7 @@
    Text and layout only; no form, data or automation changes. PostHog event: rvb_feature_click.
    Dan Frio NMLS #246527 | PBT Bancorp NMLS #257781 */
 !function(){
-  if(window.__truRvbFeature)return;window.__truRvbFeature=1;
+  if(window.__truRvbFeature2)return;window.__truRvbFeature2=1;
   var URL_="/rent-vs-buy-a-home",
       IMG="https://d2vfmc14ehtaht.cloudfront.net/1a8007e60e0d27a133/a873fc3ed6d2bb2dd88b8aa796f825dbf4f764df.jpg",
       TITLE="Rent vs Buy: Run Your ZIP Code",
@@ -17,10 +17,10 @@
     if(document.getElementById("tru-rvbf-css"))return;
     var s=document.createElement("style");s.id="tru-rvbf-css";
     s.textContent=
-      ".tru-rvbf{display:flex;align-items:center;gap:18px;background:#fffcf5;border:2px solid #D4A24A;border-radius:14px;padding:14px 18px;margin:0 auto 18px;max-width:1080px;text-align:left;box-shadow:0 6px 20px rgba(11,27,43,.12);color:#0B1B2B;text-decoration:none!important}"+
+      "a.tru-rvbf{display:flex!important;align-items:center;gap:18px;background:#fffcf5;border:2px solid #D4A24A;border-radius:14px;padding:14px 18px;margin:0 auto 18px;max-width:1080px;text-align:left;box-shadow:0 6px 20px rgba(11,27,43,.12);color:#0B1B2B;text-decoration:none!important}"+
       ".tru-rvbf:hover{box-shadow:0 8px 26px rgba(11,27,43,.2)}"+
-      ".tru-rvbf img{width:190px;max-width:34%;aspect-ratio:16/9;object-fit:cover;border-radius:9px;flex:none}"+
-      ".tru-rvbf .rb{flex:1;min-width:0}"+
+      "a.tru-rvbf img{width:190px!important;max-width:34%!important;height:auto!important;aspect-ratio:16/9;object-fit:cover;border-radius:9px;flex:none;margin:0!important;display:block}"+
+      "a.tru-rvbf .rb{display:block;flex:1;min-width:0}"+
       ".tru-rvbf .rk{display:inline-block;background:#103860;color:#fff;font:800 11.5px/1 Roboto,Arial,sans-serif;letter-spacing:.6px;padding:5px 9px;border-radius:4px;text-transform:uppercase}"+
       ".tru-rvbf .rt{display:block;font:700 22px/1.2 Oswald,Roboto,Arial,sans-serif;color:#103860;margin:7px 0 4px}"+
       ".tru-rvbf .rd{display:block;font:15px/1.45 Roboto,Arial,sans-serif;color:#33475b}"+
@@ -28,7 +28,7 @@
       "#tru-rvbf-home{margin-top:6px}"+
       "#tru-rvbf-calc{margin:0 0 20px;max-width:none}"+
       ".tru-rvbf-nav{font-weight:700!important;color:#b07d1e!important}"+
-      "@media(max-width:760px){.tru-rvbf{flex-direction:column;align-items:stretch;gap:10px;padding:12px}.tru-rvbf img{width:100%;max-width:none}.tru-rvbf .rt{font-size:20px}.tru-rvbf .rbtn{text-align:center}}";
+      "@media(max-width:760px){a.tru-rvbf{flex-direction:column!important;align-items:stretch;gap:10px;padding:12px}a.tru-rvbf img{width:100%!important;max-width:none!important}.tru-rvbf .rt{font-size:20px}.tru-rvbf .rbtn{text-align:center}}";
     document.head.appendChild(s);
   }
   function track(where){try{window.posthog&&window.posthog.capture("rvb_feature_click",{where:where})}catch(e){}}
