@@ -25,7 +25,6 @@
     '.rbh-g .go{display:inline-block;margin-top:8px;color:#103860;font-weight:700;font-size:14px;border-bottom:2px solid #D4A24A}' +
     '@media(max-width:760px){.rbh-g{grid-template-columns:1fr}.rbh h2{font-size:21px}}';
 
-  var ANS = '<div class="rbh-ans"><b class="k">THE 30-SECOND ANSWER</b><p>At 62 or older you can turn home equity into cash with no monthly mortgage payment required. You keep the title, and your heirs keep whatever equity is left. Most homeowners fit one of three options below, and we will tell you honestly if downsizing or a regular loan would cost you less.</p></div>';
 
   function card(href, cta, t, d, go) {
     return '<a class="c" href="' + href + '" data-tru-cta="rbh-' + cta + '"><span class="t">' + t + '</span><span class="d">' + d + '</span><span class="go">' + go + ' &rarr;</span></a>';
