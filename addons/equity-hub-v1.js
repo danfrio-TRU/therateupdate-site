@@ -5,7 +5,8 @@
  - Under the H1: subline, 30-second answer and four "Which one fits you?" cards that jump to their section.
    The old two-card refi pair (#tru-refi-pair) and the "For Homeowners" intro are hidden (the cards replace them).
    The top block sits as the first child of #tru-homeowner, because the dense-mode header script hides the other
-   siblings of #tru-homeowner on this page.
+   siblings of #tru-homeowner on this page. Both new blocks carry "tru-fb tru-open" so fold-v5 leaves their
+   headings open (it skips headings inside .tru-fb).
  - The folded "Six options" section is replaced by six open product sections in Dan's homeowner order:
    Wealth Builder, rate-and-term, cash-out, second-lien HELOC (+ 5-Day HELOC / HELOC Express), home equity loan,
    special situations. Then a four-way comparison table, three on-site tools and a call-to-action block.
@@ -190,14 +191,14 @@
     h1.textContent = H1;
 
     // Inside #tru-homeowner: the site's "dense" header script hides every other sibling of that block on this page.
-    var top = document.createElement('div'); top.id = 'eqh-top'; top.className = 'eqh'; top.innerHTML = TOP;
+    var top = document.createElement('div'); top.id = 'eqh-top'; top.className = 'eqh tru-fb tru-open'; top.innerHTML = TOP;
     var hoTop = document.getElementById('tru-homeowner');
     if (hoTop) hoTop.insertBefore(top, hoTop.firstChild); else h1.parentNode.insertBefore(top, h1.nextSibling);
 
     var pair = document.getElementById('tru-refi-pair'); hide(pair);
 
     var ho = document.getElementById('tru-homeowner');
-    var secs = document.createElement('div'); secs.id = 'eqh-main'; secs.className = 'eqh'; secs.innerHTML = SECTIONS;
+    var secs = document.createElement('div'); secs.id = 'eqh-main'; secs.className = 'eqh tru-fb tru-open'; secs.innerHTML = SECTIONS;
     var six = null;
     if (ho) {
       var hh = ho.querySelectorAll('h2'); for (var i = 0; i < hh.length; i++) if (/Six options/i.test(hh[i].textContent)) six = hh[i];
