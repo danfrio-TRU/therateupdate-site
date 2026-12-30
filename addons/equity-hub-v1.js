@@ -70,6 +70,8 @@
     '.eqh-hide{display:none!important}' +
     '@media(max-width:640px){.eqh-ch,.eqh-tools{grid-template-columns:1fr}.eqh h2{font-size:22px}.eqh-sec{padding:16px 14px 12px}}';
 
+  function hide(el) { if (el) { el.classList.add('eqh-hide'); el.style.setProperty('display', 'none', 'important'); } }
+
   function btn(cls, href, cta, text) {
     return '<a class="' + cls + '" href="' + href + '" data-tru-cta="eqh-' + cta + '">' + text + '</a>';
   }
@@ -188,19 +190,19 @@
     var top = document.createElement('div'); top.id = 'eqh-top'; top.className = 'eqh'; top.innerHTML = TOP;
     h1.parentNode.insertBefore(top, h1.nextSibling);
 
-    var pair = document.getElementById('tru-refi-pair'); if (pair) pair.classList.add('eqh-hide');
+    var pair = document.getElementById('tru-refi-pair'); hide(pair);
 
     var ho = document.getElementById('tru-homeowner');
     var secs = document.createElement('div'); secs.id = 'eqh-main'; secs.className = 'eqh'; secs.innerHTML = SECTIONS;
     var six = null;
     if (ho) {
       var hh = ho.querySelectorAll('h2'); for (var i = 0; i < hh.length; i++) if (/Six options/i.test(hh[i].textContent)) six = hh[i];
-      var intro = ho.firstElementChild; if (intro && /not being told/i.test(intro.textContent)) intro.classList.add('eqh-hide');
+      var intro = ho.firstElementChild; if (intro && /not being told/i.test(intro.textContent)) hide(intro);
     }
     if (six) {
       var fb = six.nextElementSibling;
       six.parentNode.insertBefore(secs, six);
-      six.classList.add('eqh-hide'); if (fb && /tru-fb/.test(fb.className)) fb.classList.add('eqh-hide');
+      hide(six); if (fb && /tru-fb/.test(fb.className)) hide(fb);
     } else if (ho) {
       ho.parentNode.insertBefore(secs, ho);
     } else {
