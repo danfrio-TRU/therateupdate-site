@@ -76,16 +76,20 @@
   function nav(){
     var top=document.getElementById("navbar-top");if(!top)return false;
     if(top.querySelector(".tru-rvz-nav"))return true;
-    var links=top.querySelectorAll("a"),tools=null,buy=null;
-    for(var i=0;i<links.length;i++){
-      var p=links[i].pathname,li0=links[i].closest("li"),inMenu=!!(li0&&li0.parentNode&&li0.parentNode.classList&&li0.parentNode.classList.contains("dropdown-menu"));
-      if(!inMenu)continue;
-      if(p==="/wealth-builder"&&!tools)tools=links[i];
-      if(p==="/how-much-house-can-i-afford"&&!buy)buy=links[i];
+    var links=top.querySelectorAll("a"),toolsMenu=null,buy=null,i,p,li0;
+    for(i=0;i<links.length;i++){
+      p=links[i].pathname;li0=links[i].closest("li");
+      if(!(li0&&li0.parentNode&&li0.parentNode.classList&&li0.parentNode.classList.contains("dropdown-menu")))continue;
+      if(p==="/mortgage-calculators"&&!toolsMenu)toolsMenu=li0.parentNode;
+      if(p==="/how-much-house-can-i-afford"&&!buy)buy=li0;
     }
     var placed=false;
-    if(tools){var t=tools.closest("li");if(t&&t.parentNode&&t.parentNode.classList.contains("dropdown-menu")){t.parentNode.insertBefore(navItem("tools"),t.nextSibling);placed=true}}
-    if(buy){var b=buy.closest("li");if(b&&b.parentNode&&b.parentNode.classList.contains("dropdown-menu")){b.parentNode.insertBefore(navItem("buy"),b.nextSibling);placed=true}}
+    if(toolsMenu){
+      var after=null,items=toolsMenu.querySelectorAll(":scope > li > a");
+      for(i=0;i<items.length;i++){if(items[i].pathname==="/wealth-builder"){after=items[i].closest("li");break}}
+      toolsMenu.insertBefore(navItem("tools"),after?after.nextSibling:toolsMenu.firstChild);placed=true;
+    }
+    if(buy){buy.parentNode.insertBefore(navItem("buy"),buy.nextSibling);placed=true}
     return placed;
   }
   var n=0;
