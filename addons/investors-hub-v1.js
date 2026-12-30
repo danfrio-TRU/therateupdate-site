@@ -13,7 +13,7 @@
   if (window.__truIvh) return; window.__truIvh = 1;
 
   var CSS = '' +
-    '.ivh{color:#33475b;font-family:inherit}' +
+    '.ivh{color:#33475b;font-family:inherit;max-width:1028px;margin-left:auto;margin-right:auto}' +
     '.ivh-ans{background:#f4f8fc;border-left:5px solid #D4A24A;border-radius:10px;padding:16px 18px;margin:4px 0 18px}' +
     '.ivh-ans b.k{display:block;font-size:12px;letter-spacing:.08em;color:#D4A24A;margin-bottom:6px}' +
     '.ivh-ans p{margin:0;font-size:16.5px;line-height:1.6}' +
