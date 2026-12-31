@@ -1,28 +1,14 @@
 {
- "asof": "2026-12-30",
- "ten_year": 5.06,
- "change_bp": -1,
+ "asof": "2026-12-31",
+ "ten_year": 5.21,
+ "change_bp": 15,
  "curve": {
-  "2y": 4.83,
-  "5y": 4.87,
-  "10y": 5.06,
-  "30y": 5.47
+  "2y": 4.98,
+  "5y": 5.04,
+  "10y": 5.21,
+  "30y": 5.59
  },
  "ceilings": [
-  {
-   "level": 5.08,
-   "date": "2026-12-03",
-   "touches": 1,
-   "kind": "ceiling",
-   "round": false
-  },
-  {
-   "level": 5.15,
-   "date": "2026-11-13",
-   "touches": 1,
-   "kind": "ceiling",
-   "round": false
-  },
   {
    "level": 5.31,
    "date": "2026-10-05",
@@ -39,6 +25,13 @@
   }
  ],
  "floors": [
+  {
+   "level": 5.09,
+   "date": "2026-10-16",
+   "touches": 1,
+   "kind": "floor",
+   "round": false
+  },
   {
    "level": 5.0,
    "date": null,
@@ -59,13 +52,6 @@
    "touches": 3,
    "kind": "floor",
    "round": false
-  },
-  {
-   "level": 4.65,
-   "date": "2026-08-19",
-   "touches": 1,
-   "kind": "floor",
-   "round": false
   }
  ],
  "range_90d": {
@@ -73,10 +59,10 @@
   "low": 4.84
  },
  "call": "LOCK",
- "tone": "test",
- "why": "The 10-year (5.06%) is testing its 5.08% ceiling. Lock if you are closing within 30 days; a close above 5.08% confirms it. Holiday trading is thin, so one-day jumps mean less than usual.",
+ "tone": "up",
+ "why": "The 10-year closed above its 5.15% ceiling: rates have broken higher. Lock if you are closing in the next 30-45 days. Holiday trading is thin, so one-day jumps mean less than usual.",
  "holiday_caution": true,
  "source": "U.S. Treasury daily par yield curve (home.treasury.gov); levels and call by TRU (Dan Frio)",
  "note": "Educational market commentary only. Not a rate quote, rate lock or commitment to lend.",
- "updated_utc": "2026-12-31T03:45Z"
+ "updated_utc": "2026-12-31T20:37Z"
 }
