@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-29",
- "ten_year": 5.07,
- "change_bp": 3,
+ "asof": "2026-12-30",
+ "ten_year": 5.06,
+ "change_bp": -1,
  "curve": {
-  "2y": 4.85,
-  "5y": 4.89,
-  "10y": 5.07,
-  "30y": 5.46
+  "2y": 4.83,
+  "5y": 4.87,
+  "10y": 5.06,
+  "30y": 5.47
  },
  "ceilings": [
   {
@@ -74,9 +74,9 @@
  },
  "call": "LOCK",
  "tone": "test",
- "why": "The 10-year (5.07%) is testing its 5.08% ceiling. Lock if you are closing within 30 days; a close above 5.08% confirms it. Holiday trading is thin, so one-day jumps mean less than usual.",
+ "why": "The 10-year (5.06%) is testing its 5.08% ceiling. Lock if you are closing within 30 days; a close above 5.08% confirms it. Holiday trading is thin, so one-day jumps mean less than usual.",
  "holiday_caution": true,
  "source": "U.S. Treasury daily par yield curve (home.treasury.gov); levels and call by TRU (Dan Frio)",
  "note": "Educational market commentary only. Not a rate quote, rate lock or commitment to lend.",
- "updated_utc": "2026-12-29T21:19Z"
+ "updated_utc": "2026-12-31T03:45Z"
 }
