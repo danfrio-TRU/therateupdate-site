@@ -1,0 +1,528 @@
+<!-- TRU blog post, Dec 31, 2026 Year-End Review: paste into one HTML/JS Code block. Post title (H1) and SEO fields are set in LenderHomePage. -->
+<div id="tru1231">
+<style>
+#tru1231{--navy:#103860;--navy2:#1b4a72;--gold:#D4A24A;--ink:#0B1B2B;--muted:#55636f;--line:#e3e8ee;--red:#c0392b;--green:#1e8e5a;font:17px/1.65 Roboto,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff}
+#tru1231 *{box-sizing:border-box;min-width:0}
+#tru1231 .wrap{max-width:900px;margin:0 auto;padding:24px 18px 50px}
+#tru1231 h1{font-size:clamp(28px,3.6vw,38px);line-height:1.18;margin:0 0 14px;color:var(--ink);font-weight:500}
+#tru1231 .listen{background:#f3f5f8;border-left:4px solid var(--gold);border-radius:4px;padding:10px 14px;font-size:15px;margin:0 0 14px}
+#tru1231 .listen a{color:var(--ink)}
+#tru1231 .lede{font-size:18px;margin:0 0 14px}
+#tru1231 figure{margin:16px 0}
+#tru1231 figure img{width:100%;height:auto!important;display:block;border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+#tru1231 figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+#tru1231 .byline{display:flex;align-items:center;gap:12px;font-size:14.5px;color:var(--muted);margin:6px 0 4px}
+#tru1231 .byline img.f{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+#tru1231 .byline img.s{width:74px;height:auto;display:block;margin-top:2px}
+#tru1231 .tabs{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid var(--line);display:flex;gap:4px;overflow-x:auto;margin:18px -18px 0;padding:8px 18px 0;scrollbar-width:none}
+#tru1231 .tabs a{flex:none;text-decoration:none;color:var(--navy2);font-weight:600;font-size:14.5px;padding:9px 13px;border-radius:8px 8px 0 0;border-bottom:3px solid transparent;white-space:nowrap}
+#tru1231 .tabs a.on{color:var(--ink);border-bottom-color:var(--gold);background:#fbf6ea}
+#tru1231 .tabs a.go{background:var(--gold);color:var(--ink);border-radius:8px;margin:0 0 6px auto;padding:7px 13px}
+#tru1231 section{scroll-margin-top:64px}
+#tru1231 .step{font-size:12.5px;font-weight:800;letter-spacing:.8px;color:#9a7428;text-transform:uppercase}
+#tru1231 h2{font-size:clamp(23px,2.8vw,29px);line-height:1.22;color:var(--navy2);margin:4px 0 10px;font-weight:500}
+#tru1231 h3{font-size:20px;color:var(--ink);margin:20px 0 6px;font-weight:500}
+#tru1231 p{margin:0 0 12px}
+#tru1231 table{border-collapse:collapse;width:100%;font-size:15.5px;margin:10px 0 4px}
+#tru1231 th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+#tru1231 td{padding:10px 12px;border-bottom:1px solid var(--line)}
+#tru1231 .r{text-align:right;font-variant-numeric:tabular-nums}
+#tru1231 .scroll{overflow-x:auto}
+#tru1231 .up{color:var(--red);font-weight:700}#tru1231 .dn{color:var(--green);font-weight:700}
+#tru1231 .src{font-size:13px;color:var(--muted);margin:6px 0 0}
+#tru1231 .note{background:#fbf6ea;border-left:4px solid var(--gold);border-radius:4px;padding:12px 15px;margin:14px 0}
+#tru1231 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}
+#tru1231 .stat{border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+#tru1231 .stat b{display:block;font-size:24px;color:var(--navy);font-variant-numeric:tabular-nums}
+#tru1231 .stat span{font-size:13px;color:var(--muted)}
+#tru1231 .chart{border:1px solid var(--line);border-radius:10px;padding:14px 14px 6px;margin:12px 0 4px}
+#tru1231 .chart svg{width:100%;height:auto;display:block}
+#tru1231 ol.watch{padding-left:22px;margin:6px 0 12px}#tru1231 ol.watch li{margin:7px 0}
+#tru1231 .lock{background:#fbfcfe;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:start;border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0}
+#tru1231 .badge{display:inline-block;background:var(--red);color:#fff;font-weight:900;font-size:30px;letter-spacing:1px;padding:2px 16px;border-radius:8px;margin:4px 0 8px}
+#tru1231 .ladder div{display:flex;justify-content:space-between;padding:7px 12px;border-radius:6px;margin:4px 0;font-variant-numeric:tabular-nums;font-size:15.5px}
+#tru1231 .ladder .c{background:#fdecea}#tru1231 .ladder .t{background:#fff1c9;font-weight:800}#tru1231 .ladder .f{background:#e7f4ec}
+#tru1231 .cities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}
+#tru1231 .city{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+#tru1231 .city img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+#tru1231 .city .b{padding:10px 12px 12px;font-size:14px}
+#tru1231 .city .n{font-size:18px;font-weight:700;color:var(--ink)}
+#tru1231 .city .m{color:var(--muted);font-size:13px}
+#tru1231 .city .w{font-weight:700;margin:4px 0 6px}
+#tru1231 .city .g{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;font-variant-numeric:tabular-nums}
+#tru1231 .city .g span{display:block;font-size:11.5px;color:var(--muted)}
+#tru1231 .city.zip{background:#f3f7fc;border-color:#cfe0f2;display:flex;flex-direction:column;justify-content:center;padding:16px}
+#tru1231 ol.steps{counter-reset:s;list-style:none;padding:0;margin:10px 0}
+#tru1231 ol.steps li{counter-increment:s;position:relative;padding:4px 0 10px 46px}
+#tru1231 ol.steps li:before{content:counter(s);position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px}
+#tru1231 details{border-bottom:1px solid var(--line);padding:10px 0}
+#tru1231 summary{font-size:18.5px;cursor:pointer;color:var(--ink)}
+#tru1231 details p{margin:8px 0 2px}
+#tru1231 .cta{background:var(--navy);color:#fff;border-radius:12px;border-left:6px solid var(--gold);padding:24px 24px 20px;margin:30px 0 14px}
+#tru1231 .cta .k{font-size:12.5px;font-weight:800;letter-spacing:.8px;color:var(--gold);text-transform:uppercase}
+#tru1231 .cta h2{color:#fff;margin:6px 0 8px}
+#tru1231 .cta p{color:#dfe8f2}
+#tru1231 .btns{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 6px}
+#tru1231 .btn{display:inline-block;background:var(--gold);color:var(--ink)!important;font-weight:800;text-decoration:none;padding:13px 20px;border-radius:8px;font-size:16px}
+#tru1231 .btn.o{background:transparent;color:#fff!important;border:2px solid #fff}
+#tru1231 .cta .more{font-size:14px;color:#dfe8f2;border-top:1px solid rgba(255,255,255,.2);padding-top:10px;margin-top:12px}
+#tru1231 .cta .more a{color:var(--gold)}
+#tru1231 .foot{font-size:12.5px;color:var(--muted);margin-top:18px}
+
+#tru1231 section{border:1px solid var(--line);border-radius:14px;padding:0 0 18px;margin:26px 0;overflow:hidden;box-shadow:0 4px 18px rgba(11,27,43,.06)}
+#tru1231 section > *:not(.band):not(.tape):not(.darkchart){margin-left:22px;margin-right:22px}
+#tru1231 .band{background:linear-gradient(120deg,#0b2a4a 0%,#103860 60%,#1b4a72 100%);color:#fff;padding:16px 22px 14px;margin:0 0 16px;border-bottom:3px solid var(--gold)}
+#tru1231 .band .step{color:var(--gold)}
+#tru1231 .band h2{color:#fff;margin:4px 0 0}
+#tru1231 .band .tag{display:inline-block;float:right;background:rgba(212,162,74,.18);border:1px solid var(--gold);color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.6px;padding:4px 9px;border-radius:4px;margin-top:2px}
+#tru1231 .tape{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#0b1b2b;margin:0 0 16px}
+#tru1231 .tape div{padding:14px 18px;border-right:1px solid rgba(255,255,255,.1)}
+#tru1231 .tape div:last-child{border-right:0}
+#tru1231 .tape b{display:block;font-size:26px;color:#fff;font-variant-numeric:tabular-nums;letter-spacing:-.3px}
+#tru1231 .tape b.g{color:var(--gold)}#tru1231 .tape b.hk{color:#ff6b5e}
+#tru1231 .tape span{font-size:12px;color:#9fb3c8;text-transform:uppercase;letter-spacing:.6px;font-weight:600}
+#tru1231 .tape em{display:block;font-style:normal;font-size:12.5px;color:#c9d6e3;margin-top:2px}
+#tru1231 .darkchart{background:#0b1b2b;border-radius:12px;padding:16px 16px 10px;margin:8px 22px 6px}
+#tru1231 .darkchart .ct{color:#fff;font-weight:600;font-size:16px;margin:0 0 2px}
+#tru1231 .darkchart .cs{color:#9fb3c8;font-size:13px;margin:0 0 8px}
+#tru1231 .darkchart svg{width:100%;height:auto;display:block}
+#tru1231 .lede2{font-size:17.5px}
+#tru1231 .watch3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px;margin-bottom:6px}
+#tru1231 .watch3 > div{background:#f3f7fc;border:1px solid #d9e5f2;border-top:4px solid var(--navy);border-radius:10px;padding:14px}
+#tru1231 .watch3 > div:nth-child(2){border-top-color:var(--gold)}#tru1231 .watch3 > div:nth-child(3){border-top-color:var(--red)}
+#tru1231 .watch3 .n{font-size:28px;font-weight:800;color:var(--navy);line-height:1}
+#tru1231 .watch3 b{display:block;margin:6px 0 4px;color:var(--ink)}
+#tru1231 .watch3 p{font-size:14.5px;margin:0;color:#33475b}
+#tru1231 .split{display:flex;gap:6px;margin:8px 0 4px;height:30px;border-radius:6px;overflow:hidden;font-size:13px;font-weight:700;color:#fff}
+#tru1231 .split div{display:flex;align-items:center;justify-content:center}
+#tru1231 .ahead{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+#tru1231 .ahead div{flex:1;min-width:150px;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px}
+#tru1231 .ahead b{display:block;color:var(--navy);font-size:15px}
+@media(max-width:760px){#tru1231 .tape,#tru1231 .watch3{grid-template-columns:1fr 1fr}#tru1231 .band .tag{float:none;margin-bottom:6px}}
+@media(max-width:480px){#tru1231 .watch3{grid-template-columns:1fr}}
+@media(max-width:760px){#tru1231 .stats{grid-template-columns:repeat(2,minmax(0,1fr))}#tru1231 .cities{grid-template-columns:1fr 1fr}#tru1231 .lock{grid-template-columns:1fr}}
+@media(max-width:480px){#tru1231 .cities{grid-template-columns:1fr}}
+#tru1231 .vid{margin:16px 0 18px}#tru1231 .vidbox{position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;background:#0B1B2B;box-shadow:0 6px 18px rgba(16,56,96,.18)}#tru1231 .vidbox iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}#tru1231 .vidcap{font-size:15px;color:var(--muted);margin:8px 0 0}#tru1231 .vidcap a{color:var(--navy);font-weight:500}
+
+#tru1231{--red:#c0392b;--grn:#1e8e5a;--sky:#4f8fd1}
+#tru1231 section{background:linear-gradient(180deg,#fff 0,#fbfcfe 100%);box-shadow:0 18px 40px rgba(11,27,43,.10),0 2px 6px rgba(11,27,43,.06);border:0;margin-bottom:34px;position:relative}
+#tru1231 section::after{content:"";position:absolute;left:24px;right:24px;bottom:-18px;height:2px;background:linear-gradient(90deg,transparent,rgba(212,162,74,.5),transparent)}
+#tru1231 .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+#tru1231 .reveal.in{opacity:1;transform:none}
+@keyframes truKB{0%{transform:scale(1)}100%{transform:scale(1.12)}}
+@keyframes truPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,107,94,.7)}50%{box-shadow:0 0 0 8px rgba(255,107,94,0)}}
+@keyframes truGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes truDraw{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
+@keyframes truRise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+#tru1231 .hero{position:relative;border-radius:16px;overflow:hidden;margin:0 0 18px;box-shadow:0 22px 50px rgba(11,27,43,.35)}
+#tru1231 .hero img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;animation:truKB 22s ease-in-out infinite alternate}
+#tru1231 .hero .hcap{position:absolute;left:0;right:0;bottom:0;padding:60px 26px 22px;background:linear-gradient(0deg,rgba(6,16,28,.95),rgba(6,16,28,0));color:#fff;font-size:clamp(24px,3.6vw,38px);font-weight:600;line-height:1.12}
+#tru1231 .hero .hcap span{display:block;font-size:12.5px;font-weight:800;letter-spacing:1.2px;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+#tru1231 .tape.t5{grid-template-columns:repeat(5,minmax(0,1fr))}
+#tru1231 .tape b.up2{color:#4fd18b}
+#tru1231 .tl{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:16px 22px 8px}
+#tru1231 .tl div{border-top:4px solid var(--gold);background:linear-gradient(180deg,#fff,#f1f5fa);border-radius:0 0 10px 10px;padding:10px;font-size:13.5px;line-height:1.35;box-shadow:0 6px 14px rgba(11,27,43,.07)}
+#tru1231 .tl div:nth-child(1),#tru1231 .tl div:nth-child(2),#tru1231 .tl div:nth-child(7){border-top-color:var(--red)}
+#tru1231 .tl div:nth-child(3),#tru1231 .tl div:nth-child(6){border-top-color:var(--sky)}
+#tru1231 .tl b{display:block;color:var(--navy);font-size:15px;margin-bottom:3px}
+#tru1231 h3.kick{font-size:22px;color:var(--navy2);margin-top:4px}
+#tru1231 .chip{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:var(--gold);color:#0B1B2B;margin-bottom:8px}
+#tru1231 .chip.r{background:var(--red);color:#fff}#tru1231 .chip.b{background:var(--sky);color:#fff}#tru1231 .chip.g{background:var(--grn);color:#fff}
+#tru1231 .live{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff6b5e;margin-right:7px;animation:truPulse 1.8s infinite;vertical-align:middle}
+/* photo cards */
+#tru1231 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 22px 6px}
+#tru1231 .pc{position:relative;border-radius:14px;overflow:hidden;min-height:430px;color:#fff;box-shadow:0 16px 34px rgba(11,27,43,.28);transition:transform .35s ease,box-shadow .35s ease}
+#tru1231 .pc:hover{transform:translateY(-6px);box-shadow:0 24px 44px rgba(11,27,43,.38)}
+#tru1231 .pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:truKB 16s ease-in-out infinite alternate}
+#tru1231 .pc .ov{position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,16,28,.97) 0%,rgba(6,16,28,.82) 45%,rgba(6,16,28,.15) 100%)}
+#tru1231 .pc .ct{position:relative;padding:150px 20px 18px;font-size:15.5px;line-height:1.55}
+#tru1231 .pc h4{margin:0 0 8px;font-size:24px;color:#fff}
+#tru1231 .pc p{margin:0 0 10px;color:#e3eaf2}
+#tru1231 .pc b{color:#fff}
+#tru1231 .pc .mk{background:rgba(212,162,74,.18);border:1px solid rgba(212,162,74,.55);border-radius:8px;padding:8px 11px;font-size:14px;color:#f6e7c8}
+#tru1231 .pc .big{font-size:44px;font-weight:800;line-height:1;color:var(--gold);margin:4px 0 6px}
+#tru1231 .pc .big small{font-size:15px;font-weight:600;color:#cdd9e6;margin-left:6px}
+/* dark panels */
+#tru1231 .dpanel{position:relative;margin:18px 22px 8px;border-radius:14px;overflow:hidden;color:#e7eef6;background:#0b1b2b;box-shadow:0 16px 36px rgba(11,27,43,.3)}
+#tru1231 .dpanel>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22;animation:truKB 20s ease-in-out infinite alternate}
+#tru1231 .dpanel .in2{position:relative;padding:22px}
+#tru1231 .dpanel h4{color:#fff;font-size:21px;margin:0 0 10px}
+#tru1231 .dpanel p{color:#d5dfea}
+#tru1231 .dpanel b{color:#fff}
+/* seat bars */
+#tru1231 .seat{margin:12px 0}
+#tru1231 .seat .lb{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:5px;color:#cfdae6}
+#tru1231 .seat .bar{display:flex;height:28px;border-radius:8px;overflow:hidden;background:#24364a}
+#tru1231 .seat .bar div{display:flex;align-items:center;padding:0 10px;font-size:13px;font-weight:700;color:#fff;transform-origin:left;animation:truGrow 1.4s ease-out}
+#tru1231 .seat .tick{position:relative;height:0}
+#tru1231 .seat .tick span{position:absolute;top:-36px;height:36px;border-left:2px dashed #D4A24A}
+/* flow */
+#tru1231 .flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+#tru1231 .flow>div{background:linear-gradient(135deg,#1b3a5c,#0f2740);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px;position:relative}
+#tru1231 .flow>div:not(:last-child)::after{content:"➜";position:absolute;right:-17px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:20px;z-index:2}
+#tru1231 .flow .n{font-size:30px;font-weight:800;color:var(--gold);line-height:1}
+#tru1231 .flow .t{font-size:13.5px;color:#d5dfea;margin-top:6px}
+#tru1231 .flow>div:last-child{background:linear-gradient(135deg,#7a2219,#3e110c)}
+/* ai timeline */
+#tru1231 .aitl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
+#tru1231 .aitl div{background:rgba(255,255,255,.08);border-left:4px solid var(--sky);border-radius:8px;padding:10px;font-size:13.5px;color:#d5dfea}
+#tru1231 .aitl b{display:block;color:var(--gold);font-size:14.5px;margin-bottom:3px}
+/* chart frames */
+#tru1231 .cframe{margin:16px 22px 8px;border-radius:14px;padding:18px 18px 10px;background:radial-gradient(120% 100% at 0% 0%,#16324f 0%,#0b1b2b 60%,#081423 100%);box-shadow:0 18px 38px rgba(11,27,43,.32);color:#fff}
+#tru1231 .cframe .ct{font-size:18px;font-weight:700;margin:0}
+#tru1231 .cframe .cs{font-size:13px;color:#9fb3c8;margin:3px 0 6px}
+#tru1231 .cframe svg{width:100%;height:auto;display:block}
+#tru1231 .cframe .line{stroke-dasharray:1400;animation:truDraw 2.6s ease-out forwards}
+#tru1231 .cframe .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:#b8c8d8;margin:4px 0 6px}
+#tru1231 .cframe .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+/* hawk dove */
+#tru1231 .hd{margin:16px 22px 8px;border-radius:14px;overflow:hidden;box-shadow:0 18px 38px rgba(11,27,43,.22)}
+#tru1231 .hd .top{display:grid;grid-template-columns:1fr 1fr;color:#fff}
+#tru1231 .hd .top div{padding:16px 18px}
+#tru1231 .hd .hawk{background:linear-gradient(135deg,#e0533f,#8e1f14)}
+#tru1231 .hd .dove{background:linear-gradient(225deg,#2fbf7d,#11603b);text-align:right}
+#tru1231 .hd .top b{font-size:24px;display:block}
+#tru1231 .hd .top span{font-size:13.5px;opacity:.92}
+#tru1231 .hd .rope{position:relative;height:18px;background:linear-gradient(90deg,#c0392b,#D4A24A 50%,#1e8e5a)}
+#tru1231 .hd .rope em{position:absolute;top:-9px;left:30%;width:36px;height:36px;border-radius:50%;background:#fff;border:4px solid #0b1b2b;box-shadow:0 4px 12px rgba(0,0,0,.35);transform:translateX(-50%);font-style:normal}
+#tru1231 .hd .dots{background:#0b1b2b;padding:22px 18px 16px;display:grid;grid-template-columns:8fr 9fr 2fr;gap:14px;color:#cfdae6}
+#tru1231 .hd .dots .col{text-align:center}
+#tru1231 .hd .dots .d{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;min-height:52px;align-content:flex-end}
+#tru1231 .hd .dots .d i{width:20px;height:20px;border-radius:50%;display:block;box-shadow:0 0 10px rgba(255,255,255,.18)}
+#tru1231 .hd .dots .lab{margin-top:8px;font-size:13px}
+#tru1231 .hd .dots .lab b{display:block;color:#fff;font-size:18px}
+#tru1231 .hdc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 22px 8px}
+#tru1231 .hdc>div{border-radius:12px;padding:16px;color:#fff;box-shadow:0 10px 22px rgba(11,27,43,.18)}
+#tru1231 .hdc>div:nth-child(1){background:linear-gradient(160deg,#d24a37,#7d1b12)}
+#tru1231 .hdc>div:nth-child(2){background:linear-gradient(160deg,#25a86c,#0f5534)}
+#tru1231 .hdc>div:nth-child(3){background:linear-gradient(160deg,#d9aa52,#8a6420)}
+#tru1231 .hdc b{display:block;font-size:17px;margin:6px 0 4px}
+#tru1231 .hdc p{margin:0;font-size:14px;opacity:.95}
+#tru1231 .hdc .n{font-size:28px}
+/* rings */
+#tru1231 .rings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#tru1231 .ring{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:14px 10px;text-align:center}
+#tru1231 .ring svg{width:110px;height:110px;display:block;margin:0 auto}
+#tru1231 .ring .arc{stroke-dasharray:283;transform:rotate(-90deg);transform-origin:50% 50%;transition:stroke-dashoffset 1.8s ease}
+#tru1231 .ring .l{font-size:13.5px;color:#cfdae6;margin-top:6px}
+#tru1231 .ring .l b{display:block;color:#fff;font-size:15px}
+#tru1231 .vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+#tru1231 .vs .side{border-radius:12px;padding:14px;color:#fff}
+#tru1231 .vs .up{background:linear-gradient(135deg,#c0392b,#6e1810)}
+#tru1231 .vs .dn{background:linear-gradient(135deg,#1e8e5a,#0c4a2d)}
+#tru1231 .vs b{font-size:16px;display:block;margin-bottom:4px}
+#tru1231 .vs ul{margin:0;padding-left:18px;font-size:14px}
+/* stat photo cards */
+#tru1231 .sp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 22px 8px}
+/* forecast */
+#tru1231 .cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:14px 22px 8px}
+#tru1231 .cal>div{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 8px 18px rgba(11,27,43,.12);text-align:center;transition:transform .3s}
+#tru1231 .cal>div:hover{transform:translateY(-4px) rotate(-1deg)}
+#tru1231 .cal .m{background:linear-gradient(90deg,#c0392b,#e0533f);color:#fff;font-size:12px;font-weight:800;letter-spacing:1px;padding:5px 0}
+#tru1231 .cal .dd{font-size:34px;font-weight:800;color:var(--navy);line-height:1.1;padding-top:6px}
+#tru1231 .cal .tx{font-size:12.5px;color:#334;padding:4px 8px 10px;line-height:1.3}
+#tru1231 .risk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 22px 8px}
+#tru1231 .risk>div{position:relative;border-radius:14px;overflow:hidden;min-height:230px;color:#fff;box-shadow:0 14px 30px rgba(11,27,43,.25)}
+#tru1231 .risk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:truKB 18s ease-in-out infinite alternate}
+#tru1231 .risk .ov{position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,16,28,.96),rgba(6,16,28,.45))}
+#tru1231 .risk .ct{position:relative;padding:90px 16px 14px;font-size:14.5px}
+#tru1231 .risk b{display:block;font-size:18px;margin-bottom:4px}
+#tru1231 .risk .n{font-size:30px;font-weight:800;color:var(--gold)}
+@media(max-width:760px){#tru1231 .tape.t5{grid-template-columns:1fr 1fr}#tru1231 .tl{grid-template-columns:repeat(2,minmax(0,1fr))}#tru1231 .pgrid,#tru1231 .sp,#tru1231 .hdc,#tru1231 .risk,#tru1231 .vs{grid-template-columns:1fr}#tru1231 .flow,#tru1231 .aitl,#tru1231 .rings{grid-template-columns:1fr 1fr}#tru1231 .flow>div::after{display:none}#tru1231 .cal{grid-template-columns:repeat(3,minmax(0,1fr))}#tru1231 .hd .top{grid-template-columns:1fr}#tru1231 .hd .dove{text-align:left}#tru1231 .pc{min-height:480px}}
+
+</style>
+<div class="wrap">
+<div class="hero"><img src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/hero2027.jpg" alt="Fireworks over the Chicago skyline welcoming 2027" width="1600" height="900"><div class="hcap"><span>Year-End Review · Look Ahead</span>Goodbye 2026, hello 2027</div></div>
+<p class="lede">2026 was the year the world kept interrupting the housing market. A war with Iran, a ceasefire that never held in Ukraine, U.S. strikes on Cuba, a midterm that flipped Congress, and a Fed that went back to <b>raising</b> rates. Here's what moved mortgage rates, real estate and stocks this year, and what to watch as we head into 2027.</p>
+<div class="byline"><span style="display:flex;flex-direction:column;align-items:center;flex:none"><img class="f" src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/dan.jpg" alt="Dan Frio" width="44" height="44"><img class="s" src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/sig-navy.png" alt="Dan Frio signature"></span><span>By Dan Frio, Sr Mortgage Advisor · 38 years in mortgages · Thursday, December 31, 2026</span></div>
+
+<div class="vid" style="margin:4px 0 18px"><p style="margin:0 0 8px;font-weight:700;color:#103860">▶ Watch today's show: Goodbye 2026, what to expect for mortgage rates and home prices in 2027</p><div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;box-shadow:0 12px 30px rgba(11,27,43,.25)"><iframe src="https://www.youtube.com/embed/CPhMJqVYaig?rel=0&playsinline=1" title="Goodbye 2026: What to Expect for Mortgage Rates and Home Prices in 2027" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+<nav class="tabs" aria-label="Sections">
+<a href="#glance">1 · Year at a Glance</a><a href="#world">2 · World Shocks</a><a href="#dc">3 · Washington</a><a href="#fed">4 · The Fed</a><a href="#econ">5 · Jobs &amp; GDP</a><a href="#markets">6 · Housing &amp; Stocks</a><a href="#ahead">7 · 2027 Look Ahead</a><a class="go" href="#run">TRU Rate Quote →</a>
+</nav>
+
+<section id="glance">
+<div class="band"><span class="tag">2026 SCORECARD</span><div class="step">Step 1 · The year in five numbers</div><h2>The year in five numbers</h2></div>
+<div class="tape t5">
+<div><span>30-yr fixed</span><b class="hk">7.21%</b><em>Dec 24 · was 6.18% a year ago</em></div>
+<div><span>Fed funds</span><b>4.00–4.25%</b><em>Two hikes in 2026</em></div>
+<div><span>Brent crude</span><b class="g">~$91</b><em>Started the year near $61</em></div>
+<div><span>Home sales</span><b>3.49M</b><em>Nov pace · −14.7% vs a year ago</em></div>
+<div><span>S&amp;P 500</span><b class="up2">+8.6%</b><em>Through Dec 24</em></div>
+</div>
+<p class="lede2">If you only look at the scoreboard, stocks had a decent year and home prices barely moved. Under the hood, <b>mortgage rates rose about a full point</b>, home sales sank to their slowest pace in roughly 16 years, and the Fed turned from cutting to hiking. Almost every one of those moves traces back to the events below.</p>
+<div class="tl reveal">
+<div><b>Feb</b><span>War with Iran begins; mortgage rates hit the 2026 low of 5.98%</span></div>
+<div><b>Spring</b><span>Hormuz disruption sends Brent above $109; UAE quits OPEC May 1</span></div>
+<div><b>Sept</b><span>Fed hikes for the first time this cycle</span></div>
+<div><b>Oct</b><span>Mortgage rates peak at 7.40%</span></div>
+<div><b>Nov 3</b><span>Democrats win the House and Senate</span></div>
+<div><b>Dec 9</b><span>Fed hikes again, signals two more in 2027</span></div>
+<div><b>Dec 28</b><span>U.S. strikes Cuban military sites</span></div>
+</div>
+<p class="src">Sources: Freddie Mac PMMS (rates), Federal Reserve (fed funds), ICE Brent futures (oil), NAR (home sales), S&amp;P Dow Jones Indices (S&amp;P 500, Dec 24 close).</p>
+</section>
+
+<section id="world">
+<div class="band"><span class="tag">GEOPOLITICS</span><div class="step">Step 2 · World shocks</div><h2>Three conflicts that moved oil, inflation and your rate</h2></div>
+
+<div class="dpanel reveal"><img class="bg" src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/tanker.jpg" alt="" loading="lazy"><div class="in2">
+<span class="chip r"><span class="live"></span>Iran · biggest market story of 2026</span>
+<h4>War, the Strait of Hormuz and a 79% oil spike</h4>
+<p>The U.S.–Iran war that started in February choked shipping through the Strait of Hormuz, the route for about a fifth of the world's oil. The IEA launched its largest-ever emergency stock release, the UAE left OPEC on May 1, and Brent spiked above <b>$109</b> at its worst. It has been a stop-start year since: a ceasefire, a renewed blockade, and tanker attacks still happening in late December.</p>
+</div></div>
+
+<div class="cframe reveal">
+<p class="ct">Brent crude in 2026: the oil shock, start to finish</p>
+<p class="cs">Dollars per barrel. Marked points are actual prices; the line between them is simplified.</p>
+<svg viewBox="0 0 700 300" role="img" aria-label="Brent crude path in 2026: $61 on Jan 2, above $109 at the spring peak, about $91 on Dec 28, with the Iran war in February, the UAE leaving OPEC May 1 and record diesel in December marked">
+<defs><linearGradient id="oA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(255,122,60,.55)"/><stop offset="1" stop-color="rgba(255,122,60,0)"/></linearGradient><linearGradient id="oL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd27a"/><stop offset=".35" stop-color="#ff5a3c"/><stop offset="1" stop-color="#D4A24A"/></linearGradient><filter id="oG"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<g stroke="rgba(255,255,255,.07)"><line x1="50" y1="195" x2="640" y2="195"/><line x1="50" y1="140" x2="640" y2="140"/><line x1="50" y1="85" x2="640" y2="85"/><line x1="50" y1="30" x2="640" y2="30"/></g>
+<g font-size="12" fill="#8fa5bc"><text x="8" y="199">$60</text><text x="8" y="144">$80</text><text x="8" y="89">$100</text><text x="8" y="34">$120</text></g>
+<rect x="160" y="30" width="100" height="220" fill="rgba(255,90,60,.08)"/><text x="210" y="46" text-anchor="middle" font-size="11" fill="#ff9a85" font-weight="700">HORMUZ CRISIS</text>
+<path d="M60,192 C100,190 125,150 160,118 S195,62 210,60 S255,96 300,112 S380,88 420,100 S520,122 560,108 S600,106 610,110 L610,250 L60,250 Z" fill="url(#oA)"/>
+<path d="M60,192 C100,190 125,150 160,118 S195,62 210,60 S255,96 300,112 S380,88 420,100 S520,122 560,108 S600,106 610,110" fill="none" stroke="#ff5a3c" stroke-width="8" opacity=".35" filter="url(#oG)"/>
+<path class="line" d="M60,192 C100,190 125,150 160,118 S195,62 210,60 S255,96 300,112 S380,88 420,100 S520,122 560,108 S600,106 610,110" fill="none" stroke="url(#oL)" stroke-width="4" stroke-linecap="round"/>
+<g><circle cx="60" cy="192" r="7" fill="#ffd27a" stroke="#0b1b2b" stroke-width="3"/><circle cx="210" cy="60" r="9" fill="#ff5a3c" stroke="#fff" stroke-width="3"/><circle cx="610" cy="110" r="8" fill="#D4A24A" stroke="#fff" stroke-width="3"/></g>
+<g font-weight="800" fill="#fff" text-anchor="middle"><text x="72" y="178" font-size="18">$61</text><text x="262" y="66" font-size="22">$109+</text><text x="610" y="96" font-size="20">$91</text></g>
+<g font-size="11.5" fill="#cfdae6"><line x1="110" y1="250" x2="110" y2="205" stroke="#ff9a85" stroke-dasharray="3 3"/><text x="110" y="232" text-anchor="middle">Iran war</text>
+<line x1="260" y1="250" x2="260" y2="120" stroke="#ffd27a" stroke-dasharray="3 3"/><text x="264" y="236">UAE exits OPEC</text>
+<line x1="590" y1="250" x2="590" y2="125" stroke="#ffd27a" stroke-dasharray="3 3"/><text x="586" y="236" text-anchor="end">Diesel record</text></g>
+<line x1="50" y1="250" x2="640" y2="250" stroke="rgba(255,255,255,.25)"/>
+<g font-size="12" fill="#8fa5bc" text-anchor="middle"><text x="60" y="270">Jan</text><text x="160" y="270">Mar</text><text x="260" y="270">May</text><text x="360" y="270">Jul</text><text x="460" y="270">Sep</text><text x="560" y="270">Nov</text><text x="610" y="270">Dec</text></g>
+</svg>
+</div>
+<p class="src">Sources: ICE Brent futures via Argus/Engine (Jan 2: $60.72), Trading Economics (peak above $109), Gulf News (Dec 28: $90.68).</p>
+<div class="note"><b>Why it hits your mortgage:</b> oil feeds gasoline, diesel and shipping costs, which feed inflation. Higher inflation keeps the Fed hiking and the 10-year Treasury high, and mortgage rates follow the 10-year. U.S. diesel prices hit record highs this year, and that cost shows up in almost everything that moves by truck.</div>
+
+<div class="pgrid">
+<div class="pc reveal"><img src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/kyiv.jpg" alt="Kyiv skyline along the Dnipro River" loading="lazy"><div class="ov"></div><div class="ct">
+<span class="chip b">Russia · Ukraine</span>
+<h4>Year four ends with talks, not a deal</h4>
+<div class="big">1,002<small>prisoners swapped by each side</small></div>
+<p>Russia and Ukraine agreed to a <b>New Year's ceasefire from Dec 31 to Jan 2</b>. Russia's winter strike campaign continues, and the EU's ban on Russian LNG takes effect <b>Jan 1, 2027</b>, which can tighten natural gas supply in Europe.</p>
+<div class="mk"><b>Market impact:</b> mostly energy, through gas and diesel.</div>
+</div></div>
+<div class="pc reveal"><img src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/havana.jpg" alt="Havana's Malecón waterfront with classic cars" loading="lazy"><div class="ov"></div><div class="ct">
+<span class="chip r"><span class="live"></span>Cuba</span>
+<h4>U.S. strikes, Cuba cuts ties</h4>
+<div class="big">Dec 28<small>U.S. strikes military sites</small></div>
+<p>After nearly a year of pressure that included an oil blockade, <b>the U.S. struck Cuban military facilities</b>. Cuba responded by ending diplomatic relations with the United States. Several countries condemned the strikes; others voiced support.</p>
+<div class="mk"><b>Market impact:</b> small so far. Cuba produces no oil, so analysts expected little effect on crude.</div>
+</div></div>
+</div>
+<p class="src">Sources: Institute for the Study of War, Al Jazeera, Oilprice.com, VOA, Council on Foreign Relations, Reuters via FinanceFeeds.</p>
+</section>
+
+<section id="dc">
+<div class="band"><span class="tag">120TH CONGRESS · JAN 3</span><div class="step">Step 3 · Washington</div><h2>A new Congress, impeachment talk and the AI fight</h2></div>
+
+<div class="dpanel reveal"><img class="bg" src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/capitol.jpg" alt="" loading="lazy"><div class="in2">
+<span class="chip">Midterms · Nov 3</span>
+<h4>Democrats take control of Congress</h4>
+<div class="seat"><div class="lb"><span><b>House</b> · 435 seats</span><span>218 for a majority</span></div><div class="bar"><div style="width:59.3%;background:linear-gradient(90deg,#2f6fb8,#4f8fd1)">Democrats 258 (+44)</div><div style="width:40.7%;background:linear-gradient(90deg,#b8322a,#d9584a)">Others 177</div></div></div>
+<div class="seat"><div class="lb"><span><b>Senate</b> · 100 seats</span><span>incl. 2 independents</span></div><div class="bar"><div style="width:56%;background:linear-gradient(90deg,#2f6fb8,#4f8fd1)">Democrats 56</div><div style="width:44%;background:linear-gradient(90deg,#b8322a,#d9584a)">Republicans 44</div></div></div>
+<p>It's the largest House majority since 1992. Starting <b>January 3, 2027</b>, Congress and the White House are controlled by different parties for the final two years of President Trump's term. The new majority has said it will lead with affordability and oversight: health care costs, tariffs and the Iran war.</p>
+</div></div>
+
+<div class="dpanel reveal"><div class="in2">
+<span class="chip r">Impeachment</span>
+<h4>Talk is loud. The math is hard.</h4>
+<p>House Democratic leader Hakeem Jeffries has said Democrats "haven't ruled anything in" or out. Republicans have warned a third impeachment is likely; many Democrats say their focus is cost of living. The House tabled Rep. Al Green's latest articles on December 9.</p>
+<div class="flow">
+<div><div class="n">218</div><div class="t">House votes to impeach (simple majority)</div></div>
+<div><div class="n">Trial</div><div class="t">Senate holds the trial</div></div>
+<div><div class="n">67</div><div class="t">Senate votes needed to remove; Democrats hold 56</div></div>
+</div>
+<p>Because removal takes 67 senators, most analysts treat impeachment as an oversight story more than a market story.</p>
+</div></div>
+
+<div class="dpanel reveal"><img class="bg" src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/datacenter.jpg" alt="" loading="lazy"><div class="in2">
+<span class="chip b">AI moratorium</span>
+<h4>Washington vs. the states on AI rules</h4>
+<div class="aitl">
+<div><b>2025</b>Senate strips a 10-year state AI-law ban, 99–1</div>
+<div><b>Dec 2025</b>Preemption dropped from the defense bill</div>
+<div><b>2026</b>White House order, DOJ task force and a national framework press states</div>
+<div><b>New York</b>First-ever moratorium on new data centers</div>
+</div>
+<p style="margin-top:12px"><b>Why it matters to rates:</b> the AI investment boom is one reason the economy grew faster than expected, which is part of why the Fed is hiking. Rules that slow or speed that spending can move growth, and growth moves rates.</p>
+</div></div>
+<p class="src">Sources: AP results via IBTimes and Outlook India, NBC News, National Security Journal, NPR, The Next Web, Fisher Phillips, Oilprice.com.</p>
+</section>
+
+<section id="fed">
+<div class="band"><span class="tag">HAWKS vs DOVES</span><div class="step">Step 4 · The Fed</div><h2>The year the Fed went back to hiking</h2></div>
+<div class="dpanel reveal"><img class="bg" src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/fed.jpg" alt="" loading="lazy" style="opacity:.32"><div class="in2">
+<span class="chip">Chair Kevin Warsh</span>
+<h4>Two hikes, one reason: inflation</h4>
+<p>The Fed held at 3.50–3.75% through mid-year, hiked in September, held in October, and hiked again on <b>December 9 to 4.00–4.25%</b>. The vote was unanimous. The Fed's preferred inflation gauge (PCE) ran <b>3.8%</b> in October, and core was <b>3.3%</b>, the highest since 2023.</p>
+</div></div>
+
+<div class="cframe reveal">
+<p class="ct">The Fed's staircase: where rates went and where the Fed says they're going</p>
+<p class="cs">Upper end of the fed funds target range. Dashed = Fed's median projection for the end of 2027.</p>
+<svg viewBox="0 0 700 290" role="img" aria-label="Fed funds upper bound: 3.75% in the first half of 2026, 4.00% after the September hike, 4.25% after the December 9 hike, 4.6% median projection for end of 2027">
+<defs><linearGradient id="fA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(79,143,209,.55)"/><stop offset="1" stop-color="rgba(79,143,209,.02)"/></linearGradient><filter id="fG"><feGaussianBlur stdDeviation="5"/></filter></defs>
+<g stroke="rgba(255,255,255,.07)"><line x1="50" y1="190" x2="660" y2="190"/><line x1="50" y1="140" x2="660" y2="140"/><line x1="50" y1="90" x2="660" y2="90"/><line x1="50" y1="40" x2="660" y2="40"/></g>
+<g font-size="12" fill="#8fa5bc"><text x="6" y="194">3.5%</text><text x="6" y="144">4.0%</text><text x="6" y="94">4.5%</text><text x="6" y="44">5.0%</text></g>
+<path d="M60,165 H380 V140 H540 V115 H590 V240 H60 Z" fill="url(#fA)"/>
+<path d="M60,165 H380 V140 H540 V115 H590" fill="none" stroke="#4f8fd1" stroke-width="9" opacity=".4" filter="url(#fG)"/>
+<path class="line" d="M60,165 H380 V140 H540 V115 H590" fill="none" stroke="#7fb4ea" stroke-width="4" stroke-linejoin="round"/>
+<path d="M590,115 L655,75" stroke="#ff6b5e" stroke-width="4" stroke-dasharray="8 7" fill="none"/>
+<g><circle cx="380" cy="140" r="9" fill="#ff6b5e" stroke="#fff" stroke-width="3"/><circle cx="540" cy="115" r="9" fill="#ff6b5e" stroke="#fff" stroke-width="3"/><circle cx="655" cy="75" r="10" fill="#0b1b2b" stroke="#ff6b5e" stroke-width="4"/></g>
+<g font-weight="800" fill="#fff" text-anchor="middle"><text x="220" y="155" font-size="18">3.75%</text><text x="460" y="130" font-size="18">4.00%</text><text x="572" y="103" font-size="18">4.25%</text><text x="645" y="60" font-size="19" fill="#ff8a7e">4.6%</text></g>
+<g font-size="11.5" fill="#ffb3aa" text-anchor="middle"><text x="380" y="125">▲ Sept hike</text><text x="510" y="100">▲ Dec 9</text></g>
+<line x1="50" y1="240" x2="660" y2="240" stroke="rgba(255,255,255,.25)"/>
+<g font-size="12" fill="#8fa5bc" text-anchor="middle"><text x="60" y="262">Jan 2026</text><text x="220" y="262">Jun</text><text x="380" y="262">Sept</text><text x="540" y="262">Dec</text><text x="650" y="262">End 2027</text></g>
+</svg>
+</div>
+
+<h3 style="margin:22px 22px 4px">Hawk vs dove: the tug of war over 2027</h3>
+<div class="hd reveal">
+<div class="top"><div class="hawk"><b>🦅 Hawks</b><span>Hike more and keep hiking until inflation turns down</span></div><div class="dove"><b>Doves 🕊</b><span>Stop early before the job market breaks</span></div></div>
+<div class="rope"><em></em></div>
+<div class="dots">
+<div class="col"><div class="d"><i style="background:#e0533f"></i><i style="background:#e0533f"></i><i style="background:#e0533f"></i><i style="background:#e0533f"></i><i style="background:#e0533f"></i><i style="background:#e0533f"></i><i style="background:#e0533f"></i><i style="background:#e0533f"></i></div><div class="lab"><b>8 officials</b>see three hikes in 2027</div></div>
+<div class="col"><div class="d"><i style="background:#D4A24A"></i><i style="background:#D4A24A"></i><i style="background:#D4A24A"></i><i style="background:#D4A24A"></i><i style="background:#D4A24A"></i><i style="background:#D4A24A"></i><i style="background:#D4A24A"></i><i style="background:#D4A24A"></i><i style="background:#D4A24A"></i></div><div class="lab"><b>9 officials</b>see two hikes (the median)</div></div>
+<div class="col"><div class="d"><i style="background:#2fbf7d"></i></div><div class="lab"><b>1 official</b>sees two cuts</div></div>
+</div>
+</div>
+<p class="src">The committee was one vote away from a median of three hikes. Chair Warsh did not submit a projection.</p>
+<div class="hdc reveal">
+<div><div class="n">🦅</div><b>The hawk case</b><p>Inflation near 3.8%, GDP over 4%, oil near $90. Rates have to go higher.</p></div>
+<div><div class="n">🕊</div><b>The dove case</b><p>Payrolls fell in November and home sales are at a 16-year low. Pause before something breaks.</p></div>
+<div><div class="n">⚖️</div><b>The market's bet</b><p>Futures priced roughly two to three more hikes for 2027 heading into year-end.</p></div>
+</div>
+<p class="src">Sources: Federal Reserve, Dec 9, 2026 statement and projections; BEA (October PCE); Schwab, Newsquawk, 24/7 Wall St.; Greenleaf Trust.</p>
+</section>
+
+<section id="econ">
+<div class="band"><span class="tag">ECONOMY</span><div class="step">Step 5 · Jobs &amp; GDP</div><h2>A fast economy with a cooling job market</h2></div>
+<div class="dpanel reveal"><img class="bg" src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/jobs.jpg" alt="" loading="lazy"><div class="in2">
+<span class="chip">The puzzle the Fed is solving</span>
+<h4>Growth is hot. Hiring is not.</h4>
+<div class="rings">
+<div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="9"/><circle class="arc" data-off="40" cx="50" cy="50" r="45" fill="none" stroke="#2fbf7d" stroke-width="9" stroke-linecap="round" stroke-dashoffset="283"/><text x="50" y="57" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">4.3%</text></svg><div class="l"><b>Q3 GDP growth</b>Fastest since 2023</div></div>
+<div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="9"/><circle class="arc" data-off="68" cx="50" cy="50" r="45" fill="none" stroke="#ff6b5e" stroke-width="9" stroke-linecap="round" stroke-dashoffset="283"/><text x="50" y="57" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">3.8%</text></svg><div class="l"><b>PCE inflation</b>Fed's target is 2%</div></div>
+<div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="9"/><circle class="arc" data-off="170" cx="50" cy="50" r="45" fill="none" stroke="#7fb4ea" stroke-width="9" stroke-linecap="round" stroke-dashoffset="283"/><text x="50" y="57" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">4.0%</text></svg><div class="l"><b>Unemployment</b>Down from 4.5% a year ago</div></div>
+<div class="ring"><svg viewBox="0 0 110 110" style="width:120px;height:110px"><line x1="10" y1="70" x2="100" y2="70" stroke="rgba(255,255,255,.35)"/><rect x="22" y="22" width="26" height="48" rx="3" fill="#2fbf7d" style="transform-origin:35px 70px;animation:truRise 1.4s ease-out"/><rect x="62" y="70" width="26" height="6" rx="2" fill="#ff6b5e"/><text x="35" y="16" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">+86K</text><text x="75" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="#ff8a7e">−6K</text><text x="35" y="86" text-anchor="middle" font-size="9" fill="#cfdae6">expected</text><text x="75" y="106" text-anchor="middle" font-size="9" fill="#cfdae6">actual</text></svg><div class="l"><b>November jobs</b>Big miss vs forecast</div></div>
+</div>
+<div class="vs">
+<div class="side up"><b>⬆ Pushing rates up</b><ul><li>4.3% growth on spending and AI investment</li><li>Inflation near double the Fed's target</li><li>Oil near $90</li></ul></div>
+<div class="side dn"><b>⬇ Pulling rates down</b><ul><li>Net job cuts in November; Sep and Oct revised lower</li><li>Participation slipped to 61.8%</li><li>Home sales at a 16-year low</li></ul></div>
+</div>
+<p style="margin-top:14px">In 2026 growth and inflation won that tug-of-war. The <b>January 8 jobs report</b> is the first test of 2027.</p>
+</div></div>
+<p class="src">Sources: BEA third estimate, Q3 2026; BLS Employment Situation, November 2026 (released Dec 4); Fox Business; CNBC via Digg.</p>
+</section>
+
+<section id="markets">
+<div class="band"><span class="tag">REAL ESTATE · STOCKS</span><div class="step">Step 6 · Housing &amp; stocks</div><h2>Rates up a point, sales down, stocks up but bumpy</h2></div>
+<div class="sp">
+<div class="pc reveal"><img src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/chicago.jpg" alt="Homes in a Chicago neighborhood" loading="lazy"><div class="ov"></div><div class="ct">
+<span class="chip">Real estate</span>
+<h4>Frozen, not falling</h4>
+<div class="big">3.49M<small>home sales pace, Nov</small></div>
+<p>Down <b>14.7%</b> from a year earlier and the slowest in about 16 years. The national median price was <b>$409,400</b>, essentially flat (−0.1%). Higher rates kept owners locked in and buyers on the sidelines, and prices held because so few homes came up for sale.</p>
+</div></div>
+<div class="pc reveal"><img src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/stocks.jpg" alt="A trading screen with charts" loading="lazy"><div class="ov"></div><div class="ct">
+<span class="chip g">Stocks</span>
+<h4>Up, but a rough ride</h4>
+<div class="big">+8.6%<small>S&amp;P 500, through Dec 24</small></div>
+<p>The S&amp;P 500 closed at <b>7,433.8</b> on Christmas Eve. War headlines, an oil spike and a hiking Fed produced sharp swings, and the fourth quarter was rough before the year-end bounce. AI spending kept carrying earnings.</p>
+</div></div>
+</div>
+
+<div class="cframe reveal">
+<p class="ct">The 30-year fixed rate in 2026</p>
+<p class="cs">Freddie Mac weekly average: key points and quarterly averages</p>
+<svg viewBox="0 0 640 230" role="img" aria-label="30-year fixed mortgage rate in 2026: about 6.1% in January, 5.98% low in late February, 6.4% Q2 average, 6.7% Q3 average, 7.40% high in October, 7.21% on December 24">
+<g stroke="rgba(255,255,255,.08)"><line x1="50" y1="160" x2="620" y2="160"/><line x1="50" y1="100" x2="620" y2="100"/><line x1="50" y1="40" x2="620" y2="40"/></g>
+<g font-size="12" fill="#9fb3c8"><text x="6" y="164">6.0%</text><text x="6" y="104">7.0%</text><text x="6" y="44">8.0%</text></g>
+<defs><linearGradient id="rA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(212,162,74,.55)"/><stop offset="1" stop-color="rgba(212,162,74,0)"/></linearGradient><filter id="rG"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<polygon points="70,154 145,161 260,136 380,118 480,76 590,87 590,190 70,190" fill="url(#rA)"/>
+<polyline points="70,154 145,161 260,136 380,118 480,76 590,87" fill="none" stroke="#D4A24A" stroke-width="9" opacity=".35" filter="url(#rG)"/>
+<polyline class="line" points="70,154 145,161 260,136 380,118 480,76 590,87" fill="none" stroke="#f2c46b" stroke-width="3.5"/>
+<g fill="#fff"><circle cx="70" cy="154" r="5"/><circle cx="145" cy="161" r="7" fill="#2fbf7d" stroke="#fff" stroke-width="2"/><circle cx="260" cy="136" r="5"/><circle cx="380" cy="118" r="5"/><circle cx="480" cy="76" r="7" fill="#ff6b5e" stroke="#fff" stroke-width="2"/><circle cx="590" cy="87" r="6"/></g>
+<g font-size="14" font-weight="700" fill="#fff" text-anchor="middle"><text x="70" y="143">6.1%</text><text x="145" y="183">5.98%</text><text x="260" y="125">6.4%</text><text x="380" y="107">6.7%</text><text x="480" y="64">7.40%</text><text x="590" y="75">7.21%</text></g>
+<g font-size="12" fill="#9fb3c8" text-anchor="middle"><text x="70" y="214">Jan</text><text x="145" y="214">Feb low</text><text x="260" y="214">Q2 avg</text><text x="380" y="214">Q3 avg</text><text x="480" y="214">Oct high</text><text x="590" y="214">Dec 24</text></g>
+</svg>
+</div>
+
+<div class="cframe reveal">
+<p class="ct">Home sales: November 2025 vs November 2026</p>
+<p class="cs">Existing-home sales, seasonally adjusted annual pace. The 2025 figure is implied by NAR's −14.7% change.</p>
+<svg viewBox="0 0 640 160" role="img" aria-label="Existing-home sales: about 4.09 million pace in November 2025 versus 3.49 million in November 2026">
+<defs><linearGradient id="hA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6fb8"/><stop offset="1" stop-color="#7fb4ea"/></linearGradient><linearGradient id="hB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e1f14"/><stop offset="1" stop-color="#ff6b5e"/></linearGradient></defs>
+<g font-size="13" fill="#cfdae6"><text x="10" y="52">Nov 2025</text><text x="10" y="122">Nov 2026</text></g>
+<rect x="100" y="30" width="430" height="34" rx="6" fill="url(#hA)" style="transform-origin:100px 0;animation:truGrow 1.4s ease-out"/>
+<rect x="100" y="100" width="367" height="34" rx="6" fill="url(#hB)" style="transform-origin:100px 0;animation:truGrow 1.6s ease-out"/>
+<g font-size="17" font-weight="800" fill="#fff"><text x="540" y="53">~4.09M</text><text x="477" y="123">3.49M</text></g>
+<text x="540" y="123" font-size="15" font-weight="800" fill="#ff8a7e">−14.7%</text>
+</svg>
+</div>
+<p class="src">Sources: Freddie Mac PMMS via Resideline and Quotient Wealth; Fannie Mae (quarterly averages); NAR via RE/MAX National Housing Report and Beinsure; BabyPips S&amp;P 500 year-end review. Rates and fees are subject to change.</p>
+</section>
+
+<section id="ahead">
+<div class="band"><span class="tag">LOOK AHEAD</span><div class="step">Step 7 · 2027</div><h2>A look into 2027: what the forecasters expect</h2></div>
+<p class="lede2">The big forecasters expect mortgage rates to <b>stay around 7%</b> in 2027, not drop back to 6%. That's my read too, unless one of the risks below breaks the other way.</p>
+
+<div class="cframe reveal">
+<p class="ct">2027 forecasts for the 30-year fixed rate</p>
+<p class="cs">Full-year average. Gold line = where rates were on Dec 24, 2026 (7.21%).</p>
+<svg viewBox="0 0 680 300" role="img" aria-label="2027 30-year forecasts: Fannie Mae 7.2%, MBA 7.1 to 7.2%, NAHB 7.07%, Reuters poll 7.02%, Wells Fargo 6.94%">
+<defs><linearGradient id="gF" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1b4a72"/><stop offset="1" stop-color="#4f8fd1"/></linearGradient></defs>
+<g stroke="rgba(255,255,255,.08)"><line x1="200" y1="20" x2="200" y2="262"/><line x1="322" y1="20" x2="322" y2="262"/><line x1="444" y1="20" x2="444" y2="262" stroke="rgba(255,255,255,.3)" stroke-dasharray="4 4"/><line x1="566" y1="20" x2="566" y2="262"/></g>
+<g font-size="12" fill="#8fa5bc" text-anchor="middle"><text x="200" y="282">6.50%</text><text x="322" y="282">6.75%</text><text x="444" y="282">7.00%</text><text x="566" y="282">7.25%</text></g>
+<g font-size="14" fill="#e7eef6"><text x="10" y="50">Fannie Mae</text><text x="10" y="98">MBA</text><text x="10" y="146">NAHB</text><text x="10" y="194">Reuters poll</text><text x="10" y="242">Wells Fargo</text></g>
+<g style="transform-origin:200px 0;animation:truGrow 1.5s ease-out">
+<rect x="200" y="30" width="342" height="30" rx="6" fill="url(#gF)"/><rect x="200" y="78" width="317" height="30" rx="6" fill="url(#gF)"/><rect x="200" y="126" width="278" height="30" rx="6" fill="url(#gF)"/><rect x="200" y="174" width="254" height="30" rx="6" fill="url(#gF)"/><rect x="200" y="222" width="215" height="30" rx="6" fill="#2fbf7d"/></g>
+<g font-size="15" font-weight="800" fill="#fff"><text x="556" y="51">7.2%</text><text x="556" y="99">7.1–7.2%</text><text x="488" y="147">7.07%</text><text x="464" y="195">7.02%</text><text x="425" y="243">6.94%</text></g>
+<line x1="547" y1="20" x2="547" y2="262" stroke="#D4A24A" stroke-width="3"/><text x="547" y="15" font-size="12" font-weight="800" fill="#D4A24A" text-anchor="middle">Today 7.21%</text>
+</svg>
+</div>
+<p class="src">Sources: Fannie Mae December Housing Forecast; MBA; NAHB; Reuters via Mortgage Professional America; Wells Fargo via Norada. Fannie Mae also cut its 2027 home sales forecast to 4.51 million.</p>
+
+<h3 style="margin:22px 22px 4px">Three things that could move rates in 2027</h3>
+<div class="risk">
+<div class="reveal"><img src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/tanker.jpg" alt="Oil tanker" loading="lazy"><div class="ov"></div><div class="ct"><div class="n">01</div><b>Oil and Hormuz</b>A lasting U.S.–Iran deal could bring oil and inflation down. Renewed fighting does the opposite.</div></div>
+<div class="reveal"><img src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/fed.jpg" alt="Federal Reserve" loading="lazy"><div class="ov"></div><div class="ct"><div class="n">02</div><b>Hawks vs doves</b>Two hikes are penciled in. A weak job market could stop them early; hot inflation could add a third.</div></div>
+<div class="reveal"><img src="https://cdn.jsdelivr.net/gh/danfrio-TRU/therateupdate-site@d55ede516248664748cba2158ce90636cec2efb1/blog/2026-12-31/capitol.jpg" alt="U.S. Capitol" loading="lazy"><div class="ov"></div><div class="ct"><div class="n">03</div><b>Divided government</b>Budget fights, tariffs and oversight battles between Congress and the White House can move bond yields fast.</div></div>
+</div>
+
+<h3 style="margin:22px 22px 4px">First dates on the 2027 calendar</h3>
+<div class="cal reveal">
+<div><div class="m">JAN</div><div class="dd">1</div><div class="tx">EU ban on Russian LNG begins</div></div>
+<div><div class="m">JAN</div><div class="dd">3</div><div class="tx">120th Congress convenes</div></div>
+<div><div class="m">JAN</div><div class="dd">8</div><div class="tx">December jobs report</div></div>
+<div><div class="m">JAN</div><div class="dd">13</div><div class="tx">December CPI</div></div>
+<div><div class="m">JAN</div><div class="dd">27</div><div class="tx">First Fed decision of 2027</div></div>
+<div><div class="m">MAR</div><div class="dd">16–17</div><div class="tx">Fed meeting with new projections</div></div>
+</div>
+<div class="note"><b>My advice heading into 2027:</b> don't wait for 6% to make a plan. Know your numbers now. If rates dip on a weak jobs report or an Iran deal, the borrowers who are already pre-approved are the ones who get to move first.</div>
+</section>
+
+<div class="cta" id="run">
+<div class="k">Start 2027 with your real numbers</div>
+<h2>Get your TRU Rate Quote</h2>
+<p>One application, one credit pull, and 30+ lenders compete for your loan. Rates and fees are subject to change, so the only number that matters is the one quoted for you.</p>
+<div class="btns"><a class="btn" href="https://www.therateupdate.com/apply-now">Get My TRU Rate Quote →</a><a class="btn o" href="https://www.therateupdate.com/book-a-call">Request a Consultation</a><a class="btn o" href="https://www.therateupdate.com/rent-vs-buy-a-home">Rent vs Buy: Run My ZIP</a></div>
+<div class="more">Want an alert when rates move? <a href="https://www.therateupdate.com/rate-watch">Join Rate Watch FREE</a> · <a href="https://www.therateupdate.com/mortgage-calculators">All Free Calculators</a> · 🎧 <a href="https://audioboom.com/channels/5005820">Daily podcast</a></div>
+</div>
+
+<p class="foot">Happy New Year from all of us at The Rate Update. Thank you for watching, reading and trusting us in 2026.<br><br>Rates, fees and APRs change daily based on the borrower's specific details and are subject to change. Numbers shown are for illustration and education only; to find your TRU rate, apply or schedule a one-on-one consultation. Not a loan offer or commitment to lend. News summaries are for context and do not express a political position.<br>Dan Frio | NMLS #246527 | PBT Bancorp | NMLS #257781 | Equal Housing Lender | 524 Main St, Hazard, KY 41701. Mortgage products are originated by PBT Bancorp, NMLS #257781.</p>
+</div>
+
+<script>
+(function(){try{var root=document.getElementById('tru1231');var links=root.querySelectorAll('.tabs a:not(.go)');
+function mark(id){links.forEach(function(a){if(a.getAttribute('href')==='#'+id){a.classList.add('on')}else{a.classList.remove('on')}})}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){mark(e.target.id)}})},{rootMargin:'-30% 0px -60% 0px'});
+root.querySelectorAll('section').forEach(function(sec){if(sec.id){io.observe(sec)}});mark('glance');
+var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.arc').forEach(function(c){c.style.strokeDashoffset=c.getAttribute('data-off')});rv.unobserve(e.target)}})},{threshold:.12});
+root.querySelectorAll('.reveal').forEach(function(el){rv.observe(el)});
+setTimeout(function(){root.querySelectorAll('.reveal').forEach(function(el){if(!el.classList.contains('in')){var r=el.getBoundingClientRect();if(r.top<innerHeight){el.classList.add('in');el.querySelectorAll('.arc').forEach(function(c){c.style.strokeDashoffset=c.getAttribute('data-off')})}}})},1500)}
+catch(x){document.querySelectorAll('#tru1231 .reveal').forEach(function(el){el.classList.add('in')})}})();
+</script>
+</div>
